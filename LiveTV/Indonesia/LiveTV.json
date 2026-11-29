@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-28 22:14:34",
+  "date": "2026-11-29 12:17:16",
   "channels": {
     "INDONESIA": [
       {
@@ -22431,6 +22431,13 @@
         "group": "INDONESIA TV",
         "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
         "url": "https://vidio123.mikrofast.web.id/vidio/204/index.mpd"
+      },
+      {
+        "name": "07. SCTV 2",
+        "logo": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png",
+        "group": "INDONESIA TV",
+        "source": "https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist",
+        "url": "http://103.165.207.108:8000/play/a00b/index.m3u8"
       },
       {
         "name": "03. INDOSIAR 1",
