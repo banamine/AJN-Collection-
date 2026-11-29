@@ -91,8 +91,10 @@ https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
 https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
 #EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/large_Mediaset_TG_Com24_296fc48738.png" group-title="news",TGCOM24 HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tgcom24/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/jcl1nNR.png" group-title="news",7info
+#EXTINF:-1 tvg-logo="https://i.imgur.com/jcl1nNR.png" group-title="news",7info HD
 https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france24.png" group-title="news",France24 spanish HD
+https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/bfmtv.png" group-title="news",BFM TV HD
 https://viamotionhsi.netplus.ch/live/eds/bfmtv/browser-HLS8/bfmtv.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/skynews.png" group-title="news",sky news
@@ -411,9 +413,9 @@ https://live.matele.be/hls/live.m3u8
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tv_breizh/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://assets-bundle.6cloud.fr/m6/24/svg-sprite/marginless.svg#tevareplay" group-title="generalist",téva
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/teva/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/CYy4n0N.png" group-title="generalist",Benin web TV
+#EXTINF:-1 tvg-logo="https://i.imgur.com/CYy4n0N.png" group-title="generalist",Benin web TV HD
 https://stream.beninwebtv.bj/2/live/stream.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/i9P2qjs.png" group-title="generalist",sene web
+#EXTINF:-1 tvg-logo="https://i.imgur.com/i9P2qjs.png" group-title="generalist",sene web HD
 https://vdo2.pro-fhi.net:3297/stream/play.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/artehd.png" group-title="generalist",arte F HD
 https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8
@@ -447,6 +449,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/WQJ6Lbk.png" group-title="documentary",CRIME DISTRICT
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c2/Toute_l%27Histoire_%282013%29.svg/120px-Toute_l%27Histoire_%282013%29.svg.png" group-title="documentary",TOUTE L'HISTOIRE HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/bluezoomfr.png" group-title="sport",blue zoom F HD
 https://viamotionhsi.netplus.ch/live/eds/bluezoomfr/browser-HLS8/bluezoomfr.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/lequipe21.png" group-title="sport",La chaine L'EQUIPE
@@ -489,7 +493,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_it/live.livx/playli
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_1_en/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" group-title="sport",eurosport2 en HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/eurosport_2_en/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/large_MGGTV_LOGO_Vertical_81d21eee36.png" group-title="sport",MGGTV
+#EXTINF:-1 tvg-logo="https://freebox.cdn.scw.iliad.fr/small_MGGTV_LOGO_Vertical_81d21eee36.png" group-title="sport",MGGTV HD
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/lequipe21.png" group-title="sport",La chaine L'EQUIPE
 https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8
@@ -499,6 +503,8 @@ https://viamotionhsi.netplus.ch/live/eds/ab3/browser-HLS8/ab3.m3u8
 https://viamotionhsi.netplus.ch/live/eds/anixe/browser-HLS8/anixe.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/starhd.png" group-title="series",star ES HD
 https://viamotionhsi.netplus.ch/live/eds/starhd/browser-HLS8/starhd.m3u8
+#EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png" group-title="series",Serie Club HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/tcm.png" group-title="movies",TCM CINEMA HD
 https://viamotionhsi.netplus.ch/live/eds/tcm/browser-HLS8/tcm.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/syfyhd.png" group-title="movies",SciFi HD
@@ -525,7 +531,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/pl
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/pitchoun_tv/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Rai_Yoyo_-_Logo_2017.svg/250px-Rai_Yoyo_-_Logo_2017.svg.png" group-title="cartoons",Rai Yoyo
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rai_yoyo/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.imgur.com/pxFamLr.png" group-title="cartoons",Benin TV Junior
+#EXTINF:-1 tvg-logo="https://i.imgur.com/pxFamLr.png" group-title="cartoons",Benin TV Junior HD
 https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/escales.png" group-title="travel",TREK HD
 https://viamotionhsi.netplus.ch/live/eds/escales/browser-HLS8/escales.m3u8
@@ -565,10 +571,10 @@ https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/playlist.m3u8
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-logo="https://www.stingray.com/wp-content/uploads/2024/12/movie-music_logo.svg" group-title="music",Movie Music by STINGRAY HD
 https://799d3689.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X01vdmllTXVzaWNieVN0aW5ncmF5X0hMUw/f03a879d-41f6-4bf1-9e9d-c0985374a99a/3.m3u8
-#EXTINF:-1 tvg-logo="https://www.stingray.com/wp-content/uploads/2024/01/stingray_djazz.svg" group-title="music",dJazz STINGRAY HD
+#EXTINF:-1 tvg-logo="https://www.stingray.com/wp-content/uploads/2024/01/stingray_djazz.svg" group-title="music",STINGRAY djazz HD
 https://8af87da5.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X1N0aW5ncmF5REpBWlpfSExT/a1941365-77da-4bb2-98b2-307abbb35d4e/3.m3u8
-#EXTINF:-1 tvg-logo="https://www.stingray.com/wp-content/uploads/2024/01/stingray_classica.svg" group-title="music",Classica STINGRAY HD
-https://3b388da9.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X1N0aW5ncmF5Q2xhc3NpY2FfSExT/4547056c-4a43-4209-b017-81137f725997/3.m3u8
+#EXTINF:-1 tvg-logo="https://www.stingray.com/wp-content/uploads/2024/01/stingray_classica.svg" group-title="music",STINGRAY classica HD
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://static.epg.best/br/tracebrasil.br.png" group-title="music",TRACE BRASIL HD
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://assets.radioplayer.org/276/276377/11/4215-mst05n26.png" group-title="music",SWR DASDING HD
@@ -589,6 +595,8 @@ https://livekto.akamaized.net/hls/live/20000018/ktotv/master.m3u8
 https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/bibeltv01/bibeltv01.stream_1/chunks.m3u8
 #EXTINF:-1 tvg-logo="https://static.epg.best/de/k-tv.de.png" group-title="religion",K-TV HD
 https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/uVdKHMG.png" group-title="religion",Daystar TV HD
+https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/kto.png" group-title="religion",kto HD
 https://viamotionhsi.netplus.ch/live/eds/kto/browser-HLS8/kto.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/maxtv.png" group-title="Religion",DieuTV HD

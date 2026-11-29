@@ -276,10 +276,16 @@
     "img": "https://freebox.cdn.scw.iliad.fr/large_Mediaset_TG_Com24_296fc48738.png"
   },
   {
-    "name": "7info",
+    "name": "7info HD",
     "type": "news",
     "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
     "img": "https://i.imgur.com/jcl1nNR.png"
+  },
+  {
+    "name": "France24 spanish HD",
+    "type": "news",
+    "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
+    "img": "https://picserve.netplus.ch/channels/france24.png"
   },
   {
     "name": "BFM TV HD",
@@ -1236,13 +1242,13 @@
     "img": "https://assets-bundle.6cloud.fr/m6/24/svg-sprite/marginless.svg#tevareplay"
   },
   {
-    "name": "Benin web TV",
+    "name": "Benin web TV HD",
     "type": "generalist",
     "url": "https://stream.beninwebtv.bj/2/live/stream.m3u8",
     "img": "https://i.imgur.com/CYy4n0N.png"
   },
   {
-    "name": "sene web",
+    "name": "sene web HD",
     "type": "generalist",
     "url": "https://vdo2.pro-fhi.net:3297/stream/play.m3u8",
     "img": "https://i.imgur.com/i9P2qjs.png"
@@ -1342,6 +1348,12 @@
     "type": "documentary",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8",
     "img": "https://i.imgur.com/WQJ6Lbk.png"
+  },
+  {
+    "name": "TOUTE L'HISTOIRE HD",
+    "type": "documentary",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/c/c2/Toute_l%27Histoire_%282013%29.svg/120px-Toute_l%27Histoire_%282013%29.svg.png"
   },
   {
     "name": "blue zoom F HD",
@@ -1470,10 +1482,10 @@
     "img": "https://picserve.netplus.ch/channels/eurosport2.png"
   },
   {
-    "name": "MGGTV",
+    "name": "MGGTV HD",
     "type": "sport",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/mgg_tv/live.livx/playlist.m3u8",
-    "img": "https://freebox.cdn.scw.iliad.fr/large_MGGTV_LOGO_Vertical_81d21eee36.png"
+    "img": "https://freebox.cdn.scw.iliad.fr/small_MGGTV_LOGO_Vertical_81d21eee36.png"
   },
   {
     "name": "La chaine L'EQUIPE",
@@ -1498,6 +1510,12 @@
     "type": "series",
     "url": "https://viamotionhsi.netplus.ch/live/eds/starhd/browser-HLS8/starhd.m3u8",
     "img": "https://picserve.netplus.ch/channels/starhd.png"
+  },
+  {
+    "name": "Serie Club HD",
+    "type": "series",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png"
   },
   {
     "name": "TCM CINEMA HD",
@@ -1578,7 +1596,7 @@
     "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Rai_Yoyo_-_Logo_2017.svg/250px-Rai_Yoyo_-_Logo_2017.svg.png"
   },
   {
-    "name": "Benin TV Junior",
+    "name": "Benin TV Junior HD",
     "type": "cartoons",
     "url": "https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8",
     "img": "https://i.imgur.com/pxFamLr.png"
@@ -1698,15 +1716,15 @@
     "img": "https://www.stingray.com/wp-content/uploads/2024/12/movie-music_logo.svg"
   },
   {
-    "name": "dJazz STINGRAY HD",
+    "name": "STINGRAY djazz HD",
     "type": "music",
     "url": "https://8af87da5.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X1N0aW5ncmF5REpBWlpfSExT/a1941365-77da-4bb2-98b2-307abbb35d4e/3.m3u8",
     "img": "https://www.stingray.com/wp-content/uploads/2024/01/stingray_djazz.svg"
   },
   {
-    "name": "Classica STINGRAY HD",
+    "name": "STINGRAY classica HD",
     "type": "music",
-    "url": "https://3b388da9.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/V2Vkb1RWLWV1X1N0aW5ncmF5Q2xhc3NpY2FfSExT/4547056c-4a43-4209-b017-81137f725997/3.m3u8",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/stingray_classica/live.livx/playlist.m3u8",
     "img": "https://www.stingray.com/wp-content/uploads/2024/01/stingray_classica.svg"
   },
   {
@@ -1768,6 +1786,12 @@
     "type": "religion",
     "url": "https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8",
     "img": "https://static.epg.best/de/k-tv.de.png"
+  },
+  {
+    "name": "Daystar TV HD",
+    "type": "religion",
+    "url": "https://live-mcl.cdn01.net/smarttv/48vy43564/playlist.m3u8",
+    "img": "https://i.imgur.com/uVdKHMG.png"
   },
   {
     "name": "kto HD",
