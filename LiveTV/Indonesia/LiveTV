@@ -19056,12 +19056,6 @@
     "img": "https://i.imgur.com/WRoIfCr.png"
   },
   {
-    "name": "06. RCTI 1",
-    "type": "INDONESIA TV",
-    "url": "https://rplus.inisemar.my.id/rcti.m3u8",
-    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png"
-  },
-  {
     "name": "06. RCTI 2",
     "type": "INDONESIA TV",
     "url": "http://103.165.207.108:8000/play/a00e/index.m3u8",
@@ -19076,7 +19070,7 @@
   {
     "name": "05. MNCTV 1",
     "type": "INDONESIA TV",
-    "url": "https://rplus.inisemar.my.id/mnctv.m3u8",
+    "url": "http://103.165.207.108:8000/play/a00g/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png"
   },
   {
@@ -19088,7 +19082,7 @@
   {
     "name": "08. GTV 1",
     "type": "INDONESIA TV",
-    "url": "https://rplus.inisemar.my.id/gtv.m3u8",
+    "url": "http://103.165.207.108:8000/play/a00f/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png"
   },
   {
@@ -19098,34 +19092,16 @@
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png"
   },
   {
-    "name": "15. INEWS 1",
-    "type": "INDONESIA TV",
-    "url": "https://rplus.inisemar.my.id/inews.m3u8",
-    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png"
-  },
-  {
     "name": "SINDONEWS (MAX)",
     "type": "INDONESIA TV",
     "url": "https://proxy-v.rctiplus.id/live/web/sindonews/index.m3u8",
     "img": "https://mimipipi22.github.io/logo/nasional/sindonews.jpg"
   },
   {
-    "name": "07. SCTV 2",
-    "type": "INDONESIA TV",
-    "url": "https://vidio123.mikrofast.web.id/vidio/204/index.mpd",
-    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png"
-  },
-  {
     "name": "07. SCTV 1",
     "type": "INDONESIA TV",
     "url": "http://103.165.207.108:8000/play/a00b/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png"
-  },
-  {
-    "name": "03. INDOSIAR 2",
-    "type": "INDONESIA TV",
-    "url": "https://vidio123.mikrofast.web.id/vidio/205/index.mpd",
-    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png"
   },
   {
     "name": "03. INDOSIAR 1",
@@ -19143,12 +19119,6 @@
     "name": "20. MENTARI TV 2",
     "type": "INDONESIA TV",
     "url": "http://tvratu.my.id/nissa/index.mpd?id=8237&type=dash",
-    "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mentari.png"
-  },
-  {
-    "name": "20. MENTARI TV 1",
-    "type": "INDONESIA TV",
-    "url": "https://dsgtq5sngxkde.cloudfront.net/mentaritv/index.m3u8",
     "img": "https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mentari.png"
   },
   {
@@ -21928,6 +21898,12 @@
     "type": "Nasional 🇮🇩",
     "url": "http://proxy-v.rctiplus.id/live/GvisionTV/idx/index.m3u8",
     "img": "https://i.imgur.com/1zcrM6F.png"
+  },
+  {
+    "name": "Indosiar",
+    "type": "Nasional 🇮🇩",
+    "url": "https://vidio123.mikrofast.web.id/vidio/205/index.mpd",
+    "img": "https://i.imgur.com/CJajHRL.png"
   },
   {
     "name": "Magna Channel",
@@ -33273,6 +33249,12 @@
     "name": "INEWS",
     "type": "TV BackUP",
     "url": "https://beetv.my.id/xstreamx/rctiplus.m3u8?ch=inews",
+    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
+  },
+  {
+    "name": "SCTV",
+    "type": "TV BackUP",
+    "url": "https://vidio123.mikrofast.web.id/vidio/204/index.mpd",
     "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
   },
   {

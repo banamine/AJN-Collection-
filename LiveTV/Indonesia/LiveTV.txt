@@ -6019,11 +6019,6 @@ Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nont
 --------------------------------------------------
 
 Group: INDONESIA TV
-Name: 06. RCTI 1
-URL: https://rplus.inisemar.my.id/rcti.m3u8
-Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png
-Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
---------------------------------------------------
 Name: 06. RCTI 2
 URL: http://103.165.207.108:8000/play/a00e/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/rcti.png
@@ -6035,7 +6030,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 05. MNCTV 1
-URL: https://rplus.inisemar.my.id/mnctv.m3u8
+URL: http://103.165.207.108:8000/play/a00g/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mnctv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6045,7 +6040,7 @@ Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 08. GTV 1
-URL: https://rplus.inisemar.my.id/gtv.m3u8
+URL: http://103.165.207.108:8000/play/a00f/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/gtv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -6054,29 +6049,14 @@ URL: https://linier-inews.rctiplus.id/inews-sdi-avc1_450000=11-mp4a_96000=1.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
-Name: 15. INEWS 1
-URL: https://rplus.inisemar.my.id/inews.m3u8
-Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/INews.png
-Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
---------------------------------------------------
 Name: SINDONEWS (MAX)
 URL: https://proxy-v.rctiplus.id/live/web/sindonews/index.m3u8
 Logo: https://mimipipi22.github.io/logo/nasional/sindonews.jpg
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
-Name: 07. SCTV 2
-URL: https://vidio123.mikrofast.web.id/vidio/204/index.mpd
-Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png
-Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
---------------------------------------------------
 Name: 07. SCTV 1
 URL: http://103.165.207.108:8000/play/a00b/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/sctv.png
-Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
---------------------------------------------------
-Name: 03. INDOSIAR 2
-URL: https://vidio123.mikrofast.web.id/vidio/205/index.mpd
-Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/indosiar.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: 03. INDOSIAR 1
@@ -6091,11 +6071,6 @@ Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/play
 --------------------------------------------------
 Name: 20. MENTARI TV 2
 URL: http://tvratu.my.id/nissa/index.mpd?id=8237&type=dash
-Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mentari.png
-Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
---------------------------------------------------
-Name: 20. MENTARI TV 1
-URL: https://dsgtq5sngxkde.cloudfront.net/mentaritv/index.m3u8
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/mentari.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
@@ -13136,6 +13111,11 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: IDX
 URL: http://proxy-v.rctiplus.id/live/GvisionTV/idx/index.m3u8
 Logo: https://i.imgur.com/1zcrM6F.png
+Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
+--------------------------------------------------
+Name: Indosiar
+URL: https://vidio123.mikrofast.web.id/vidio/205/index.mpd
+Logo: https://i.imgur.com/CJajHRL.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: Magna Channel
@@ -22744,6 +22724,11 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 --------------------------------------------------
 Name: INEWS
 URL: https://beetv.my.id/xstreamx/rctiplus.m3u8?ch=inews
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
+--------------------------------------------------
+Name: SCTV
+URL: https://vidio123.mikrofast.web.id/vidio/204/index.mpd
 Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
