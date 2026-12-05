@@ -360,6 +360,24 @@
     "img": "https://i.imgur.com/Q0qL60o.png"
   },
   {
+    "name": "i24NEWS hebrew",
+    "type": "news",
+    "url": "https://i24newshebrew-cdn.encoders.immergo.tv/master.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png"
+  },
+  {
+    "name": "i24NEWS english",
+    "type": "news",
+    "url": "https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png"
+  },
+  {
+    "name": "i24NEWS arabic",
+    "type": "news",
+    "url": "https://i24newsarabic-cdn.encoders.immergo.tv/master.m3u8",
+    "img": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/LOGO_i24NEWS.png/330px-LOGO_i24NEWS.png"
+  },
+  {
     "name": "BFM TV HD",
     "type": "news",
     "url": "https://viamotionhsi.netplus.ch/live/eds/bfmtv/browser-HLS8/bfmtv.m3u8",
