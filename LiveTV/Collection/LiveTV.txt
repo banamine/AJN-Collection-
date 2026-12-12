@@ -105,19 +105,14 @@ URL: https://fastmedia-enquetesdechoc-rakuten.amagi.tv/hls/amagi_hls_data_rakute
 Logo: https://freebox.cdn.scw.iliad.fr/medium_E02656638_HHSEUK_007310_Flag_A_Overlay_Home_Screen_1_1_Sq_1000x1000px_Template_v02_copie_8aaa923ce1.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: Dokusat HD
-URL: https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
-Logo: https://i.postimg.cc/SQzVnq0S/dokusat.png
-Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
---------------------------------------------------
 Name: BBC Earth HD
 URL: https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist.m3u8
-Logo: https://static.epg.best/uk/bbcearth.uk.png
+Logo: https://pbs.twimg.com/profile_images/2029135026709749760/N1Hw5eEr.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: N24 Doku HD
 URL: https://w-n24doku2weltcms.akamaized.net/hls/live/2106400/N24Doku-SES/master.m3u8
-Logo: https://static.epg.best/de/N24Doku.de.png
+Logo: https://admin.senderinfo.de/images/srIkUz.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: CGTN documentary FHD
@@ -709,17 +704,17 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: ICI RDI Télé - Radio Canada HD
 URL: https://rcavlive.akamaized.net/hls/live/704025/xcanrdi/master.m3u8
-Logo: https://static.epg.best/ca/icitele.ca.png
+Logo: https://pbs.twimg.com/profile_images/1918312605472485376/bE31q9kW_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Welt der Wunder HD
 URL: https://wdw.iptv-playoutcenter.de/wdw/wdw1/playlist.m3u8
-Logo: https://static.epg.best/de/WeltDerWunder.de.png
+Logo: https://admin.senderinfo.de/images/iamqjx.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: RTL Luxembourg HD
 URL: https://stream.rtl.lu/data/live/tele/channel1/720p.m3u8
-Logo: https://static.epg.best/lu/RTL.bj.png
+Logo: https://pbs.twimg.com/profile_images/1651271217939087360/G9W-n6zI_400x400.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: DISCOVERY IT
@@ -729,17 +724,17 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: Giallo IT
 URL: https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
-Logo: https://static.epg.best/it/giallo.it.png
+Logo: https://admin.senderinfo.de/images/lo9ABk.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Real Time IT HD
 URL: https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
-Logo: https://static.epg.best/it/realtime.it.png
+Logo: https://admin.senderinfo.de/images/EdDfSY.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: RTVi HD
 URL: https://amg17233-amg17233c1-wisptv-us-6409.playouts.now.amagi.tv/playlist.m3u8
-Logo: https://static.epg.best/ru/RTVi.ru.png
+Logo: https://pbs.twimg.com/profile_images/2074077082796093440/00T1I8Ca_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: TV5Monde Europe HD
@@ -866,7 +861,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: KIKA HD
 URL: https://viamotionhsi.netplus.ch/live/eds/kikahd/browser-HLS8/kikahd.m3u8
-Logo: https://picserve.netplus.ch/channels/kika.png
+Logo: https://picserve.netplus.ch/channels/kikahd.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Nickelodeon
@@ -941,11 +936,6 @@ URL: http://bblackclassik.vedge.infomaniak.com/livecast/ik:bblackclassik/manifes
 Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: MDL Monde Du Loisir TV HD
-URL: http://tv.mondeduloisir.fr:1935/tixtv/smil:web.smil/playlist.m3u8
-Logo: https://www.mondeduloisir.fr/wp-content/uploads/2016/07/Logo3_URL_Slogan_Noir_MICRO.png
-Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
---------------------------------------------------
 Name: 750g TV
 URL: https://dyc8bdiow0oz1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-qique82ecf5q8/pcorn.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/c/c8/750g_logo.png
@@ -1003,17 +993,17 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: Food Network IT HD
 URL: https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
-Logo: https://static.epg.best/it/foodnetwork.it.png
+Logo: https://admin.senderinfo.de/images/JKA5NO.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: ClassTV MODA IT HD
 URL: https://de7w7o1fgdvs4.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-98ub43liqixi4/0e8e584b-60e7-4c2b-ab88-9db01211bf55/0.m3u8
-Logo: https://static.epg.best/it/classtvmoda.it.png
+Logo: https://admin.senderinfo.de/images/MAO0VS.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: HGTV HD
 URL: https://wbd-reverseproxy.zappr.stream/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/HGTV/CMAF/index.m3u8
-Logo: https://static.epg.best/it/hgtv.it.png
+Logo: https://admin.senderinfo.de/images/ghzTWe.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: QS24.TV HD
@@ -1023,7 +1013,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: time2Rlx HD
 URL: https://amg00735-amg00735c51-wedotv-eu-7283.playouts.now.amagi.tv/playlist.m3u8
-Logo: https://.png
+Logo: https://i.imgur.com/WYuW9I5.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: TV5MONDE Chefs HD
@@ -1168,11 +1158,6 @@ URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/syfy/live.livx/playlist.m3
 Logo: https://admin.senderinfo.de/images/4DiEUK.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: 13EME RUE HD
-URL: http://192.99.186.30/stream/251/index.m3u8
-Logo: https://thumb.wikimedia.org/wikipedia/fr/thumb/2/29/Logo_13e_Rue_%282017%29.svg/250px-Logo_13e_Rue_%282017%29.svg.png
-Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
---------------------------------------------------
 Name: ACTION
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
 Logo: https://admin.senderinfo.de/images/2JlMb5.png
@@ -1181,6 +1166,11 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 Name: Serie Club HD
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/serie_club/live.livx/playlist.m3u8
 Logo: https://thumb.wikimedia.org/wikipedia/fr/thumb/4/4c/Serieclub_%282012%29.svg/120px-Serieclub_%282012%29.svg.png
+Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
+--------------------------------------------------
+Name: 13EME RUE HD
+URL: http://92.5.166.217:3000/direct/1295685361
+Logo: https://admin.senderinfo.de/images/hfBG4P.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 
@@ -1282,17 +1272,17 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: Radio Italia tv
 URL: https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/stream03/streamPlaylist.m3u8
-Logo: https://picserve.netplus.ch/channels/radioitalia.png
+Logo: https://pbs.twimg.com/profile_images/1848648446502215680/-RR46Knd_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Deejay TV HD
 URL: https://streamcdng19-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S85984808/sMO0tz9Sr2Rk/index.m3u8
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://pbs.twimg.com/profile_images/875725697561620481/HfuW2-rZ_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: KISS KISS HD
 URL: https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8?FLID=1
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://kisskiss.it/wp-content/uploads/2026/01/logo_radio.png.webp
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Musig24 Schweizer musik schlager
@@ -1352,7 +1342,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: TRACE BRASIL HD
 URL: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracebrazuca-xiaomi/playlist.m3u8
-Logo: https://static.epg.best/br/tracebrasil.br.png
+Logo: https://pbs.twimg.com/profile_images/1410486042092843008/Nn8fyFta_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: SWR DASDING HD
@@ -1367,7 +1357,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: RTL102.5 HD
 URL: https://pb-xr8iccrw35yso.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-xr8iccrw35yso/4baf5509-b693-48bc-8e22-12496209477d/1.m3u8
-Logo: https://static.epg.best/it/rtl1025.it.png
+Logo: https://pbs.twimg.com/profile_images/1430098129702080512/nFxExVNB_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: M6music
@@ -1539,7 +1529,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: Al24news HD
 URL: https://cdn.live.easybroadcast.io/abr_corp/66_al24_u4yga6h/corp/66_al24_u4yga6h_1080p/chunks.m3u8
-Logo: https://picserve.netplus.ch/channels/al24news.png
+Logo: https://pbs.twimg.com/profile_images/2120514597882884096/qk2Hxy7X_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Haiti News HD
@@ -1569,7 +1559,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: tagesschau24 HD
 URL: https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://admin.senderinfo.de/images/OaVb3t.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: TVP info_ HD
@@ -1592,9 +1582,9 @@ URL: https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3
 Logo: https://admin.senderinfo.de/images/960pGD.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: GB News HD
+Name: GBN BRITAIN'S NEWS CHANNEL HD
 URL: https://live-gbnews.simplestreamcdn.com/live5/gbnews/bitrate1.isml/manifest.m3u8
-Logo: https://static.epg.best/gb/gbnews.gb.png
+Logo: https://pbs.twimg.com/profile_images/1571994202854100994/vYcqAgBG_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Bild TV HD
@@ -1624,7 +1614,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: 1+1 NEWS Ukrain
 URL: https://1936287162.rsc.cdn77.org/hls/54jCArWE/stream.m3u8
-Logo: https://static.epg.best/ua/1plus1.ua.png
+Logo: https://admin.senderinfo.de/images/bzYkcA.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: euronews. de HD
@@ -1644,7 +1634,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: CGTN français HD
 URL: https://dash4.antik.sk/live/test_cgtn_fra_tizen/playlist.m3u8
-Logo: https://static.epg.best/cn/CGTNfrench.cn.png
+Logo: https://pbs.twimg.com/profile_images/1246471206892519425/JTLuTudq_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: i24NEWS
@@ -1675,11 +1665,6 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 Name: European Broadcasting Service+
 URL: https://streams.prd.commavservices.eu/live/ebsplus/index.m3u8
 Logo: https://i.imgur.com/DIIRPNN.png
-Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
---------------------------------------------------
-Name: Antik info tv
-URL: https://dash4.antik.sk/live/test_infokanal_tizen/playlist.m3u8
-Logo: https://i.imgur.com/Q0qL60o.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: i24NEWS hebrew
@@ -1851,27 +1836,27 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: MATELE HD
 URL: https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://matele.tv/wp-content/uploads/2022/04/LOGO-MATELE-2021-HD-200DPI-FOND-277x156.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Reggio TV HD
-URL: https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/playlist.m3u8
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+URL: https://cdn10.streamshow.it/cloud-reggiotv/reggiotv/chunklist.m3u8
+Logo: https://is4-ssl.mzstatic.com/image/thumb/Purple116/v4/ba/6a/6b/ba6a6be6-927e-f691-104a-20373b9d52c0/AppIcon-0-0-1x_U007emarketing-0-0-0-5-0-0-sRGB-0-0-0-GLES2_U002c0-512MB-85-220-0-0.png/460x0w.webp
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: TRENTINO TV HD
 URL: https://tntv.fluid.stream/TrentinoTV/livestream/playlist.m3u8
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://pbs.twimg.com/profile_images/465835183187316738/mxB2Q7Ff_400x400.jpeg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: TELENORD
 URL: https://64b16f23efbee.streamlock.net/telenord/telenord/playlist.m3u8
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://pbs.twimg.com/profile_images/1554127952492855298/McV2Y5th_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: RADIO FRECCIA TV HD
 URL: https://streamcdnb1-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S3160845/0tuSetc8UFkF/chunklist.m3u8
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://cloud.rtl.it/assets/play.rtl.it/2.1.7/img/broadcaster/TV/17.svg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: TVD TV Découverte
@@ -1923,17 +1908,12 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: bibel tv HD
 URL: https://bibeltv01.iptv-playoutcenter.de/bibeltv01/bibeltv01.stream_all/bibeltv01/bibeltv01.stream_1/chunks.m3u8
-Logo: https://static.epg.best/de/bibeltv.de.png
+Logo: https://admin.senderinfo.de/images/TOgWhP.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: K-TV HD
 URL: https://streamcdnm1-a19bf41486254a3485a864c8b0c14fe1.msvdn.net/live/S28743697/LpD0q2aoyujI/chunklist_b3392000.m3u8
-Logo: https://static.epg.best/de/k-tv.de.png
-Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
---------------------------------------------------
-Name: Vatican media Europa
-URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/vatican_media_europa/live.livx/playlist.m3u8
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://admin.senderinfo.de/images/uYDkMq.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Daystar TV HD
@@ -2015,7 +1995,7 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: SPORTDIGITAL FREE HD german
 URL: https://jmp2.uk/stvp-DEAJ0500429A
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Logo: https://pbs.twimg.com/profile_images/1815351370658062336/_a5bXQT1_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: MotorVision+ HD
@@ -2035,17 +2015,17 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 --------------------------------------------------
 Name: FAST & FUNBOX HD
 URL: https://dash4.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
-Logo: https://static.epg.best/de/funbox.uk.png
+Logo: https://spiintl.com/data/files/kcfinderUploadDir/images/logo/fastandfunbox-logo.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: Sportitalia HD
 URL: https://d2jkw86a67nj1h.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/pb-dbb29xswlo1zn/9bbb3446-b6a8-411b-aca3-89273004b2c4/3.m3u8
-Logo: https://static.epg.best/it/sportitalia.it.png
+Logo: https://admin.senderinfo.de/images/O6OAb2.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: AUTOMOTO IT
 URL: https://d2d70kuzq4qhmm.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-nwqkjgrx3umyk/726c5407-75a8-4485-909e-c1d4d05c6754/1.m3u8
-Logo: https://static.epg.best/it/automoto.it.png
+Logo: https://pbs.twimg.com/profile_images/1180132667964219392/D-g5L2SW_400x400.jpg
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: AUTOMOTO HD
