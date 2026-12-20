@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-20 00:59:39",
+  "date": "2026-12-20 09:08:14",
   "channels": {
     "TV Aberta": [
       {
@@ -136,6 +136,13 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video05.logicahost.com.br/gbsstudio/gbsstudio/playlist.m3u8"
+      },
+      {
+        "name": "Canal 25 Jundiai",
+        "logo": "https://i.imgur.com/7igGMwH.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://stream01.msolutionbrasil.com.br/hls/canal25/live.m3u8"
       },
       {
         "name": "Canal 5 TR",
@@ -647,13 +654,6 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983.m3u8"
-      },
-      {
-        "name": "TV Arapuan",
-        "logo": "https://i.imgur.com/3395A2h.png",
-        "group": "Variedades",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
       },
       {
         "name": "TV Astral",
@@ -1731,13 +1731,6 @@
         "url": "http://186.219.52.187/seculo21/index.m3u8"
       },
       {
-        "name": "Rede Super TV",
-        "logo": "https://i.postimg.cc/KzBqPDvc/rede-supertv.jpg",
-        "group": "Religião",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://tv02.zas.media:1936/redesuper/redesuper/chunklist_w232136848.m3u8"
-      },
-      {
         "name": "Rede Vida",
         "logo": "https://i.imgur.com/mP1qfp2.png",
         "group": "Religião",
@@ -1873,27 +1866,6 @@
         "group": "Esportes",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/1080p-cc/index.m3u8"
-      },
-      {
-        "name": "ESPN",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/960px-ESPN_wordmark.svg.png",
-        "group": "Esportes",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "http://181.78.197.59:8000/play/a07z/index.m3u8"
-      },
-      {
-        "name": "ESPN 3",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/ESPN3_Logo.png/960px-ESPN3_Logo.png",
-        "group": "Esportes",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "http://181.78.197.59:8000/play/a081/index.m3u8"
-      },
-      {
-        "name": "ESPN 4",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/78/ESPN_4_logo.svg/960px-ESPN_4_logo.svg.png",
-        "group": "Esportes",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "http://181.78.197.59:8000/play/a07n/index.m3u8"
       },
       {
         "name": "RS SPORTS",
