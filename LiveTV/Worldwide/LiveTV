@@ -420,12 +420,6 @@
     "img": "https://i.imgur.com/TXJKwzZ.png"
   },
   {
-    "name": "Rede Classic",
-    "type": "Variedades",
-    "url": "https://srv2.zcast.com.br/redenovelas/redenovelas/playlist.m3u8",
-    "img": "https://i.postimg.cc/gjcYsML8/rede-classic.jpg"
-  },
-  {
     "name": "Rede CNT Rio de Janeiro",
     "type": "Variedades",
     "url": "http://186.219.52.187/cnt/index.m3u8",
@@ -568,6 +562,12 @@
     "type": "Variedades",
     "url": "https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983.m3u8",
     "img": "https://i.postimg.cc/90ZKy7ky/tv_aracati.jpg"
+  },
+  {
+    "name": "TV Arapuan",
+    "type": "Variedades",
+    "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8",
+    "img": "https://i.imgur.com/3395A2h.png"
   },
   {
     "name": "TV Astral",
@@ -850,6 +850,12 @@
     "type": "Variedades",
     "url": "https://video04.logicahost.com.br/isonata/isonata/chunklist_w910221052.m3u8",
     "img": "https://i.postimg.cc/bNK96RZH/tvsonata.png"
+  },
+  {
+    "name": "TV Sul Bahia",
+    "type": "Variedades",
+    "url": "https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8",
+    "img": "https://i.imgur.com/qM6nMWm.png"
   },
   {
     "name": "TV São Gabriel",
@@ -1210,6 +1216,12 @@
     "type": "Notícias",
     "url": "https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist1080-p.m3u8",
     "img": "https://i.postimg.cc/t4JPHdTj/jovem_pan.jpg"
+  },
+  {
+    "name": "Plena TV",
+    "type": "Notícias",
+    "url": "https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8",
+    "img": "https://i.imgur.com/lH4RT7b.png"
   },
   {
     "name": "Record News",
@@ -1786,12 +1798,6 @@
     "type": "Outdoor",
     "url": "https://bamus-lovenature-lg.amagi.tv/playlist.m3u8",
     "img": "https://i.imgur.com/JEDlYlh.png"
-  },
-  {
-    "name": "1001 Noites",
-    "type": "Shop",
-    "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8",
-    "img": "https://i.imgur.com/dWA9y2J.png"
   },
   {
     "name": "TV Parana Turismo",

@@ -1046,6 +1046,11 @@ URL: https://amg01391-amg01391c3-tcl-spain-5038.playouts.now.amagi.tv/playlist10
 Logo: https://i.postimg.cc/t4JPHdTj/jovem_pan.jpg
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
+Name: Plena TV
+URL: https://cdn.jmvstream.com/w/LVW-9591/LVW9591_PmXtgATnaS/playlist.m3u8
+Logo: https://i.imgur.com/lH4RT7b.png
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
 Name: Record News
 URL: http://170.83.16.50/RECORD_NEWS/index.m3u8
 Logo: https://i.imgur.com/HZDRG0K.png
@@ -1253,13 +1258,6 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Universal
 URL: https://644398c.ha.azioncdn.net/primary/tvuniversal_480p.sdp/playlist.m3u8
 Logo: https://i.imgur.com/TIsk5zN.png
-Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
---------------------------------------------------
-
-Group: Shop
-Name: 1001 Noites
-URL: https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
-Logo: https://i.imgur.com/dWA9y2J.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 
@@ -1623,11 +1621,6 @@ URL: https://redebrasil.nuvemplay.live/hls/stream.m3u8
 Logo: https://i.imgur.com/TXJKwzZ.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
-Name: Rede Classic
-URL: https://srv2.zcast.com.br/redenovelas/redenovelas/playlist.m3u8
-Logo: https://i.postimg.cc/gjcYsML8/rede-classic.jpg
-Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
---------------------------------------------------
 Name: Rede CNT Rio de Janeiro
 URL: http://186.219.52.187/cnt/index.m3u8
 Logo: https://i.imgur.com/jcasAmw.png
@@ -1746,6 +1739,11 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Aracati
 URL: https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983.m3u8
 Logo: https://i.postimg.cc/90ZKy7ky/tv_aracati.jpg
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
+Name: TV Arapuan
+URL: https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+Logo: https://i.imgur.com/3395A2h.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: TV Astral
@@ -1981,6 +1979,11 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Sonata
 URL: https://video04.logicahost.com.br/isonata/isonata/chunklist_w910221052.m3u8
 Logo: https://i.postimg.cc/bNK96RZH/tvsonata.png
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
+Name: TV Sul Bahia
+URL: https://live.cdn.upx.com/00046/myStream.sdp/playlist.m3u8
+Logo: https://i.imgur.com/qM6nMWm.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: TV São Gabriel
