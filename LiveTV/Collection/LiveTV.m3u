@@ -815,6 +815,8 @@ https://viamotionhsi.netplus.ch/live/eds/kto/browser-HLS8/kto.m3u8
 https://viamotionhsi.netplus.ch/live/eds/disneychannelde/browser-HLS8/disneychannelde.m3u8
 #EXTINF:-1 tvg-logo="https://moselle.tv/wp-content/uploads/2026/01/Logo-Moselle-TV-Couleur-2026-scaled.png" group-title="local",Moselle.tv
 https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B
+#EXTINF:-1 tvg-logo="https://pbs.twimg.com/profile_images/2029520069131153408/FeWcvI7i_400x400.jpg" group-title="weater",la chaîne météo
+https://meteoconsult-live-p2-cdn.hexaglobe.net/05879337cacabe83d2b436aa4d5d3e0e/6b295c05/meteoconsult/mclivepri_fre.smil/mclivepri_fre_576p.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france4hd.png" group-title="Child/music",France4 HD
 https://viamotionhsi.netplus.ch/live/eds/france4hd/browser-HLS8/france4hd.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/france5hd.png" group-title="travel documentary",France5 HD

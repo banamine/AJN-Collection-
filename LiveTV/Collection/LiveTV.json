@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-21 08:27:23",
+  "date": "2026-12-21 22:51:53",
   "channels": {
     "news": [
       {
@@ -2881,6 +2881,15 @@
         "group": "local",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://www.dailymotion.com/cdn/live/video/x9lgbik.m3u8?sec=K-H8hzRiqkeMay3GiMAWAlPII_95m7sOlZkmHDShGnZEJ4a3SvqKXLwbWerdjN0B"
+      }
+    ],
+    "weater": [
+      {
+        "name": "la chaîne météo",
+        "logo": "https://pbs.twimg.com/profile_images/2029520069131153408/FeWcvI7i_400x400.jpg",
+        "group": "weater",
+        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
+        "url": "https://meteoconsult-live-p2-cdn.hexaglobe.net/05879337cacabe83d2b436aa4d5d3e0e/6b295c05/meteoconsult/mclivepri_fre.smil/mclivepri_fre_576p.m3u8"
       }
     ],
     "Child/music": [
