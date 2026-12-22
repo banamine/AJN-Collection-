@@ -1261,6 +1261,13 @@ Logo: https://i.imgur.com/TIsk5zN.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 
+Group: Shop
+Name: 1001 Noites
+URL: https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8
+Logo: https://i.imgur.com/dWA9y2J.png
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
+
 Group: Séries
 Name: TV Series
 URL: https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
@@ -1621,6 +1628,11 @@ URL: https://redebrasil.nuvemplay.live/hls/stream.m3u8
 Logo: https://i.imgur.com/TXJKwzZ.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
+Name: Rede Brasil
+URL: https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/chunklist_w230245795.m3u8
+Logo: https://i.postimg.cc/rFzfZmQc/rede-brasil-tv.jpg
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
 Name: Rede CNT Rio de Janeiro
 URL: http://186.219.52.187/cnt/index.m3u8
 Logo: https://i.imgur.com/jcasAmw.png
@@ -1739,11 +1751,6 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Aracati
 URL: https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983.m3u8
 Logo: https://i.postimg.cc/90ZKy7ky/tv_aracati.jpg
-Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
---------------------------------------------------
-Name: TV Arapuan
-URL: https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
-Logo: https://i.imgur.com/3395A2h.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: TV Astral
@@ -1974,6 +1981,11 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Senado
 URL: http://170.83.16.50/TV_SENADO/index.m3u8
 Logo: https://i.imgur.com/duy6waL.png
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
+Name: TV Show Fortaleza
+URL: https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8
+Logo: https://static.wixstatic.com/media/9af6b8_e963e864c8fb40d3954f5c1c8cab1b40~mv2.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: TV Sonata
