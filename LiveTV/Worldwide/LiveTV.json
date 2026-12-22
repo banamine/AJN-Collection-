@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-22 11:00:58",
+  "date": "2026-12-22 21:02:37",
   "channels": {
     "TV Aberta": [
       {
@@ -670,6 +670,13 @@
         "url": "https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983.m3u8"
       },
       {
+        "name": "TV Arapuan",
+        "logo": "https://i.imgur.com/3395A2h.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
+      },
+      {
         "name": "TV Astral",
         "logo": "https://i.postimg.cc/6q74Y2BB/astral-tv.jpg",
         "group": "Variedades",
@@ -696,13 +703,6 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8"
-      },
-      {
-        "name": "TV Brasil Oeste",
-        "logo": "https://i.imgur.com/noqGfuy.png",
-        "group": "Variedades",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
       },
       {
         "name": "TV Brasil Sinop",
@@ -1387,6 +1387,13 @@
         "url": "http://170.83.16.50/BAND_NEWS/index.m3u8"
       },
       {
+        "name": "BM&C News",
+        "logo": "https://i.imgur.com/pOUY2Uz.png",
+        "group": "Notícias",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8"
+      },
+      {
         "name": "Canal 38",
         "logo": "https://i.imgur.com/co7TCWC.png",
         "group": "Notícias",
@@ -1820,13 +1827,6 @@
         "group": "Religião",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://cpbr.appflux.com.br:2000/hls/maranatalive1/maranatalive1.m3u8"
-      },
-      {
-        "name": "TV Padre Cicero",
-        "logo": "https://i.imgur.com/Y7b29VG.png",
-        "group": "Religião",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://video01.logicahost.com.br/tvpadrecicero/tvpadrecicero/playlist.m3u8"
       },
       {
         "name": "TV Pai Eterno",
