@@ -1205,12 +1205,12 @@ URL: http://92.5.166.217:3000/direct/1295685361
 Logo: https://admin.senderinfo.de/images/hfBG4P.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: CINE+ EMOTION
+Name: CINÉ+ EMOTION
 URL: http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8
 Logo: https://admin.senderinfo.de/images/94Njty.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: CINE+ FRISSON
+Name: CINÉ+ FRISSON
 URL: http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8
 Logo: https://admin.senderinfo.de/images/yve41C.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
@@ -1238,6 +1238,11 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 Name: CANAL+ BOX OFFICE
 URL: http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8
 Logo: https://admin.senderinfo.de/images/h6CA7H.png
+Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
+--------------------------------------------------
+Name: CINÉ+ classic
+URL: http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8
+Logo: https://admin.senderinfo.de/images/ydPg5a.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 
@@ -2016,7 +2021,7 @@ Logo: https://picserve.netplus.ch/channels/bluezoomde.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: eurosport1 de
-URL: http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
+URL: https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8
 Logo: https://picserve.netplus.ch/channels/eurosportde.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
@@ -2153,11 +2158,6 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 Name: La chaine L'EQUIPE
 URL: https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8
 Logo: https://picserve.netplus.ch/channels/lequipe21.png
-Source: https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8
---------------------------------------------------
-Name: eurosport1 D
-URL: https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8
-Logo: https://picserve.netplus.ch/channels/eurosportde.png
 Source: https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8
 --------------------------------------------------
 

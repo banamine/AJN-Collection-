@@ -1620,13 +1620,13 @@
     "img": "https://admin.senderinfo.de/images/hfBG4P.png"
   },
   {
-    "name": "CINE+ EMOTION",
+    "name": "CINÉ+ EMOTION",
     "type": "movie",
     "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_emotion_hd/index.m3u8",
     "img": "https://admin.senderinfo.de/images/94Njty.png"
   },
   {
-    "name": "CINE+ FRISSON",
+    "name": "CINÉ+ FRISSON",
     "type": "movie",
     "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_frisson_hd/index.m3u8",
     "img": "https://admin.senderinfo.de/images/yve41C.png"
@@ -1660,6 +1660,12 @@
     "type": "movie",
     "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/canal_box_office/index.m3u8",
     "img": "https://admin.senderinfo.de/images/h6CA7H.png"
+  },
+  {
+    "name": "CINÉ+ classic",
+    "type": "movie",
+    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/cine_classic/index.m3u8",
+    "img": "https://admin.senderinfo.de/images/ydPg5a.png"
   },
   {
     "name": "RMC STORY HD",
@@ -1778,7 +1784,7 @@
   {
     "name": "eurosport1 de",
     "type": "sport",
-    "url": "http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8",
+    "url": "https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8",
     "img": "https://picserve.netplus.ch/channels/eurosportde.png"
   },
   {
@@ -1942,12 +1948,6 @@
     "type": "sport",
     "url": "https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8",
     "img": "https://picserve.netplus.ch/channels/lequipe21.png"
-  },
-  {
-    "name": "eurosport1 D",
-    "type": "sport",
-    "url": "https://viamotionhsi.netplus.ch/live/eds/eurosportde/browser-HLS8/eurosportde.m3u8",
-    "img": "https://picserve.netplus.ch/channels/eurosportde.png"
   },
   {
     "name": "CARTOON NETWORK HD",
