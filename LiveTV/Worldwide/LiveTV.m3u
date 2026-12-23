@@ -199,6 +199,8 @@ http://186.219.52.187/tv_brasil/index.m3u8
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/BvSXPFDQ/tvbraasil-angola.jpg" group-title="Variedades",TV Brasil Angola
 https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.imgur.com/noqGfuy.png" group-title="Variedades",TV Brasil Oeste
+https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/VvJSKWZ2/1002663005-logo-2.jpg" group-title="Variedades",TV Brasil Sinop
 https://stmv7.voxtvhd.com.br/tvbrasilsinop/tvbrasilsinop/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/vLpm8tN.png" group-title="Variedades",TV BRICS Portuguese
@@ -361,8 +363,6 @@ https://stmv6.voxtvhd.com.br/tvnafilmes/tvnafilmes/playlist.m3u8
 https://stmv1.srvif.com/tvserie/tvserie/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/4N4xbjtY/canal-infatil-brasileiro.png" group-title="Infantil",Canal Infantil
 https://stmv1.voxtvhd.com.br/canalinfantil/canalinfantil/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg" group-title="Infantil",DumDum
-http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/WbMWR38h/fox-kids-network.jpg" group-title="Infantil",Fox Kids
 https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o
 #EXTINF:-1 tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="Infantil",Hallo Anime
@@ -545,6 +545,8 @@ https://video07.logicahost.com.br/rssports03/rssports03/playlist.m3u8
 https://video07.logicahost.com.br/rssports04/rssports04/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/c4zc1M6Y/rs-sport05.png" group-title="Esportes",RS SPORTS 5
 https://video07.logicahost.com.br/rssports05/rssports05/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png" group-title="Esportes",Xsports
+http://186.219.52.187/zoomoo/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/Tf0vweF.png" group-title="Música",KpopTV Play
 https://live.kpoptv.top/cdn/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.postimg.cc/zGdkPV39/tv-grande-natal.jpg" group-title="Música",TV Grande Natal

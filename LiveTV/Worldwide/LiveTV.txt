@@ -174,6 +174,11 @@ URL: https://video07.logicahost.com.br/rssports05/rssports05/playlist.m3u8
 Logo: https://i.postimg.cc/c4zc1M6Y/rs-sport05.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
+Name: Xsports
+URL: http://186.219.52.187/zoomoo/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
 
 Group: Filmes
 Name: AXN
@@ -308,11 +313,6 @@ Group: Infantil
 Name: Canal Infantil
 URL: https://stmv1.voxtvhd.com.br/canalinfantil/canalinfantil/playlist.m3u8
 Logo: https://i.postimg.cc/4N4xbjtY/canal-infatil-brasileiro.png
-Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
---------------------------------------------------
-Name: DumDum
-URL: http://186.219.52.187/zoomoo/index.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: Fox Kids
@@ -1769,6 +1769,11 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Brasil Angola
 URL: https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8
 Logo: https://i.postimg.cc/BvSXPFDQ/tvbraasil-angola.jpg
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
+Name: TV Brasil Oeste
+URL: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+Logo: https://i.imgur.com/noqGfuy.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: TV Brasil Sinop

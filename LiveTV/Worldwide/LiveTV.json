@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23 02:44:08",
+  "date": "2026-12-23 10:15:20",
   "channels": {
     "TV Aberta": [
       {
@@ -705,6 +705,13 @@
         "url": "https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8"
       },
       {
+        "name": "TV Brasil Oeste",
+        "logo": "https://i.imgur.com/noqGfuy.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+      },
+      {
         "name": "TV Brasil Sinop",
         "logo": "https://i.postimg.cc/VvJSKWZ2/1002663005-logo-2.jpg",
         "group": "Variedades",
@@ -1276,13 +1283,6 @@
         "group": "Infantil",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://stmv1.voxtvhd.com.br/canalinfantil/canalinfantil/playlist.m3u8"
-      },
-      {
-        "name": "DumDum",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg",
-        "group": "Infantil",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "http://186.219.52.187/zoomoo/index.m3u8"
       },
       {
         "name": "Fox Kids",
@@ -1936,6 +1936,13 @@
         "group": "Esportes",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video07.logicahost.com.br/rssports05/rssports05/playlist.m3u8"
+      },
+      {
+        "name": "Xsports",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png",
+        "group": "Esportes",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "http://186.219.52.187/zoomoo/index.m3u8"
       }
     ],
     "Música": [

@@ -600,6 +600,12 @@
     "img": "https://i.postimg.cc/BvSXPFDQ/tvbraasil-angola.jpg"
   },
   {
+    "name": "TV Brasil Oeste",
+    "type": "Variedades",
+    "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
+    "img": "https://i.imgur.com/noqGfuy.png"
+  },
+  {
     "name": "TV Brasil Sinop",
     "type": "Variedades",
     "url": "https://stmv7.voxtvhd.com.br/tvbrasilsinop/tvbrasilsinop/playlist.m3u8",
@@ -1084,12 +1090,6 @@
     "type": "Infantil",
     "url": "https://stmv1.voxtvhd.com.br/canalinfantil/canalinfantil/playlist.m3u8",
     "img": "https://i.postimg.cc/4N4xbjtY/canal-infatil-brasileiro.png"
-  },
-  {
-    "name": "DumDum",
-    "type": "Infantil",
-    "url": "http://186.219.52.187/zoomoo/index.m3u8",
-    "img": "https://upload.wikimedia.org/wikipedia/commons/c/c0/DumDum_logo.svg"
   },
   {
     "name": "Fox Kids",
@@ -1636,6 +1636,12 @@
     "type": "Esportes",
     "url": "https://video07.logicahost.com.br/rssports05/rssports05/playlist.m3u8",
     "img": "https://i.postimg.cc/c4zc1M6Y/rs-sport05.png"
+  },
+  {
+    "name": "Xsports",
+    "type": "Esportes",
+    "url": "http://186.219.52.187/zoomoo/index.m3u8",
+    "img": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Xsports_logo.png"
   },
   {
     "name": "KpopTV Play",
