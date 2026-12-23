@@ -373,7 +373,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Channel 52
-URL: http://str24.l9574.com/503.stream/tracks-v1a1/index.m3u8?%40ShamimHossainOfficial=
+URL: http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_52.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -400,11 +400,6 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: Channel S UK
 URL: https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/chsukoff.stream/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_s.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
-Name: Colors Bangla Cinema
-URL: https://livetv.shamon-cable.net:8443/Colors-bangla-cinema/index.m3u8
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_cinema.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Colors Bangla HD
@@ -477,9 +472,9 @@ URL: https://dish.porosh.com.bd/hls/jtvnews.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bangla_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Jalsha Movies HD
-URL: https://livetv.shamon-cable.net:8443/Jalsha-Movies/index.m3u8
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jalsha_movies_hd.png
+Name: Jalsha Bangla BD
+URL: https://dish.porosh.com.bd/hls/jalshabangla.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jalsha_bangla_bd.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: JTV Bangla
@@ -507,11 +502,6 @@ URL: http://27.124.71.27/T-Sports/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/matribhumi_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Me TV
-URL: http://103.175.242.10:8080/metv/index.m3u8
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/me_tv.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
 Name: Mohona TV
 URL: https://ay-obiram.emonsa4.workers.dev/mohona-tv.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mohona_tv.png
@@ -523,7 +513,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mon_ban
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Movie Bangla TV
-URL: https://bestiptv.bestiptv-pro.workers.dev/?url=http%3A%2F%2Falvetv.com%2Fmoviebanglatv%2F8080%2Findex.m3u8#skym3u.dev
+URL: http://alvetv.com/moviebanglatv/8080/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movie_bangla_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -628,7 +618,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/srk_tv.
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Star Jalsha HD
-URL: https://catchup.yuppcdn.net/amazonv2/36/preview/starjalsha/master/chunklist.m3u8
+URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_jalsha_hd_ads_only.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -694,6 +684,11 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 --------------------------------------------------
 
 Group: Bangla News
+Name: Ekattor TV
+URL: https://nkafmbewiff.gpcdn.net/tile_1/master.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_ekattor_tv.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
 Name: DBC News HD
 URL: https://ay-obiram.emonsa4.workers.dev/dbc-news.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bd_dbc_news.png
@@ -889,6 +884,11 @@ URL: https://tvsen6.aynaott.com/skynature/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sky_nature.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
+Name: Adventure Earth
+URL: https://autentic-adventure-earth-1-gb.lg.wurl.tv/playlist.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/adventure_earth.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
 Name: Autentic Adventure Earth
 URL: https://a57e9c69976649b582a8d7604c00e69a.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RlaxxTV-eu_AdventureEarth/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/autentic_adventure_earth_english_german.png
@@ -995,7 +995,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/autenti
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: True History
-URL: https://linear-188.frequency.stream/dist/xumo/188/hls/master/playlist.m3u8
+URL: https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/true_history.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -1371,11 +1371,6 @@ Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 Name: Rupashi Bangla TV (720p)
 URL: https://app24.jagobd.com.bd/c3VydmVyX8RpbEU9Mi8xNy8yMFDEEHGcfRgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcEdsEfeDeKiNkVN3PTOmdFseWRtaW51aiPhnPTI2/ruposhibangla.stream/playlist.m3u8
 Logo: https://jiotvimages.cdn.jio.com/dare_images/images/Rupashi_Bangla.png
-Source: https://iptv-org.github.io/iptv/countries/bd.m3u
---------------------------------------------------
-Name: Star Jalsha HD (720p)
-URL: https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starjalsha.smil/chunklist_b1928000.m3u8
-Logo: https://i.imgur.com/IlufzR5.png
 Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
 Name: Zee Bangla HD (720p)
@@ -3979,7 +3974,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_chha
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: DD Himachal Pradesh
-URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8
+URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8?
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_himachal_pradesh.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -4118,11 +4113,6 @@ URL: https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_cineplex_hd.webp
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Star Gold Select HD
-URL: https://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_gold_select.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
 Name: B4U Movies
 URL: https://fta.ektv.in/live/43/43_0.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/b4u_movies.png
@@ -4239,12 +4229,12 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mh_one_
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: NH BollyFlix
-URL: https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/ece6e311-8eb0-4fdf-8378-d337cba07ec2/0.m3u8
+URL: https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/d47d1910-8862-4b83-a8a6-00ac11307859/0.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mov_nh_bollyflix.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: PITAARA MOVIES
-URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8?
+URL: https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mov_pitaara_movies.webp
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -4459,7 +4449,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/vision_
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Zoom
-URL: https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
+URL: https://d2esfk1pb9cdob.cloudfront.net/chunklist_1.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zoom.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -4504,7 +4494,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnbc_aw
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: CNBC TV18
-URL: https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/master.m3u8
+URL: https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnbc_tv18.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -4566,11 +4556,6 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: Bharat 24
 URL: https://fta.ektv.in/live/104/104_0.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_bharat_24.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
-Name: Bharat AtoZ
-URL: https://live.ekamraott.com/4tv/bharata2z/index.m3u8
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bharat_atoz.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Bharat Express
@@ -4799,7 +4784,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/surya_s
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Swaraj Express SMBC
-URL: https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8
+URL: https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8?ads.channel=6435&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=NEWS&ads.channel_name=SwarajExpressSMBC&ads.language=HIN&ads.user=0
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/swaraj_express_smbc.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -4926,6 +4911,11 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: GTC Punjabi UK
 URL: https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gtc_punjabi_uk.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
+Name: Pardesi TV
+URL: http://stream.pardesitv.online/pardesi/index.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ent_pardesi_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: PTC PUNJABI
@@ -5278,7 +5268,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fuse.pn
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Get.Factual
-URL: https://d1nhni5l2n8hjt.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rzh07me7cf8x7/gf.m3u8
+URL: https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/get_factual.jpg
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -5338,7 +5328,7 @@ Logo: https://www.parsatv.com/index_files/channels/keytvflorida.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Life Downunder
-URL: https://wtfn-lifedownunder-1-nz.samsung.wurl.tv/playlist.m3u8
+URL: https://wtfn-lifedownunder-1-au.samsung.wurl.tv/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/life_downunder.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -5355,11 +5345,6 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: Mayday: Air Disaster
 URL: https://d1vx4007e1im6x.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-dky7xycz2xs4b/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mayday_air_disaster.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
-Name: MediBizTV
-URL: https://43wrzjnpqoxe-hls-live.wmncdn.net/marinebiztvlive/marinebiztvlive/playlist.m3u8
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/medibiztv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: MTV
@@ -5413,7 +5398,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/positiv
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: PowerNation TV
-URL: http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/63b48016d9dd51000828fa37livestitch/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b6275-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=534f5abf-183b-4b07-88d8-ba60af3de510&profilesFromStream=true
+URL: https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991291
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/powernation_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -5503,7 +5488,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/unchain
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Unidentified
-URL: https://d3ify425qsio2d.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/Unidentified-prod/playlist.m3u8
+URL: https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/unidentified.jpg
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -5620,7 +5605,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/euronew
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Global News (US)
-URL: https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8
+URL: https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/global_news.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -5787,6 +5772,11 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: ABC Sport in 90 Seconds
 URL: https://c.mjh.nz/sport_in_90_seconds
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/abc_sport_in_90_seconds.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
+Name: 100% News
+URL: http://85.238.112.40:8810/hls_sec/239.33.16.32-.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/100_percent_news.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: The Weather Channel
@@ -6059,7 +6049,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Boomerang
-URL: http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+URL: http://41.205.93.154/BOOMERANG/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/boomerang.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6144,7 +6134,7 @@ Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/35/Boomerang_2014_l
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Cartoon Classics
-URL: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8
+URL: https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8?ads.channel=6591&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.channel_name=CartoonTVClassics&ads.language=ENG&ads.user=0
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_classics.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6189,7 +6179,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/all_bab
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Baby Shark TV (Pinkfong)
-URL: https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8
+URL: https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/baby_shark_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6269,7 +6259,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peques_
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Plim Plim
-URL: http://45.70.168.162:1503/play/a02a/index.m3u8
+URL: http://200.115.120.1:8000/play/ca091/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/plim_plim.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6314,7 +6304,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_tooku
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Toon Goggles Junior
-URL: https://d3i6upqaqzosi1.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9k42dil136v1e-prod/tg/jr_us/tg_jr_us.m3u8
+URL: https://d3i6upqaqzosi1.cloudfront.net/tg/jr_us/tg_jr_us.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_toon_goggles_junior.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6339,7 +6329,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Discovery Kids Latin America
-URL: http://181.224.200.5:2277/play/a00o/index.m3u8
+URL: http://38.224.231.176:8000/play/a01j/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/discovery_kids.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6499,12 +6489,12 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mňau_t
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: The Pet Collective
-URL: https://the-pet-collective-international-it.samsung.wurl.tv/playlist.m3u8
+URL: https://the-pet-collective-international-in.samsung.wurl.tv/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_pet_collective.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: The Pet Collective International
-URL: https://the-pet-collective-international-mx.samsung.wurl.tv/playlist.m3u8
+URL: https://the-pet-collective-international-au.samsung.wurl.tv/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_pet_collective_international.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6571,11 +6561,6 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: Clan (RTVE)
 URL: https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/clan_rtve.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
-Name: Cula4
-URL: http://41.180.140.146:4200/bysid/2106
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Cula4_Purple_2022_%281%29.svg/960px-Cula4_Purple_2022_%281%29.svg.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Discovery Kids Brazil
@@ -6704,7 +6689,7 @@ Logo: http://casomsapi.smartmobiletv.in/uploads/channels/channel_167_1722074469.
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Toon Goggles
-URL: https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=36
+URL: https://d1eg24xrsfr6kv.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-b4b1bzxkt1uzo-prod/tg/tg/tg.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_toon_goggles.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6739,7 +6724,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/xtrema_
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Zarok TV
-URL: https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8
+URL: https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zarok_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -6882,11 +6867,6 @@ URL: http://tv.cloudcdn.me:80/live.ts?channelId=198&uid=4166&deviceMac=00%3A1A%3
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Star Movies Select
-URL: https://livetv.shamon-cable.net:8443/Star-movies-select/index.m3u8
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_movies_select.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
 Name: Sony PIX
 URL: https://drk6xq0vhn.gpcdn.net/hls/sony_pix_t8pz2vb6gd4ry1m.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png
@@ -6947,11 +6927,6 @@ URL: https://jmp2.uk/stvp-US2000012KX
 Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US2000012KX_20260819T010653SQUARE.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Genie K-Movie
-URL: https://jmp2.uk/stvp-US200001137
-Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US200001137_20260819T010646SQUARE.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
 Name: HBO Sur ²
 URL: http://45.188.229.33:8000/play/a12r/index.m3u8
 Logo: https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica-mediano.png
@@ -6988,7 +6963,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/action_
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Best Thriller TV
-URL: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ce168a85-c8d4-41d6-a597-cc8fd7baddd9/manifest.m3u8
+URL: https://streams2.sofast.tv/ptnr-yupptv/title-BEST_THRILLER_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ce168a85-c8d4-41d6-a597-cc8fd7baddd9/manifest.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/best_thriller_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -7003,8 +6978,13 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Bang Bang TV
-URL: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
+URL: https://streams.sofast.tv/ptnr-yupptv/title-BANG-BANG-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
+Name: American Horrors
+URL: http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/american_horrors.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Cinevault Murder and Mayhem
@@ -7040,11 +7020,6 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: Grjngo Western Movies
 URL: https://amogonetworx-grjngo-2-eu.plex.wurl.tv/2000.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/grjngo_western_movies.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
-Name: Cowboy Movie Channel
-URL: https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4434fd47-6d46-43e9-b132-fab122edc732/manifest.m3u8?ads.channel=6593&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=MOVIES&ads.channel_name=CowboyMovieChannel&ads.language=ENG&ads.user=0
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Wild West TV
@@ -7098,7 +7073,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: MyTime Movie Network
-URL: https://mytime-tcl.amagi.tv/1080p-en-cc/index.m3u8
+URL: https://appletree-mytime-samsungmexico.amagi.tv/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mytime_movie_network.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -7203,7 +7178,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gravita
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: GREAT! Movies
-URL: https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
+URL: https://amg01753-narrativeentert-greatmovies-samsunguk-7z6eh.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatmovies-samsunguk/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/great_movies.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -7291,11 +7266,6 @@ Name: TV Direct 13
 URL: https://oqgdrog4d4rm-hls-live.5centscdn.com/tvdirect/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tv_direct_13.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
-Name: Movie Bangla
-URL: http://alvetv.com/moviebanglatv/8080/index.m3u8
-Logo: https://www.jagobd.com/wp-content/uploads/2016/02/moviebangla.jpg?x50681
-Source: https://iptv-org.github.io/iptv/countries/bd.m3u
 --------------------------------------------------
 
 Group: Music
@@ -7564,11 +7534,6 @@ URL: https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/video_mix_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Vintage Radio Tv
-URL: https://5f22d76e220e1.streamlock.net/vintageradiotv/vintageradiotv/playlist.m3u8
-Logo: https://i.imgur.com/n3LtBNT.jpg
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
 Name: Wavez FM
 URL: https://media.streambrothers.com:1936/uszqnhpjpa/uszqnhpjpa/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/wavez_fm.png
@@ -7657,6 +7622,11 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: BOX TV
 URL: http://213.91.179.28:8000/play/a0an
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/box_tv.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
+Name: Cadena Elite
+URL: https://cloudvideo.servers10.com:8081/8004/index.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cadena_elite.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Cedros TV
@@ -7829,19 +7799,19 @@ URL: http://186.148.196.100:8000/play/a02z
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/v_classic_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Venus Media
-URL: https://tigocloud.desdeparaguay.net/venusmedia/venusmedia/playlist.m3u8
-Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/venus_media.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
 Name: Vevo Pop
-URL: https://amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8
+URL: https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_vevo_pop.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Video Tour Channel
 URL: http://k4.usastreams.com/videotour/videotour/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/video_tour_channel.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
+Name: VIP TV
+URL: https://vs20.live.opencaster.com/viptvaruba_01e417ae/index.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/vip_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Vision Television
@@ -8035,7 +8005,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/company
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Radio Norba TV
-URL: https://stream12.xdevel.com/video0s975885-2349/stream/playlist_dvr.m3u8
+URL: https://router.xdevel.com/video0s975885-462/stream/playlist_dvr.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/radio_norba_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -8455,12 +8425,12 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/powertr
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Power Türk Akustik
-URL: https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
+URL: https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/power_trk_akustik.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Power Türk Taptaze
-URL: https://livetv.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
+URL: https://listen.powerapp.com.tr/pturktaptaze/taptaze.smil/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/power_trk_taptaze.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -8485,7 +8455,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/number_
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Number 1 Damar
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e198784bdc_1/playlist.m3u8
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e19877b340.smil/chunklist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/number_1_damar.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -8495,7 +8465,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/number_
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Number 1 Ask
-URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8
+URL: https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e18f9c54e6.smil/chunklist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/number_1_ask.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -9147,11 +9117,6 @@ URL: https://5c7b683162943.streamlock.net:443/live/ngrp:bahrainquran_all/chunkli
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bahrain_quran.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Izzah TV
-URL: https://streaming.radiosalamjambi.com/izzahtv.m3u8
-Logo: https://i.imgur.com/my7aqLc.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
 Name: Mahaasin TV
 URL: https://mahaasintv.livebox.co.in/mahaasintvhls/mahaasintv.m3u8
 Logo: https://i.imgur.com/wdfdKvC.png
@@ -9666,13 +9631,13 @@ URL: https://hncfree-samsungau.amagi.tv/playlist.m3u8
 Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
 Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: Trace Sport
-URL: https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
+Name: MTRSPT
+URL: https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
 Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
 Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: MTRSPT
-URL: https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/amg02873-kravemedia-mtrspt1-sportstribal/playlist.m3u8
+Name: Trace Sport
+URL: https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
 Source: https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -9744,6 +9709,11 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: Setanta Sports 3
 URL: http://85.117.61.84/setanta3/index.m3u8
 Logo: https://static.wikia.nocookie.net/logopedia/images/b/bc/Setanta_Sports_3_2023.svg/revision/latest?cb=20230804060013
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
+Name: Setanta Sports+ 2
+URL: http://85.117.61.84/setanta2/index.m3u8
+Logo: https://i.imgur.com/ZtoZQUV.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: PTV Sports
@@ -9861,6 +9831,11 @@ URL: http://185.121.1.163:8083/FootballHD/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/futbol.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
+Name: INFO SPORTS 1
+URL: http://99.27.51.147:8080/Infosport/index.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sport.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
 Name: MUTV
 URL: https://fastly.live.brightcove.com/6374054671112/eu-west-1/6058004203001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiYXplMnp5LmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiNjA1ODAwNDIwMzAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU4MDA0MjAzMDAxIl0sImp0aSI6IjYzNzQwNTQ2NzExMTIifQ.3FmuTna3DAmY7xlhK5fk6LMrosrtrR5VsU2QOgYO5y4/playlist-hls.m3u8
 Logo: https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1834.png
@@ -9912,7 +9887,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fight_l
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: MMA-TV.com
-URL: https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8
+URL: https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mmatvcom.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -9977,7 +9952,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nhl_net
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Golf Channel
-URL: http://45.5.116.228:8000/play/a0h1/index.m3u8
+URL: https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/golf_channel.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -10046,6 +10021,11 @@ URL: https://e8d2c508ef1e469db82ceacd3c2685bc.mediatailor.us-west-2.amazonaws.co
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/poker_poker_night_in_america.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
+Name: Sports Fishing
+URL: https://amg00585-amg00585c12-sportstribal-emea-5521.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-sportsfishing-sportstribalemea/playlist.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_sports_fishing.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
 Name: Sports Fishing TV
 URL: https://ay-obiram.emonsa4.workers.dev/sports-fishing-tv.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fishing_sports_fishing_tv.png
@@ -10057,7 +10037,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/strongm
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Strongman Champions League
-URL: https://rightsboosterltd-scl-1-be.samsung.wurl.tv/playlist.m3u8
+URL: https://rightsboosterltd-scl-2-eu.rakuten.wurl.tv/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_strongman_champions_league.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -10094,6 +10074,11 @@ Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3
 Name: Abaza TV
 URL: https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/abaza_tv.png
+Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
+--------------------------------------------------
+Name: ACE TV
+URL: https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/playlist.m3u8
+Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_ace_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Al Iraqia Sport
@@ -10151,11 +10136,6 @@ URL: https://5790d294af2dc.streamlock.net/CBNVI/CBNVI/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cbn_tv.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
-Name: CCTV-5+
-URL: http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
-Logo: https://i.imgur.com/OK8mdJV.png
-Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
---------------------------------------------------
 Name: Claro Sports
 URL: http://45.171.64.30:6060/play/a00w/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/claro_sports.png
@@ -10202,7 +10182,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_4.
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: ESPN 5
-URL: http://181.78.49.113:9999/play/a07f/index.m3u8
+URL: http://45.228.234.30:16000/play/a02o/index.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_5.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -10222,7 +10202,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_ar
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: ESPN CO
-URL: http://181.78.8.199:8000/play/a0b1/index.m3u8
+URL: http://181.205.130.194:4000/play/a08n
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_co.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -10357,12 +10337,12 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hoop_tv
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Hub Sports 1
-URL: https://rgkkw.live:443/live/1Aoen7elp5/IgMJ60tmAa/148158.ts
+URL: https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148158.ts
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hub_sports_1.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Hub Sports 4
-URL: https://rgkkw.live:443/live/1Aoen7elp5/IgMJ60tmAa/148161.ts
+URL: https://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/148161.ts
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hub_sports_4.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -10427,7 +10407,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/max_spo
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Max Sport 2
-URL: http://213.91.179.28:8000/play/a0at
+URL: http://77.46.130.252:99/maxsport2
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/max_sport_2.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -10547,7 +10527,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sport_2
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: Sport 2 (Ukraine)
-URL: http://88.212.7.14/live/sport2_hun/index.m3u8
+URL: http://88.212.7.14/live/sport2_cz_avc_25p/playlist.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sport_2.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
@@ -10674,7 +10654,7 @@ Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/travel_
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
 Name: The Explorers
-URL: https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
+URL: https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 Logo: https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_explorers.png
 Source: https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u
 --------------------------------------------------
