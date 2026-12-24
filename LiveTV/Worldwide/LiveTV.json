@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 20:54:38",
+  "date": "2026-12-25 02:30:21",
   "channels": {
     "TV Aberta": [
       {
@@ -1659,6 +1659,13 @@
         "group": "Religião",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video04.logicahost.com.br/tvavivandonacoes/tvavivandonacoes/playlist.m3u8"
+      },
+      {
+        "name": "Canaã News TV",
+        "logo": "https://i.postimg.cc/9fKggKJZ/cana-news.png",
+        "group": "Religião",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://video10.logicahost.com.br/canaanews/canaanews/playlist.m3u8"
       },
       {
         "name": "Despertar TV",
