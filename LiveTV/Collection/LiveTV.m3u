@@ -273,6 +273,8 @@ https://viamotionhsi.netplus.ch/live/eds/bbc2/browser-HLS8/bbc2.m3u8
 https://viamotionhsi.netplus.ch/live/eds/bbc3cbbc/browser-HLS8/bbc3cbbc.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/bbc4cbeebies.png" group-title="generalist",BBC FOUR CBeebies HD
 https://viamotionhsi.netplus.ch/live/eds/bbc4cbeebies/browser-HLS8/bbc4cbeebies.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/itv.png" group-title="generalist",itv1 HD
+http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/itv2.png" group-title="generalist",itv2 HD
 https://viamotionhsi.netplus.ch/live/eds/itv2/browser-HLS8/itv2.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/itv3.png" group-title="generalist",itv3 HD
@@ -409,8 +411,6 @@ https://viamotionhsi.netplus.ch/live/eds/t18/browser-HLS8/t18.m3u8
 https://viamotionhsi.netplus.ch/live/eds/d17/browser-HLS8/d17.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/artehd.png" group-title="generalist",arte F HD
 https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8
-#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/itv.png" group-title="generalist",itv1 HD
-http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/channel4.png" group-title="generalist",channel4 HD
 https://viamotionhsi.netplus.ch/live/eds/channel4/browser-HLS8/channel4.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/canal9.png" group-title="regional",Canal9 HD
@@ -655,6 +655,8 @@ http://edge01.cdn.omxx.net/live/fr/fr/unit/foot/index.m3u8
 http://edge01.cdn.omxx.net/live/fr/fr/unit/rmc_sport_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosport2.png" group-title="sport",EUROSPORT 2 fr
 http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
+#EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/eurosportde.png" group-title="sport",EUROSPORT1
+http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/lequipe21.png" group-title="sport",La chaine L'EQUIPE
 https://viamotionhsi.netplus.ch/live/eds/lequipe21/browser-HLS8/lequipe21.m3u8
 #EXTINF:-1 tvg-logo="https://picserve.netplus.ch/channels/cartoonnetwork.png" group-title="cartoons",CARTOON NETWORK HD

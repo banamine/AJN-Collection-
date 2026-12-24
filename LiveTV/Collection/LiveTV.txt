@@ -544,6 +544,11 @@ URL: https://viamotionhsi.netplus.ch/live/eds/bbc4cbeebies/browser-HLS8/bbc4cbee
 Logo: https://picserve.netplus.ch/channels/bbc4cbeebies.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
+Name: itv1 HD
+URL: http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
+Logo: https://picserve.netplus.ch/channels/itv.png
+Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
+--------------------------------------------------
 Name: itv2 HD
 URL: https://viamotionhsi.netplus.ch/live/eds/itv2/browser-HLS8/itv2.m3u8
 Logo: https://picserve.netplus.ch/channels/itv2.png
@@ -882,11 +887,6 @@ Source: https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netpl
 Name: arte F HD
 URL: https://viamotionhsi.netplus.ch/live/eds/artehd/browser-HLS8/artehd.m3u8
 Logo: https://picserve.netplus.ch/channels/artehd.png
-Source: https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8
---------------------------------------------------
-Name: itv1 HD
-URL: http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
-Logo: https://picserve.netplus.ch/channels/itv.png
 Source: https://github.com/iptv-ch/iptv-ch.github.io/raw/refs/heads/master/netplus.m3u8
 --------------------------------------------------
 Name: channel4 HD
@@ -2200,6 +2200,11 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 Name: EUROSPORT 2 fr
 URL: http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_2/index.m3u8
 Logo: https://picserve.netplus.ch/channels/eurosport2.png
+Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
+--------------------------------------------------
+Name: EUROSPORT1
+URL: http://edge01.cdn.omxx.net/live/fr/fr/unit/eurosport_1/index.m3u8
+Logo: https://picserve.netplus.ch/channels/eurosportde.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: La chaine L'EQUIPE
