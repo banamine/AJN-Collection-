@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 20:58:03",
+  "date": "2026-12-26 02:35:34",
   "channels": {
     "TV Aberta": [
       {
@@ -661,13 +661,6 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983.m3u8"
-      },
-      {
-        "name": "TV Arapuan",
-        "logo": "https://i.imgur.com/3395A2h.png",
-        "group": "Variedades",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8"
       },
       {
         "name": "TV Astral",
@@ -1627,6 +1620,13 @@
         "group": "Entretenimento",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8"
+      },
+      {
+        "name": "TV Vicosa",
+        "logo": "https://i.imgur.com/TZF55f9.png",
+        "group": "Entretenimento",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8"
       },
       {
         "name": "TV Zoom",
