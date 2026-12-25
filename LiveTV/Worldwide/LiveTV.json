@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 10:06:57",
+  "date": "2026-12-25 20:58:03",
   "channels": {
     "TV Aberta": [
       {
@@ -577,6 +577,13 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8"
+      },
+      {
+        "name": "SBT Interior",
+        "logo": "https://i.imgur.com/IkZfa4j.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
       },
       {
         "name": "SBT Nacional",
@@ -2119,15 +2126,6 @@
         "group": "Outdoor",
         "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
         "url": "https://bamus-lovenature-lg.amagi.tv/playlist.m3u8"
-      }
-    ],
-    "Shop": [
-      {
-        "name": "1001 Noites",
-        "logo": "https://i.imgur.com/dWA9y2J.png",
-        "group": "Shop",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
       }
     ],
     "Viagem": [
