@@ -1,6 +1,3223 @@
 {
-  "date": "2026-12-25 10:00:20",
+  "date": "2026-12-25 20:56:49",
   "channels": {
+    "Uncategorized": [
+      {
+        "name": "PUTERA PERLIS MULTIMEDIA",
+        "logo": "https://lh4.ggpht.com/f-zQdGn5dAUEybjbCJ94QTfabrzijJBNcADcaWn5dCoA3isCWrnN7-Pj0C73wSCbmHQ=w300",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://youtube"
+      },
+      {
+        "name": "BRUNEI AUDIO🇧🇳",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/thumb/4/48/Radio_Televisyen_Brunei.svg/1200px-Radio_Televisyen_Brunei.svg.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://youtube.com"
+      },
+      {
+        "name": "Unnamed Channel",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5093/default_ott.mpd"
+      },
+      {
+        "name": "Falastini TV (1080p)",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
+        "url": "https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8"
+      },
+      {
+        "name": "Palestine Edu (1080p)",
+        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
+        "url": "https://pbc.furrera.ps/PalestineEDU/index.m3u8"
+      },
+      {
+        "name": "Korean Central Television / Đài Truyền Hình Trung uơng Triều Tiên (KCTV)",
+        "logo": "https://i.imgur.com/p02AEOF.png",
+        "group": "Uncategorized",
+        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
+        "url": "https://kctv.koryofront.org/stream/index.m3u8"
+      }
+    ],
+    "RELIGI": [
+      {
+        "name": "LIVE MAKKAH",
+        "logo": "https://t3.ftcdn.net/jpg/09/65/00/32/360_F_965003211_5kFkgnZqmEKpIZ3ALIE2JCVqS8K3aaY8.jpg",
+        "group": "RELIGI",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://m.live.net.sa:1935/live/quran/gmswf.m3u8"
+      },
+      {
+        "name": "LIVE MADINAH",
+        "logo": "https://www.freepnglogos.com/uploads/masjid-png/png-masjid-nabawi-transparent-masjid-nabawi-images-28.png",
+        "group": "RELIGI",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8"
+      }
+    ],
+    "ASTRO AUDIO": [
+      {
+        "name": "HITZ FM",
+        "logo": "https://pictr.com/images/2025/01/20/xppvO6.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/121/default_primary.mpd"
+      },
+      {
+        "name": "MY FM",
+        "logo": "https://pictr.com/images/2025/01/20/xppJZq.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/119/default_primary.mpd"
+      },
+      {
+        "name": "LITE FM",
+        "logo": "https://pictr.com/images/2025/01/20/xppK4I.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/123/default_primary.mpd"
+      },
+      {
+        "name": "MIX FM",
+        "logo": "https://pictr.com/images/2025/01/20/xppO5O.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/122/default_primary.mpd"
+      },
+      {
+        "name": "ERA FM",
+        "logo": "https://pictr.com/images/2025/01/20/xppkpY.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/118/default_primary.mpd"
+      },
+      {
+        "name": "SINAR FM",
+        "logo": "https://pictr.com/images/2025/01/20/xpp9jZ.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/130/default_primary.mpd"
+      },
+      {
+        "name": "MELODY FM",
+        "logo": "https://pictr.com/images/2025/01/20/xppR2J.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/132/default_primary.mpd"
+      },
+      {
+        "name": "RAAGA FM",
+        "logo": "https://pictr.com/images/2025/01/20/xpptin.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/134/default_primary.mpd"
+      },
+      {
+        "name": "SYOK CLASSIC ROCK",
+        "logo": "https://pictr.com/images/2025/01/20/xpp2IB.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/124/default_primary.mpd"
+      },
+      {
+        "name": "SYOK GOLD",
+        "logo": "https://pictr.com/images/2025/01/20/xpp3Oc.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/125/default_primary.mpd"
+      },
+      {
+        "name": "SYOK OPUS",
+        "logo": "https://pictr.com/images/2025/01/20/xppsaG.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/120/default_primary.mpd"
+      },
+      {
+        "name": "GEGAR FM",
+        "logo": "https://pictr.com/images/2025/01/20/xpGP8P.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/126/default_primary.mpd"
+      },
+      {
+        "name": "SYOK INDIA BEAT",
+        "logo": "https://pictr.com/images/2025/01/20/xpG0vj.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/127/default_primary.mpd"
+      },
+      {
+        "name": "SYOK JAZZ",
+        "logo": "https://pictr.com/images/2025/01/20/xpG77l.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/128/default_primary.mpd"
+      },
+      {
+        "name": "SYOK OSAI",
+        "logo": "https://pictr.com/images/2025/01/20/xpGBp2.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/131/default_primary.mpd"
+      },
+      {
+        "name": "SYOK BAYU",
+        "logo": "https://pictr.com/images/2025/01/20/xpGEjf.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/135/default_primary.mpd"
+      },
+      {
+        "name": "KENYALANG",
+        "logo": "https://pictr.com/images/2025/01/20/xpGx3U.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/136/default_primary.mpd"
+      },
+      {
+        "name": "MINNAL FM",
+        "logo": "https://pictr.com/images/2025/01/20/xpGN88.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/139/default_primary.mpd"
+      },
+      {
+        "name": "AI FM",
+        "logo": "https://pictr.com/images/2025/01/20/xpGUFx.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/140/default_primary.mpd"
+      },
+      {
+        "name": "ZAYAN FM",
+        "logo": "https://pictr.com/images/2025/01/20/xpG67v.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/142/default_primary.mpd"
+      },
+      {
+        "name": "GO XUAN",
+        "logo": "https://pictr.com/images/2025/01/20/xpGSGV.png",
+        "group": "ASTRO AUDIO",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/143/default_primary.mpd"
+      }
+    ],
+    "SOOKA": [
+      {
+        "name": "ASIAN",
+        "logo": "https://astromedia.com.my/wp-content/uploads/2023/07/sooka.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_8/dash.mpd"
+      },
+      {
+        "name": "LIFESTYLE",
+        "logo": "https://astromedia.com.my/wp-content/uploads/2023/07/sooka.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_10/dash.mpd"
+      },
+      {
+        "name": "LOCAL",
+        "logo": "https://astromedia.com.my/wp-content/uploads/2023/07/sooka.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_9/dash.mpd"
+      },
+      {
+        "name": "MOVIES",
+        "logo": "https://astromedia.com.my/wp-content/uploads/2023/07/sooka.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_11/dash.mpd"
+      },
+      {
+        "name": "Drama Hebat",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/fbc3fcDramaHebat_v1.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_1/dash.mpd"
+      },
+      {
+        "name": "Filem Mantap",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/d42fcaFilemMantap.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_2/dash.mpd"
+      },
+      {
+        "name": "Lawak Sentral",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/6d7a2dLawakSentral.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_3/dash.mpd"
+      },
+      {
+        "name": "Drama Hotpot",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/01fc21DramaHotpot.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_4/dash.mpd"
+      },
+      {
+        "name": "Travel&Taste",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/346283TravelTaste.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_5/dash.mpd"
+      },
+      {
+        "name": "Jom Ngaji",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/f3a633JomNgaji.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_6/dash.mpd"
+      },
+      {
+        "name": "Oh My Ceria!",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/054de6OhMyCeria.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://b27a6dd8a86c3e4ba93fbae22aaaac64.pmqrop.channel-assembly.mediatailor.ap-southeast-1.amazonaws.com/v1/channel/FAST_7/dash.mpd"
+      },
+      {
+        "name": "Free Movies",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/ad1172Free_Movies.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-freemoviesastrosooka-sooka/playlist.m3u8"
+      },
+      {
+        "name": "KCM",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/a688d0KCM.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg02159-kcglobalmediasi-kcm-asia-hls-sooka-sooka/playlist.m3u8"
+      },
+      {
+        "name": "Gusto TV",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/94f90eGustoTV.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01077-gustoworldwidem-gustotv-hls-sooka/playlist.m3u8"
+      },
+      {
+        "name": "Pet Club TV",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/443d3bPetClubTV.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-astro-ssai-sooka/playlist.m3u8"
+      },
+      {
+        "name": "My Toonz",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/2b1d06mytoonz.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg27925-amg27925c1-amgplt0131.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg27925-amg27925c1-amgplt0131/playlist.m3u8"
+      },
+      {
+        "name": "YRF Music",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/e79a2eYRFMusic.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg00223-unisysinfo-yrf-music-hls-sooka-c5xsj.amagi.tv/playlist/amg00223-unisysinfo-yrf-music-hls-sooka/playlist.m3u8"
+      },
+      {
+        "name": "Fashion TV",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/88db27FTV.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg01546-amg01546c1-astrosooka-singapore-10399.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01546-fashiontv-fashiontv-astrosookasingapore/playlist.m3u8"
+      },
+      {
+        "name": "WeDoTV Big Stories",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/c2927cWD_Big_Stories.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg00735-amg00735c19-astrosooka-singapore-6038.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedobigstories-astrosookasingapore/playlist.m3u8"
+      },
+      {
+        "name": "WeDoTV Movies",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/647577WD_Movies.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg00735-amg00735c46-astrosooka-singapore-7044.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedomoviesasia-astrosookasingapore/playlist.m3u8"
+      },
+      {
+        "name": "WeDoTV Amor",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/e09eceWD_Amor.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg00735-amg00735c15-astrosooka-singapore-6039.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedoamor-astrosookasingapore/playlist.m3u8"
+      },
+      {
+        "name": "WeDoTV Sports",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/257dcfWD_Sports.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg00735-amg00735c45-astrosooka-singapore-7035.playouts.now.amagi.tv/playlist/amg00735-videosolutionsagfast-wedosportsasia-astrosookasingapore/playlist.m3u8"
+      },
+      {
+        "name": "Horse & Country TV",
+        "logo": "https://datastore.vr.ctrp.sooka.my/content/images/0209dbHNC.png",
+        "group": "SOOKA",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg00810-amg00810c1-astrosooka-singapore-6959.playouts.now.amagi.tv/playlist/amg00810-hncfast-hncswedenhd-astrosookasingapore/playlist.m3u8"
+      }
+    ],
+    "SPORTS": [
+      {
+        "name": "ASTRO ARENA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Arena.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2604/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO BADMINTON",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Badminton%201.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5170/default_primary.mpd"
+      },
+      {
+        "name": "ASTRO ARENA BOLA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Arena%20Bola%201.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=133062&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO ARENA BOLA 2",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Arena%20Bola%202.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=133063&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO FOOTBALL",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Football.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2506/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO GOLF",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Astro_Golf_%282026%29.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/1003/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO GRANDSTAND",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Grandstand.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=93741&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO PREMIER LEAGUE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Premier%20League%201.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me:80/live.ts?channelId=93739&uid=10223&deviceMac=00:1A:79:07:07:43&deviceSn=84F4AB37DF6E6"
+      },
+      {
+        "name": "ASTRO PREMIER LEAGUE 2",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Premier%20League%201.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=93740&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO PREMIER LEAGUE 3",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Premier%20League%201.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5108/default_primary.mpd"
+      },
+      {
+        "name": "ASTRO PREMIER LEAGUE 4",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Premier%20League%201.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5111/default_primary.mpd"
+      },
+      {
+        "name": "ASTRO SPORTS PLUS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Sports%20Plus.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/dashiso/5171/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO SPORTS PLUS 2",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Sports%20Plus.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5076/default_primary.mpd"
+      },
+      {
+        "name": "ASTRO SPORTS UHD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Astro%20Sports%20UHD.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/1600/default_primary.mpd"
+      },
+      {
+        "name": "q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/457_144.png\" group-title=\"SPORTS\",ASTRO STADIUM",
+        "logo": "https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/457_144.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5057/default_ott.mpd?PID=&PAID=5057&deviceIdType=%5BdevIdType%5D&deviceId=71be0d5043f7a2ab1b1b26b5de0c05a5&appId=astrogo.astro.com.my&appName=%5BappName%5D&devModel=%5BdevModel%5D&playerWidth=%5BplayerWidth%5D&playerHeight=%5BplayerHeight%5D&sessionId=abr-linear-2e476fb6-c0c3-462e-836e-0c2f1887d3dd&optin=true&hhid=126ed83851cdc77d641fbbdda3c97d0e&kvp=genre%7EHD%2CSPORTS%2CALL&daiEnabled=true"
+      },
+      {
+        "name": "BEIN SPORTS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Bein%20sports%201.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1/83536910d8034e9b9895a20fbe1c1687/cenc.mpd"
+      },
+      {
+        "name": "BEIN SPORTS 2",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Bein%20sports%202.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/syd-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd"
+      },
+      {
+        "name": "BEIN SPORTS 3",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Bein%20sports%203.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2705/default_primary.mpd"
+      },
+      {
+        "name": "CRICBUZZ",
+        "logo": "https://linear-poster.astro.com.my/prod/logo/Cricbuzz.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2504/default_primary.mpd"
+      },
+      {
+        "name": "M LIVE 1",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/M%20Live%201.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp04.akamaized.net/out/v1/898b1cbac7c747e3b1f3deb460e9b67e/manifest.mpd"
+      },
+      {
+        "name": "M LIVE 2",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/M%20Live%202.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp02.akamaized.net/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd"
+      },
+      {
+        "name": "M LIVE SPL CH01",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/SPL%2001.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp04.akamaized.net/out/v1/6ec3ff8c3b5649249f9c8a6e2651195a/manifest.mpd"
+      },
+      {
+        "name": "M LIVE SPL CH02",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/SPL%2002.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp02.akamaized.net/out/v1/06bffdc183074130a6faf73d04502eaa/manifest.mpd"
+      },
+      {
+        "name": "PREMIER SPORTS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Premier%20Sports.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2601/default_ott.mpd"
+      },
+      {
+        "name": "RED BULL TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/Red%20Bull.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8?xtreamiptv.m3u8"
+      },
+      {
+        "name": "SPOTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/SPOTV.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=133045&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "SPOTV2",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/SPOTV2.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=133046&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/621_144.png\" group-title=\"SPORTS\",SUKAN+",
+        "logo": "https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/621_144.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5212/default_primary.mpd"
+      },
+      {
+        "name": "q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/621_144.png\" group-title=\"SPORTS\",SUKAN+",
+        "logo": "https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/621_144.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d25tgymtnqzu8s.cloudfront.net/live/media0/sukan/DASH/sukan.mpd"
+      },
+      {
+        "name": "TVRI SPORT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/TVRI%20Sport.webp",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8"
+      },
+      {
+        "name": "W-SPORT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/W-Sport.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5060/default_ott.mpd"
+      },
+      {
+        "name": "WWE SUPERSTARS CENTRAL",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SPORT-LOGO/refs/heads/main/WWE%20SUPERSTARS%20CENTRAL.png",
+        "group": "SPORTS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://jmp2.uk/stvp-US700005ID"
+      }
+    ],
+    "RTM SPECIAL": [
+      {
+        "name": "APETITO",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/My-Logo/main/APETTO%20Malay.png",
+        "group": "RTM SPECIAL",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1sq2slp9afh7o.cloudfront.net/smil:apetito/chunklist_b2596000_slENG.m3u8"
+      },
+      {
+        "name": "AURA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/My-Logo/main/AURA%20Malay.png",
+        "group": "RTM SPECIAL",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1sq2slp9afh7o.cloudfront.net/smil:aura/chunklist_b2596000_slENG.m3u8"
+      },
+      {
+        "name": "FITRAH",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/My-Logo/main/FITRAH%20Malay.png",
+        "group": "RTM SPECIAL",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1sq2slp9afh7o.cloudfront.net/smil:fitrah/chunklist_b2596000_slENG.m3u8"
+      },
+      {
+        "name": "JR.",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/My-Logo/main/JR.%20Malay.png",
+        "group": "RTM SPECIAL",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1sq2slp9afh7o.cloudfront.net/smil:jr/chunklist_b2596000_slENG.m3u8"
+      },
+      {
+        "name": "LEAD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/My-Logo/main/LEAD%20Malay.png",
+        "group": "RTM SPECIAL",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1sq2slp9afh7o.cloudfront.net/smil:lead/chunklist_b2596000_slENG.m3u8"
+      },
+      {
+        "name": "ROLL",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/My-Logo/main/ROLL%20Malay.png",
+        "group": "RTM SPECIAL",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1sq2slp9afh7o.cloudfront.net/smil:roll/chunklist_b2596000_slENG.m3u8"
+      },
+      {
+        "name": "SNAP",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/My-Logo/main/SNAP%20MALAY.png",
+        "group": "RTM SPECIAL",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8"
+      }
+    ],
+    "MALAYSIA🇲🇾": [
+      {
+        "name": "RTM WORLD",
+        "logo": "https://1000logos.net/wp-content/uploads/2026/04/RTM-World-Logo.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d25tgymtnqzu8s.cloudfront.net/live/media0/world/DASH/world.mpd"
+      },
+      {
+        "name": "TV1",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TV1.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/711/default_ott.mpd"
+      },
+      {
+        "name": "TV1",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TV1.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/playlist.m3u8?id=1"
+      },
+      {
+        "name": "TV2",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TV2.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5027/default_ott.mpd"
+      },
+      {
+        "name": "TV2",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TV2.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/playlist.m3u8?id=2"
+      },
+      {
+        "name": "TV3",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TV3.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/809/default_primary.mpd"
+      },
+      {
+        "name": "DidikTv KPM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/DidikTV%20KPM.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/707/default_primary.mpd"
+      },
+      {
+        "name": "8TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/8TV.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/911/default_primary.mpd"
+      },
+      {
+        "name": "TV9",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TV9.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/705/default_primary.mpd"
+      },
+      {
+        "name": "AL HIJRAH",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TV%20Alhijrah.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/dashiso/1113/default_ott.mpd"
+      },
+      {
+        "name": "DEWAN NEGARA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Parlimen.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d25tgymtnqzu8s.cloudfront.net/live/media0/negara/DASH/negara.mpd"
+      },
+      {
+        "name": "DEWAN RAKYAT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Parlimen.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d25tgymtnqzu8s.cloudfront.net/live/media0/rakyat/DASH/rakyat.mpd"
+      },
+      {
+        "name": "MEDIA SELANGOR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Media%20Selangor.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://dedm91s0p00ib.cloudfront.net/smil:selangor/playlist.m3u8?id=1&CMCD=cid%3D%221%22%2Cot%3Dm%2Cmp-schema%3D%22Live%20Channel%22%2Csf%3Dh%2Csid%3D%22773d8db9-2502-4536-85a1-5a1e66d4f274%22%2Cmp-site%3D%22Selangor%20TV%22%2Cst%3Dv%2Csu%2Cmp-user%3D0"
+      },
+      {
+        "name": "MEDIA SELANGOR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Media%20Selangor.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://dedm91s0p00ib.cloudfront.net/smil:selangor/chunklist b3128000_slmsa.m3u8"
+      },
+      {
+        "name": "TV OKEY",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Okey.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5072/default_primary.mpd"
+      },
+      {
+        "name": "TV OKEY",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Okey.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:okey/playlist.m3u8?id=3"
+      },
+      {
+        "name": "TVS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TVS.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/5021/default_primary.mpd"
+      },
+      {
+        "name": "ASTRO AURA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Aura.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=132149&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO CITRA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Citra.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://mvts.live/zes-citra"
+      },
+      {
+        "name": "ASTRO CITRA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Citra.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=132150&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO OASIS HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Oasis.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/2505/default_primary.mpd"
+      },
+      {
+        "name": "ASTRO PRIMA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Prima.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://mvts.live/zes-prima"
+      },
+      {
+        "name": "ASTRO PRIMA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Prima.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=93734&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO RANIA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Rania.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=132151&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO RIA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://mvts.live/zes-ria"
+      },
+      {
+        "name": "ASTRO RIA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Ria.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=132152&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "ASTRO TUTOR TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Tutor%20TV.png",
+        "group": "MALAYSIA🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5071/default_ott.mpd"
+      }
+    ],
+    "INDIAN": [
+      {
+        "name": "ASTRO THANGATHIRAI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Thangathirai.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2109/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO VAANAVIL",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Vaanavil.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2309/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO VELLITHIRAI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Vellithirai.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5073/default_primary.mpd"
+      },
+      {
+        "name": "ASTRO VINMEEN",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Vinmeen.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/dashiso/2105/default_ott.mpd"
+      },
+      {
+        "name": "ADITHYA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/ADITHYA.webp",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/915/default_ott.mpd"
+      },
+      {
+        "name": "COLORS HINDI HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/COLORS%20HINDI%20HD.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/2611/default_ott.mpd"
+      },
+      {
+        "name": "COLORS TAMIL HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/COLORS%20TAMIL%20HD.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/2101/default_ott.mpd"
+      },
+      {
+        "name": "KTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/KTV.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5088/default_ott.mpd"
+      },
+      {
+        "name": "SONY VIZHA",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/e/e7/Sony_Vizha_logo.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5609/default_primary.mpd"
+      },
+      {
+        "name": "STAR VIJAY",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Star%20Vijay.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2707/default_ott.mpd"
+      },
+      {
+        "name": "SUN LIFE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Sun%20Life.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5089/default_ott.mpd"
+      },
+      {
+        "name": "SUN MUSIC",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Sun%20Music.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5011/default_primary.mpd"
+      },
+      {
+        "name": "SUN NEWS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/SUN%20NEWS%20Malay.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5087/default_primary.mpd"
+      },
+      {
+        "name": "SUN TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Sun%20TV.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2310/default_primary.mpd"
+      },
+      {
+        "name": "ZEE CINEMA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/ZEE%20CINEMA.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5106/default_ott.mpd"
+      },
+      {
+        "name": "ZEE TAMIL",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/Zee_Tamil_2025.svg/1920px-Zee_Tamil_2025.svg.png",
+        "group": "INDIAN",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2311/default_primary.mpd"
+      }
+    ],
+    "CHINESE": [
+      {
+        "name": "ASTRO AEC HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20AEC.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2400/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO AOD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20AOD.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2706/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO HUA HEE DAI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20Hua%20Hee%20Dai.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2308/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO QJ",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Astro%20QJ.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5135/default_primary.mpd"
+      },
+      {
+        "name": "CCM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/CCM.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/100/default_ott.mpd"
+      },
+      {
+        "name": "CCTV4",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/CCTV%204.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/403/default_primary.mpd"
+      },
+      {
+        "name": "CELESTIAL MOVIES",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/CELESTIAL%20MOVIES.webp",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/506/default_ott.mpd"
+      },
+      {
+        "name": "CTI ASIA HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Cti%20Asia.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5017/default_ott.mpd"
+      },
+      {
+        "name": "iQIYI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Iqiyi.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/1006/default_ott.mpd"
+      },
+      {
+        "name": "q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/618_144.png\" group-title=\"CHINESE\",MANGO TV",
+        "logo": "https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/618_144.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5607/default_primary.mpd"
+      },
+      {
+        "name": "PHOENIX CHINESE CHANNEL",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Phoenix%20Chinese.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/400/default_ott.mpd"
+      },
+      {
+        "name": "PHOENIX INFO NEWS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Phoenix%20Info.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5009/default_primary.mpd"
+      },
+      {
+        "name": "TVB CLASSIC",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/Tvb%20Classic.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5016/default_ott.mpd"
+      },
+      {
+        "name": "TVB ENTERTAINMENT NEWS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TVB%20ENTERTAINMENT%20NEWS%20Malay.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5015/default_ott.mpd"
+      },
+      {
+        "name": "TVB JADE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TVB%20Jade_logo.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2600/default_primary.mpd"
+      },
+      {
+        "name": "TVB XING HE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TVB%20Xing%20He_logo.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/401/default_ott.mpd"
+      },
+      {
+        "name": "TVBS ASIA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MALAYSIA-LOGO-NEW/refs/heads/main/TVBS%20Asia.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/402/default_ott.mpd"
+      },
+      {
+        "name": "q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/619_144.png\" group-title=\"CHINESE\",U PANDA TV",
+        "logo": "https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/619_144.png",
+        "group": "CHINESE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5608/default_primary.mpd"
+      }
+    ],
+    "NEWS": [
+      {
+        "name": "ABC AUSTRALIA",
+        "logo": "http://linear-poster.astro.com.my/prod/logo/ABC_v1.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5075/default_primary.mpd"
+      },
+      {
+        "name": "AL JAZEERA ENGLISH",
+        "logo": "https://upload.wikimedia.org/wikipedia/ms/thumb/f/f2/Aljazeera_eng.svg/960px-Aljazeera_eng.svg.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2110/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO AWANI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/NEWS-LOGO/refs/heads/main/ASTRO%20AWANI.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index_3.m3u8"
+      },
+      {
+        "name": "BBC WORLD NEWS",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/BBC_World_News_2022.svg/1280px-BBC_World_News_2022.svg.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/1008/default_ott.mpd"
+      },
+      {
+        "name": "BERNAMA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/NEWS-LOGO/refs/heads/main/BERNAMA.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/1114/default_ott.mpd"
+      },
+      {
+        "name": "BERITA RTM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/NEWS-LOGO/refs/heads/main/BERITA%20RTM.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5"
+      },
+      {
+        "name": "BLOOMBERG TV",
+        "logo": "http://linear-poster.astro.com.my/prod/logo/BloombergTV_2022.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5020/default_primary.mpd"
+      },
+      {
+        "name": "CNA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SINGAPORE-LOGO/main/CNA.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8"
+      },
+      {
+        "name": "CNN",
+        "logo": "https://1000logos.net/wp-content/uploads/2021/04/CNN-logo.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/2503/default_ott.mpd"
+      },
+      {
+        "name": "CNBC ASIA",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/CNBC_2023.svg/250px-CNBC_2023.svg.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/900/default_ott.mpd"
+      },
+      {
+        "name": "CGTN",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/CGTN.svg/1280px-CGTN.svg.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/5019/default_ott.mpd"
+      },
+      {
+        "name": "q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/287_144.png\" group-title=\"NEWS\",DW ENGLISH",
+        "logo": "https://resizer-acm.eco.astro.com.my/tr:w-256,q:85/https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/287_144.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/9984/default_ott.mpd?token=34892mndsf3h.mpd"
+      },
+      {
+        "name": "FRANCE 24",
+        "logo": "http://linear-poster.astro.com.my/prod/logo/France24_v1.png",
+        "group": "NEWS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/9985/default_primary.mpd"
+      }
+    ],
+    "MALAYSIA AUDIO🇲🇾": [
+      {
+        "name": "988 FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/988%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/988_FMAAC"
+      },
+      {
+        "name": "8FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/8%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/qp0xrd9mtd3vv/11_1cafl4qraqbr402/playlist.m3u8"
+      },
+      {
+        "name": "AI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Ai%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AI_FMAAC"
+      },
+      {
+        "name": "ALAM MAYA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Alam%20Maya%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://192.99.8.192:3142/stream"
+      },
+      {
+        "name": "ALAM SENI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Alam%20Seni%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://s1.cmesolution.my:6178/;stream.mp3"
+      },
+      {
+        "name": "AMBOI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Amboi%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amboifm.iradio.work:8000/stream"
+      },
+      {
+        "name": "ASTRO AWANI RADIO",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/2/21/Astro_Awani_%282025%29.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d37ey7ubht2hh2.cloudfront.net/out/v1/2d4a3d04aa404f3f8860da4a3ae25817/index_2.m3u8"
+      },
+      {
+        "name": "ASYIK FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Asyik%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/ASYIK_FMAAC"
+      },
+      {
+        "name": "BAPAKKU FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Bapakku%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://servidor30-2.brlogic.com:7048/live"
+      },
+      {
+        "name": "BEST FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Best%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://n22a-eu.rcs.revma.com/h34x4kgg9hhvv.m4a"
+      },
+      {
+        "name": "BINTULU FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Bintulu%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/BINTULU_FMAAC"
+      },
+      {
+        "name": "CATS FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Cats%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://s4.yesstreaming.net:7019/stream"
+      },
+      {
+        "name": "CERIA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Ceria%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://ceriafm.iradio.work:8080/"
+      },
+      {
+        "name": "CERITERA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Ceritera%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://live.ceriterafm.my:8000"
+      },
+      {
+        "name": "DE’AWAN FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/De'awan%20Fm.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://azuracast.shoutcastsolutions.com/radio/8120/radio.mp3"
+      },
+      {
+        "name": "DELIMA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Delima%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://167.114.131.90:5610/;stream.nsv"
+      },
+      {
+        "name": "ERA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Era%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/crec9cmbv4uvv/5_169p6814wdxdj02/playlist.m3u8"
+      },
+      {
+        "name": "ERA (SABAH)",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Era%20Sabah.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/4p3nqmmbv4uvv/2_pb4xshnpxem902/playlist.m3u8"
+      },
+      {
+        "name": "ERA (SARAWAK)",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Era%20Sarawak.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/bkqfqkrbv4uvv/7_1um684sg3fitb02/playlist.m3u8"
+      },
+      {
+        "name": "FLY FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Fly%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/q17aka9mtd3vv/6_19pj9n9pvoh6p02/playlist.m3u8"
+      },
+      {
+        "name": "GEGAR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Gegar%20Fm.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/cn0zcqsbv4uvv/4_ejlx9lzb14zo02/playlist.m3u8"
+      },
+      {
+        "name": "GEMERSIK FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Gemersik%20FM.jpg",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://51.79.219.206:8000/stream"
+      },
+      {
+        "name": "HAVOC",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Havoc%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://nebula.shoutca.st:8098/stream"
+      },
+      {
+        "name": "HIJAU FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Hijau%20Fm.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.radio.co/s4c9c7e0cb/listen"
+      },
+      {
+        "name": "HOT FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/HOT%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/drakdf8mtd3vv/2_1pjpn0nyne6ry02/playlist.m3u8"
+      },
+      {
+        "name": "IKIM FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/IKIM%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ais-sa8.cdnstream1.com/5035/playlist.m3u8"
+      },
+      {
+        "name": "ILA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/ILA%20FM.jpg",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://s1.cmesolution.my:5442/;stream.mp3"
+      },
+      {
+        "name": "IMPIAN FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Impian%20Fm.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://167.114.131.90:6156/;stream.mp3"
+      },
+      {
+        "name": "IRAS FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Iras%20FM.jpg",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://167.114.131.90:5744/stream"
+      },
+      {
+        "name": "JAZZ LOUNGE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/JAZZ%20LOUNGE.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://eu8.fastcast4u.com/proxy/lch?mp=/1"
+      },
+      {
+        "name": "JEI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Jei%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://usa3.fastcast4u.com/proxy/jeifm?mp=/1"
+      },
+      {
+        "name": "JOHOR FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Johor%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28163.live.streamtheworld.com/JOHOR_FMAAC"
+      },
+      {
+        "name": "KABAN FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Kaban%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://cloud.tujuh.my:8018/stream?type=.mp3/;"
+      },
+      {
+        "name": "KCFM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Kcfm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://radio.kcfm.org:8000/stream"
+      },
+      {
+        "name": "KEDAH FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Kedah%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28103.live.streamtheworld.com/KEDAH_FMAAC"
+      },
+      {
+        "name": "KELANTAN FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Kelantan%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28093.live.streamtheworld.com/KELANTAN_FMAAC"
+      },
+      {
+        "name": "KENINGAU FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/KENINGAU%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28103.live.streamtheworld.com/KENINGAU_FMAAC"
+      },
+      {
+        "name": "KL FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/KL%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/KL_FMAAC.aac"
+      },
+      {
+        "name": "KLASIK FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Klasik%20Fm.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28103.live.streamtheworld.com/RADIO_KLASIKAAC.aac"
+      },
+      {
+        "name": "KLATEKITA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/KLATEKITA%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://s6.voscast.com:9748/;stream.nsv"
+      },
+      {
+        "name": "KOOL101 FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/KOOL101%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/3930238mtd3vv/2_1qs9hosuwug5902/playlist.m3u8"
+      },
+      {
+        "name": "KUALA SENTUL DIHATI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Kuala%20Sentul%20Dihati%20Fm.jpg",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://51.79.219.202:8000/stream"
+      },
+      {
+        "name": "KUPI KUPI FM SABAH",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/KUPI%20KUPI%20FM%20SABAH.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/axht8yawe1bwv/2_18wn0vtfz96i402/playlist.m3u8"
+      },
+      {
+        "name": "KUPI KUPI FM SARAWAK",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/KUPI%20KUPI%20FM%20SARAWAK.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/vx54zkbwe1bwv/3_j71se4uny0me02/playlist.m3u8"
+      },
+      {
+        "name": "LABUAN FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/LABUAN%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22243.live.streamtheworld.com/LABUAN_FMAAC"
+      },
+      {
+        "name": "LANGKAWI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Langkawi%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/LANGKAWI_FMAAC.aac"
+      },
+      {
+        "name": "LIMBANG FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/LIMBANG%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/LIMBANGAAC.aac"
+      },
+      {
+        "name": "LTFM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/LTFM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://live.ltfmonline.com:8000/stream"
+      },
+      {
+        "name": "MACC FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/MACC%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://listen.radioking.com/radio/560261/stream/619850"
+      },
+      {
+        "name": "MANIS FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/MANIS%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/7bmtzk1z403vv/6_1i22gkaums46d02/playlist.m3u8"
+      },
+      {
+        "name": "MINNAL FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Minnal%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/MINNAL_FMAAC"
+      },
+      {
+        "name": "MIRI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Miri%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28163.live.streamtheworld.com/MIRI_FMAAC"
+      },
+      {
+        "name": "MELAKA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Melaka%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28153.live.streamtheworld.com/MELAKA_FMAAC"
+      },
+      {
+        "name": "MOLEK FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Molek%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/z56xa78mtd3vv"
+      },
+      {
+        "name": "MUTIARA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Mutiara%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28153.live.streamtheworld.com/MUTIARA_FMAAC"
+      },
+      {
+        "name": "MY FRIEND FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/MY%20FRIEND%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cast3.asurahosting.com/proxy/myfriend/stream"
+      },
+      {
+        "name": "MYKAMPUS RADIO",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/MYKAMPUS%20RADIO.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://usa10.fastcast4u.com/voicespl"
+      },
+      {
+        "name": "MY SUARA FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/MY%20SUARA%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://s9.voscast.com:7"
+      },
+      {
+        "name": "NAS FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/NAS%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28163.live.streamtheworld.com/NASIONAL_FMAAC"
+      },
+      {
+        "name": "NASYID FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/NASYID%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://stereo.nasyidfm.com:8000/;stream.nsv"
+      },
+      {
+        "name": "NEGERI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/Negeri%20Fm.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/NEGERI_FMAAC"
+      },
+      {
+        "name": "PAHANG FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/PAHANG%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28103.live.streamtheworld.com/PAHANG_FMAAC"
+      },
+      {
+        "name": "PAKCIKKU FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/PAKCIKKU%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://bluford.torontocast.com:8078/slowradio32"
+      },
+      {
+        "name": "PERAK FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/PERAK%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/PERAK_FMAAC"
+      },
+      {
+        "name": "PERLIS FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/PERLIS%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28153.live.streamtheworld.com/PERLIS_FMAAC.aac"
+      },
+      {
+        "name": "RADIO ROSAK",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/RADIO%20ROSAK.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://radiorosak.radioca.st/stream"
+      },
+      {
+        "name": "RADIO AN NUR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/RADIO%20AN%20NUR.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://listen.radioannurmainj.my/proxy/radioannur/stream"
+      },
+      {
+        "name": "RADIO KPKT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/RADIO%20KPKT.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://listen.kpkt.gov.my/proxy/radiokpkt/stream"
+      },
+      {
+        "name": "RAKITA 107.9",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/RAKITA%20107.9.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22243.live.streamtheworld.com/RAKITAAAC/HLS/playlist.m3u8"
+      },
+      {
+        "name": "RED FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/RED%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28163.live.streamtheworld.com/RED_FMAAC.aac"
+      },
+      {
+        "name": "SABAH FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SABAH%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28103.live.streamtheworld.com/SABAH_FMAAC"
+      },
+      {
+        "name": "SABAH V FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SABAH%20V%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28103.live.streamtheworld.com/SABAH_VFMAAC"
+      },
+      {
+        "name": "SANA SINI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SANA%20SINI%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cast1.asurahosting.com/proxy/sanasini/stream"
+      },
+      {
+        "name": "SANDAKAN FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SANDAKAN%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28163.live.streamtheworld.com/SANDAKAN_FMAAC.aac"
+      },
+      {
+        "name": "SARAWAK FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SARAWAK%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28163.live.streamtheworld.com/SARAWAK_FMAAC"
+      },
+      {
+        "name": "SELANGOR FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SELANGOR%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/SELANGOR_FMAAC"
+      },
+      {
+        "name": "SIBU FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SIBU%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28163.live.streamtheworld.com/SIBU_FMAAC"
+      },
+      {
+        "name": "SINAR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SINAR.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/azatk0tbv4uvv/6_1h7vqr08pndta02/playlist.m3u8"
+      },
+      {
+        "name": "SRI AMAN FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SRI%20AMAN%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22253.live.streamtheworld.com/SRIAMAN_FMAAC"
+      },
+      {
+        "name": "SUARA RAKYAT FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SUARA%20RAKYAT%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://s9.voscast.com:7670"
+      },
+      {
+        "name": "SURIA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/SURIA.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FMAAC"
+      },
+      {
+        "name": "TAWAU FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/TAWAU%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/TAWAU_FMAAC"
+      },
+      {
+        "name": "TERENGGANU FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/TERENGGANU%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22243.live.streamtheworld.com/TERENGGANU_FMAAC"
+      },
+      {
+        "name": "TRAXX FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/TRAXX%20FM.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22273.live.streamtheworld.com/TRAXX_FMAAC.aac"
+      },
+      {
+        "name": "VOSJ",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/VOSJ.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://listen.radioking.com/radio/224413/stream/267892"
+      },
+      {
+        "name": "WAI FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/WAI%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22243.live.streamtheworld.com/WAI_FM_IBANAAC"
+      },
+      {
+        "name": "WAI FM BIDAYUH / KAYAN",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/WAI%20FM.webp",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://28163.live.streamtheworld.com/WAI_FM_BKAAC"
+      },
+      {
+        "name": "ZAYAN",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-MALAYSIA-LOGO/main/ZAYAN.png",
+        "group": "MALAYSIA AUDIO🇲🇾",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.rcs.revma.com/7ww2a4tbv4uvv"
+      }
+    ],
+    "BRUNEI🇧🇳": [
+      {
+        "name": "RTB ANEKA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/BRUNEI-LOGO/refs/heads/main/RTB%20ANEKA.png",
+        "group": "BRUNEI🇧🇳",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1211whpimeups.cloudfront.net/smil:rtb2/playlist.m3u8"
+      },
+      {
+        "name": "RTB GO",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/BRUNEI-LOGO/refs/heads/main/RTB%20GO.png",
+        "group": "BRUNEI🇧🇳",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1211whpimeups.cloudfront.net/smil:rtbgo/playlist.m3u8"
+      },
+      {
+        "name": "RTB SUKMAINDERA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/BRUNEI-LOGO/refs/heads/main/RTB%20SUKMAINDERA.png",
+        "group": "BRUNEI🇧🇳",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1211whpimeups.cloudfront.net/smil:rtb1/playlist.m3u8"
+      }
+    ],
+    "BRUNEI AUDIO🇧🇳": [
+      {
+        "name": "RTB HARMONI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-BRUNEI-LOGO/main/RTB%20HARMONI.png",
+        "group": "BRUNEI AUDIO🇧🇳",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd002/chunklist.m3u8"
+      },
+      {
+        "name": "RTB NASIONAL",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-BRUNEI-LOGO/main/RTB%20NASIONAL.webp",
+        "group": "BRUNEI AUDIO🇧🇳",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd005/chunklist.m3u8"
+      },
+      {
+        "name": "RTB NUR ISLAM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-BRUNEI-LOGO/main/RTB%20NUR%20ISLAM.png",
+        "group": "BRUNEI AUDIO🇧🇳",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd004/chunklist.m3u8"
+      },
+      {
+        "name": "RTB PELANGI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-BRUNEI-LOGO/main/RTB%20PELANGI.webp",
+        "group": "BRUNEI AUDIO🇧🇳",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd001/chunklist.m3u8"
+      },
+      {
+        "name": "RTB PILIHAN",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-BRUNEI-LOGO/main/RTB%20PILIHAN.webp",
+        "group": "BRUNEI AUDIO🇧🇳",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd003/chunklist.m3u8"
+      }
+    ],
+    "INDONESIA🇮🇩": [
+      {
+        "name": "AJWA TV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Ajwa_TV_logo.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://nextgenz.my.id/event/pidio/play.mpd?id=7464&type=dash"
+      },
+      {
+        "name": "ALWAFA TARIM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ALWAFA%20TARIM.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ammedia.siar.us/ammedia/live/playlist.m3u8"
+      },
+      {
+        "name": "ANTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ANTV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://vidio123.mikrofast.web.id/vidio/782/index.mpd"
+      },
+      {
+        "name": "ANTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ANTV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash"
+      },
+      {
+        "name": "ANTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/ANTV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://vidsemar.pages.dev/terraluna3/782.mpd"
+      },
+      {
+        "name": "BANJAR TV",
+        "logo": "https://banjartv.com/wp-content/uploads/2025/12/cropped-512x512-BTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://banjartv.siar.us/banjartv/live/playlist.m3u8"
+      },
+      {
+        "name": "BANTEN TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BANTEN%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://5bf7b725107e5.streamlock.net/bantentv/bantentv/chunklist_w1559299828.m3u8"
+      },
+      {
+        "name": "BATAM TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BATAM%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://63b2dc7196c38.streamlock.net:1937/ch5/myStream/playlist.m3u8"
+      },
+      {
+        "name": "BERITA SATU",
+        "logo": "https://dataon.com/wp-content/uploads/2025/10/Berita-Satu.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8?app_type=web&userid=lite&chname=Berita_Satu"
+      },
+      {
+        "name": "BN TV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/5/54/BN_Channel.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://flv.intechmedia.net/live/ch112.m3u8|user-agent=Mozilla/5.0"
+      },
+      {
+        "name": "BTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://khano.nng.cloudns.us/live/m3u8/id/270f72deeb5843f.m3u8"
+      },
+      {
+        "name": "BUNGO TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/BUNGO%20TV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://5bf7b725107e5.streamlock.net/bungotv/bungotv/playlist.m3u8"
+      },
+      {
+        "name": "CARUBAN TV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/3/3a/CarubanTV%28Low-res%29.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.carubantv.id/hls/0/stream.m3u8"
+      },
+      {
+        "name": "CNBC INDONESIA HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/CNBC%20INDONESIA%20HD.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://video.detik.com/livecnbc/smil:cnbctv/chunklist_w1279679883_b384000_sleng.m3u8"
+      },
+      {
+        "name": "CNN INDONESIA HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/CNN%20INDONESIA%20HD.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://live.cnnindonesia.com/livecnn/smil:cnntv/chunklist.m3u8"
+      },
+      {
+        "name": "DAAI TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/DAAI%20TV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8"
+      },
+      {
+        "name": "DAAI TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/DAAI%20TV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h16/01.m3u8"
+      },
+      {
+        "name": "DHOHO TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/DHOHO%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://dhohotv.siar.us/dhohotv/live/playlist.m3u8"
+      },
+      {
+        "name": "DUTA TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/DUTA%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://dutatv.siar.us/dutatv/live/playlist.m3u8"
+      },
+      {
+        "name": "FICOM CHANNEL",
+        "logo": "https://cdn.radoxo.com/images/indonesia/ficom-channel.webp?v=1791194402",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://v3.siar.us/ficomchannel/live/playlist.m3u8"
+      },
+      {
+        "name": "GARUDA TV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Logo_GarudaTV_Merah_Flat_2022.svg/1280px-Logo_GarudaTV_Merah_Flat_2022.svg.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8"
+      },
+      {
+        "name": "GTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/GTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://rplus.inisemar.my.id/gtv.m3u8"
+      },
+      {
+        "name": "GTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/GTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://rctiplus123.mikrofast.my.id/rctiplus/gtv/redirect.m3u8"
+      },
+      {
+        "name": "IDX",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/IDX.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2xx73ro32cip.cloudfront.net/out/v1/db34a1b61f414d2181c29f1892bc8d0b/index.mpd"
+      },
+      {
+        "name": "INDONESIANA TV",
+        "logo": "https://indonesiana.tv/_nuxt/img/logo-indonesianatv.bdbaf66.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tvstreamcast.com/indonesiana.m3u8"
+      },
+      {
+        "name": "INDOSIAR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INDOSIAR.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://vidio123.mikrofast.web.id/vidio/205/index.mpd"
+      },
+      {
+        "name": "INDOSIAR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INDOSIAR.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://nextgenz.my.id/event/pidio/play.mpd?id=205&type=dash"
+      },
+      {
+        "name": "INDOSIAR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INDOSIAR.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://vidsemar.pages.dev/terraluna3/205.mpd"
+      },
+      {
+        "name": "INEWS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INews.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://rctiplus123.mikrofast.my.id/rctiplus/inews/redirect.m3u8"
+      },
+      {
+        "name": "INEWS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/INews.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://rplus.inisemar.my.id/inews.m3u8p"
+      },
+      {
+        "name": "JAKTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JAKTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://atemecdnbalancer-voe.sysln.id/live/eds/JAKTV/mediampd/JAKTV.mpd"
+      },
+      {
+        "name": "JEK TV",
+        "logo": "https://upload.wikimedia.org/wikipedia/id/a/a3/Logo_Jek_TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://27.124.81.245:1935/jektv/myStream/playlist.m3u8"
+      },
+      {
+        "name": "JOWO",
+        "logo": "https://channeljowo.com/wp-content/uploads/2024/09/cropped-LOGO-CHANNEL-JOWO_04-1536x642.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayasd-1.dens.tv/h/h215/S1/mnf.m3u8"
+      },
+      {
+        "name": "JTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://63b2dc7196c38.streamlock.net:1937/JTVSURABAYA/_definst_/myStream/chunklist_w2070196417.m3u8"
+      },
+      {
+        "name": "JTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8"
+      },
+      {
+        "name": "JTV KEDIRI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/JTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8"
+      },
+      {
+        "name": "KAWANUA TV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Logo_kawanua_tv.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8"
+      },
+      {
+        "name": "KOMPAS TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/KOMPAS%20TV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2xz2v5wuvgur6.cloudfront.net/out/v1/dafcaf8b26064ae7b27702088240b535/index.mpd"
+      },
+      {
+        "name": "KOMPAS TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/KOMPAS%20TV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8"
+      },
+      {
+        "name": "KSTV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Logo_KSTV_Kediri.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://5bf7b725107e5.streamlock.net:443/kstv/kstv/playlist.m3u8"
+      },
+      {
+        "name": "LINGKAR TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/LINGKAR%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://lingkartv.my.id/hls/lingkartv.m3u8"
+      },
+      {
+        "name": "MADANI TV",
+        "logo": "https://i.imgur.com/8aonQ0v.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.asianastream.com/madani/madanitv.smil/playlist.m3u8"
+      },
+      {
+        "name": "MADU TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MADU%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://re1.siar.us/madutv/hd720/playlist.m3u8"
+      },
+      {
+        "name": "MAGNA TV",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/8/83/MagnaChannel.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8"
+      },
+      {
+        "name": "MENTARI TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MENTARI%20TV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=8237"
+      },
+      {
+        "name": "METRO TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/METRO%20TV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2tjypxxy769fn.cloudfront.net/out/v1/fd4360b1c12c4375848c8f085fd51d41/index.mpd"
+      },
+      {
+        "name": "METRO TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/METRO%20TV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h12/01.m3u8"
+      },
+      {
+        "name": "MDTV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/89/MDTV_logo.svg/1280px-MDTV_logo.svg.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8"
+      },
+      {
+        "name": "MNCTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MNCTV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://rplus.inisemar.my.id/mnctv.m3u8"
+      },
+      {
+        "name": "MNCTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MNCTV.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://rctiplus123.mikrofast.my.id/rctiplus/mnctv/redirect.m3u8"
+      },
+      {
+        "name": "MOJI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MOJI.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://vidio123.mikrofast.web.id/vidio/206/index.mpd"
+      },
+      {
+        "name": "MOJI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MOJI.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/02.m3u8"
+      },
+      {
+        "name": "MOJI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MOJI.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8"
+      },
+      {
+        "name": "MQTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MQTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8"
+      },
+      {
+        "name": "MUI TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/MUI%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn08jtedge.indihometv.com/dassdvr/130/muitv/manifest.mpd"
+      },
+      {
+        "name": "NUSANTARA TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/NUSANTARA%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8"
+      },
+      {
+        "name": "NUSANTARA TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/NUSANTARA%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://khano.nng.cloudns.us/live/m3u8/id/378a642ff00fed9.m3u8"
+      },
+      {
+        "name": "OXYGEN TV",
+        "logo": "https://home.oxygen.id/oxygen/logo_Oxygen.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8"
+      },
+      {
+        "name": "PKTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/PKTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://streaming.id18.tunnel.my.id/hls/stream.m3u8"
+      },
+      {
+        "name": "PONTV",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/1/10/Pon_TV_2008.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8"
+      },
+      {
+        "name": "RCTI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RCTI.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://iptv12k.com:35461/live/ahlkz1175/111111/34150.ts"
+      },
+      {
+        "name": "RCTI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RCTI.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://iptv12k.com:35461/live/ahlkz1175/111111/34104.ts"
+      },
+      {
+        "name": "RCTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RCTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://v10.siar.us/rctv/live/playlist.m3u8"
+      },
+      {
+        "name": "RODJA TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RODJA%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://wahyu1ptv.pages.dev/RodjaTV-HD.m3u8"
+      },
+      {
+        "name": "RTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8"
+      },
+      {
+        "name": "RTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/RTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://rtvstream.rtv.co.id:4555/hls/rtv.m3u8"
+      },
+      {
+        "name": "SALAM TV",
+        "logo": "https://i.imgur.com/00Ifzgo.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://live.salamtelevisi.com/hls/0/stream.m3u8"
+      },
+      {
+        "name": "SALIRA TV",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Salira_TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://live.salira.tv/p/3870/hybrid/play.m3u8"
+      },
+      {
+        "name": "SCTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SCTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://vidio123.mikrofast.web.id/vidio/204/index.mpd"
+      },
+      {
+        "name": "SCTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SCTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash"
+      },
+      {
+        "name": "SCTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SCTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://iptv12k.com:35461/live/ahlkz1175/111111/34157.ts"
+      },
+      {
+        "name": "SINDO NEWS TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SINDO%20NEWS%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d43tg978oium5.cloudfront.net/out/v1/8c2df39f9b2842fbb997b89378841ad9/index.mpd"
+      },
+      {
+        "name": "SIN PO TV",
+        "logo": "https://images.seeklogo.com/logo-png/50/2/sin-po-tv-logo-png_seeklogo-505996.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://aspaltvpasti.top/Drmvidbos/Akun121/bosstv.m3u8?id=19046"
+      },
+      {
+        "name": "STARA TV BANDUNG",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://bandung.staratv.id/hls/0/stream.m3u8"
+      },
+      {
+        "name": "STARA TV CIANJUR",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cianjur.staratv.id/hls/0/stream.m3u8"
+      },
+      {
+        "name": "STARA TV MALANG",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://malang.staratv.id/hls/0/stream.m3u8"
+      },
+      {
+        "name": "STARA TV SUMEDANG",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/9/91/Stara_TV_Sumedang_fix.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://stream.staratv.id/hls/0/stream.m3u8"
+      },
+      {
+        "name": "SURABAYA TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SURABAYA%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://e.siar.us/live/surabayatv.m3u8"
+      },
+      {
+        "name": "SMTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/SMTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://63b2dc7196c38.streamlock.net:1937/ch25/myStream/playlist.m3u8"
+      },
+      {
+        "name": "THE INDONESIA CHANNEL",
+        "logo": "https://www.theindonesiachannel.world/logotic.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8"
+      },
+      {
+        "name": "TRANS 7",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TRANS%207.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8"
+      },
+      {
+        "name": "TRANS TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TRANS%20TV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8"
+      },
+      {
+        "name": "TRIBUN NEWS",
+        "logo": "https://www.legalkreatif.id/img/Media/tribunnews.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d1zhs9dfs6uqpg.cloudfront.net/hls/X16J4FID/X16J4FID_720p30.m3u8"
+      },
+      {
+        "name": "TV9 NU",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TV9%20NU.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8"
+      },
+      {
+        "name": "TV 10",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b4/TV10_Solo.jpg",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://video1.earthcam.com/myearthcam/641f889a7774a38d5fc93dc76c4aeded.flv/playlist.m3u8"
+      },
+      {
+        "name": "TVMU",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/e/eb/Www.tvmu.co.id_2013.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://fta1-cdn-flr.visionplus.id/out/v1/980cfe26ff00479c97eb8057a1129c7f/index.mpd"
+      },
+      {
+        "name": "TVONE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVONE.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8"
+      },
+      {
+        "name": "TVRI NASIONAL",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20NASIONAL.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8"
+      },
+      {
+        "name": "TVRI DKI JAKARTA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20DKI%20JAKARTA.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/DKI/hls/DKI-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI ACEH",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20ACEH.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Aceh/hls/Aceh-avc1_1500000=10006-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI BALI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20BALI.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Bali/hls/Bali-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI BANGKA BELITUNG",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20BANGKA%20BELITUNG.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Babel/hls/Babel-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI BENGKULU",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20BENGKULU.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Bengkulu/hls/Bengkulu-avc1_1500000=10007-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI GORONTALO",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20GORONTALO.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Gorontalo/hls/Gorontalo-avc1_1500000=10008-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI JAMBI",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20JAMBI.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Jambi/hls/Jambi-avc1_1500000=10005-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI JAWA BARAT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20JAWA%20BARAT.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Jabar/hls/Jabar-avc1_1500000=10005-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI JAWA TENGAH",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20JAWA%20TENGAH.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng-avc1_1500000=10005-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI JAWA TIMUR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20JAWA%20TIMUR.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Jatim/hls/Jatim-avc1_1500000=10008-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI KALIMANTAN BARAT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20KALIMANTAN%20BARAT.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Kalbar/hls/Kalbar-avc1_1500000=10006-mp4a_96000_eng=20002.m3u8"
+      },
+      {
+        "name": "TVRI KALIMANTAN TENGAH",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20KALIMANTAN%20TENGAH.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Kalteng/hls/Kalteng-avc1_1500000=10006-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI KALIMANTAN SELATAN",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20KALIMANTAN%20SELATAN.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Kalsel/hls/Kalsel-avc1_1500000=10005-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI LAMPUNG",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20LAMPUNG.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Lampung/hls/Lampung-avc1_1500000=10005-mp4a_96000_eng=20003.m3u8"
+      },
+      {
+        "name": "TVRI MALUKU",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20MALUKU.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Ambon/hls/Ambon-avc1_1500000=10006-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI NUSA TENGGARA BARAT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20NUSA%20TENGGARA%20BARAT.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/NTB/hls/NTB-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI NUSA TENGGARA TIMUR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20NUSA%20TENGGARA%20TIMUR.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/NTT/hls/NTT-avc1_1500000=10003-"
+      },
+      {
+        "name": "TVRI PAPUA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20PAPUA.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Papua/hls/Papua-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI PAPUA BARAT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20PAPUA%20BARAT.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Pabar/hls/Pabar-avc1_1500000=10005-mp4a_96000_eng=20003.m3u8"
+      },
+      {
+        "name": "TVRI RIAU",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20RIAU.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Riau/hlstl/Riau-avc1_1500000=10003.m3u8"
+      },
+      {
+        "name": "TVRI SULAWESI BARAT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SULAWESI%20BARAT.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Sulbar/hls/Sulbar-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI SULAWESI SELATAN",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SULAWESI%20SELATAN.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Sulsel/hls/Sulsel-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI SULAWESI TENGAH",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SULAWESI%20TENGAH.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Sulteng/hls/Sulteng-avc1_1500000=10003-mp4a_96000_eng=20003.m3u8"
+      },
+      {
+        "name": "TVRI SULAWESI TENGGARA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SULAWESI%20TENGGARA.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Sultra/hls/Sultra-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI SULAWESI UTARA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SULAWESI%20UTARA.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://wpc.d1627.nucdn.net/80D1627/o-tvri/Content/HLS/Live/Channel(TVRISULUTMANADO)/index.m3u8"
+      },
+      {
+        "name": "TVRI SUMATERA BARAT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SUMATERA%20BARAT.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Sumbar/hls/Sumbar-avc1_1500000=10003-mp4a_96000_eng=20002.m3u8"
+      },
+      {
+        "name": "TVRI SUMATERA SELATAN",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SUMATERA%20SELATAN.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Sumsel/hls/Sumsel-avc1_1500000=10003-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI SUMATERA UTARA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20SUMATERA%20UTARA.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Sulut/hls/Sulut-avc1_2500000=10004-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI YOGYAKARTA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20YOGYAKARTA.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta-avc1_1500000=10006-mp4a_96000=20001.m3u8"
+      },
+      {
+        "name": "TVRI WORLD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TVRI%20WORLD.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld-avc1_1500000=10003-mp4a_96000_eng=20003.m3u8"
+      },
+      {
+        "name": "TV TABALONG",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/TV%20TABALONG.webp",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://5bf7b725107e5.streamlock.net/tvtabalong/tvtabalong/chunklist_w1395725734.m3u8"
+      },
+      {
+        "name": "UGTV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/INDONESIA-LOGO/refs/heads/main/UGTV.png",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8"
+      },
+      {
+        "name": "VTV HD",
+        "logo": "https://static.wikia.nocookie.net/logopedia/images/6/6d/VTV_Indonesia_2023.svg/revision/latest/scale-to-width-down/250?cb=20230421133730",
+        "group": "INDONESIA🇮🇩",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://flv.intechmedia.net/live/ch107.m3u8"
+      }
+    ],
+    "SINGAPURA🇸🇬": [
+      {
+        "name": "CHANNEL 5",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SINGAPORE-LOGO/refs/heads/main/CHANNEL%205%20.png",
+        "group": "SINGAPURA🇸🇬",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp02.akamaized.net/out/v1/8e5c0396bfbc4a668fac323649dc6aa1/manifest.mpd"
+      },
+      {
+        "name": "CHANNEL 8",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SINGAPORE-LOGO/refs/heads/main/CHANNEL%208.png",
+        "group": "SINGAPURA🇸🇬",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp01.akamaized.net/out/v1/41d401729c5d4ce3b15eb7db9147d7bc/manifest.mpd"
+      },
+      {
+        "name": "CHANNEL U",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SINGAPORE-LOGO/refs/heads/main/CHANNEL%20U.png",
+        "group": "SINGAPURA🇸🇬",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp04.akamaized.net/out/v1/884798cc688345d780dc58e4eb56d726/manifest.mpd"
+      },
+      {
+        "name": "SURIA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SINGAPORE-LOGO/refs/heads/main/SURIA.png",
+        "group": "SINGAPURA🇸🇬",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp02.akamaized.net/out/v1/0fa7dd7d7b6447478f26db79ea7c5779/manifest.mpd"
+      },
+      {
+        "name": "VASANTHAM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/SINGAPORE-LOGO/refs/heads/main/VASANTHAM.png",
+        "group": "SINGAPURA🇸🇬",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://tglmp01.akamaized.net/out/v1/c48d1a7fbf964a6babe98743cb91424a/manifest.mpd"
+      }
+    ],
+    "SINGAPURA AUDIO🇸🇬": [
+      {
+        "name": "RIA 89.7 FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-SINGAPORE-LOGO/main/RIA%2089.7%20FM.png",
+        "group": "SINGAPURA AUDIO🇸🇬",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/RIA897FMAAC"
+      },
+      {
+        "name": "WARNA 94.2 FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-SINGAPORE-LOGO/main/WARNA%2094.2%20FM.png",
+        "group": "SINGAPURA AUDIO🇸🇬",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://22403.live.streamtheworld.com/WARNA942FM_PREM"
+      }
+    ],
+    "KOREA🇰🇷": [
+      {
+        "name": "ASTRO DAEBAK",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Astro_Daebak_%282026%29.png",
+        "group": "KOREA🇰🇷",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5211/default_primary.mpd|user-agent=Mozilla/5.0 (Linux; Android 14; SMRV076G Build/UKQ1.240805.002; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/134.0.6950.85 Mobile Safari/537.36"
+      },
+      {
+        "name": "ARIRANG TV",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KOREA-LOGO/refs/heads/main/ARIRANG%20TV.png",
+        "group": "KOREA🇰🇷",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8"
+      },
+      {
+        "name": "K-Plus",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KOREA-LOGO/refs/heads/main/K-Plus.png",
+        "group": "KOREA🇰🇷",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/9983/default_primary.mpd"
+      },
+      {
+        "name": "KBS WORLD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KOREA-LOGO/refs/heads/main/KBS%20WORLD.png",
+        "group": "KOREA🇰🇷",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2306/default_ott.mpd"
+      },
+      {
+        "name": "ONE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KOREA-LOGO/refs/heads/main/ONE%20HD.png",
+        "group": "KOREA🇰🇷",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/2702/default_ott.mpd"
+      },
+      {
+        "name": "TVN HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KOREA-LOGO/refs/heads/main/TVN%20HD.png",
+        "group": "KOREA🇰🇷",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/1001/default_ott.mpd"
+      },
+      {
+        "name": "TVN MOVIES HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KOREA-LOGO/refs/heads/main/TVN%20MOVIES%20HD.png",
+        "group": "KOREA🇰🇷",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2406/default_ott.mpd"
+      },
+      {
+        "name": "NHK WORLD PREMIUM",
+        "logo": "http://linear-poster.astro.com.my/prod/logo/NHK_World_v1.png",
+        "group": "KOREA🇰🇷",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5018/default_primary.mpd"
+      }
+    ],
+    "THAILAND🇹🇭": [
+      {
+        "name": "3 HD",
+        "logo": "https://www.lyngsat-logo.com/logo/tv/tt/thai_tv_3_th.png",
+        "group": "THAILAND🇹🇭",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn6.goprimetime.info/feed/eI5rczhSQpWBcgOtqRLNWw/ch3hd3/index.m3u8"
+      }
+    ],
+    "THAILAND AUDIO🇹🇭": [
+      {
+        "name": "RADIO BROADCASTING NARATIWAT",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-THAILAND-LOGO/main/RADIO%20BROADCASTING%20NARATIWAT.png",
+        "group": "THAILAND AUDIO🇹🇭",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://radio11.plathong.net/8712/;stream.mp3"
+      },
+      {
+        "name": "RADIO YALA 95 FM",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/RADIO-THAILAND-LOGO/main/RADIO%20YALA%2095%20FM.png",
+        "group": "THAILAND AUDIO🇹🇭",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://radio-org-01-ott.prd.go.th/yla_fm95"
+      }
+    ],
+    "DOCUMENTARY": [
+      {
+        "name": "BBC EARTH",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/DOCUMENTARY-LOGO/refs/heads/main/BBC%20EARTH.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/5051/default_ott.mpd"
+      },
+      {
+        "name": "CGTN DOCUMENTARY",
+        "logo": "https://linear-poster.astro.com.my/prod/logo/CGTN_DOC.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/5119/default_primary.mpd"
+      },
+      {
+        "name": "CRIME + INVESTIGATION",
+        "logo": "http://linear-poster.astro.com.my/prod/logo/CI_v1.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2111/default_primary.mpd"
+      },
+      {
+        "name": "DISCOVERY ASIA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/DOCUMENTARY-LOGO/refs/heads/main/DISCOVERY%20ASIA.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/501/default_ott.mpd"
+      },
+      {
+        "name": "DISCOVERY",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/DOCUMENTARY-LOGO/refs/heads/main/DISCOVERY.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2510/default_primary.mpd"
+      },
+      {
+        "name": "GLOBAL TEREKKER",
+        "logo": "https://static.wikia.nocookie.net/logos/images/b/ba/Global_Trekker.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2tjypxxy769fn.cloudfront.net/out/v1/99b07f39f4964b7cb9bfc092b51af734/index.mpd"
+      },
+      {
+        "name": "HISTORY",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/DOCUMENTARY-LOGO/refs/heads/main/HISTORY.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/604/default_ott.mpd"
+      },
+      {
+        "name": "LOVE NATURE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/DOCUMENTARY-LOGO/refs/heads/main/LOVE%20NATURE.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/5096/default_ott.mpd"
+      },
+      {
+        "name": "OUTDOOR CHANNEL",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Outdoor_Channel_logo_2017.svg/1280px-Outdoor_Channel_logo_2017.svg.png",
+        "group": "DOCUMENTARY",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://d2tjypxxy769fn.cloudfront.net/out/v1/c169ca1dcbe249c5bf233aabc3db4a4f/index.mpd"
+      }
+    ],
+    "LIFESTYLE": [
+      {
+        "name": "ASIAN FOOD NETWORK",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/LIFESYTLE-LOGO/refs/heads/main/ASIAN%20FOOD%20NETWORK.png",
+        "group": "LIFESTYLE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/500/default_primary.mpd"
+      },
+      {
+        "name": "HGTV HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/LIFESYTLE-LOGO/refs/heads/main/HGTV.png",
+        "group": "LIFESTYLE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/2502/default_ott.mpd"
+      },
+      {
+        "name": "LIFETIME",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/LIFESYTLE-LOGO/refs/heads/main/LIFETIME.png",
+        "group": "LIFESTYLE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/5052/default_ott.mpd"
+      },
+      {
+        "name": "TLC",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/LIFESYTLE-LOGO/refs/heads/main/TLC.webp",
+        "group": "LIFESTYLE",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://linearjitp-playback.astro.com.my/dash-wv/linear/2709/default_ott.mpd"
+      }
+    ],
+    "KIDS": [
+      {
+        "name": "ASTRO CERIA",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KIDS-LOGO/refs/heads/main/ASTRO%20CERIA.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://mvts.live/zes-ceria"
+      },
+      {
+        "name": "ANIPLUS",
+        "logo": "https://static.wikia.nocookie.net/dreamlogos/images/1/1f/Aniplus_Asia_logo.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5600/default_primary.mpd"
+      },
+      {
+        "name": "BLIPPI & FRIENDS",
+        "logo": "https://static.wikia.nocookie.net/theoddbodsshow/images/5/54/BlippiandFriendsLogo.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5175/default_primary.mpd"
+      },
+      {
+        "name": "CARTOON NETWORK",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KIDS-LOGO/refs/heads/main/CARTOON%20NETWORK%20HD.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/509/default_ott.mpd"
+      },
+      {
+        "name": "MOONBUG",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KIDS-LOGO/refs/heads/main/MOONBUG%20KIDS.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my:443/dash-wv/linear/5067/default_ott.mpd"
+      },
+      {
+        "name": "MR.BEAN ANIMATION",
+        "logo": "https://i.imgur.com/EmT6czP.jpeg",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8"
+      },
+      {
+        "name": "MR.BEAN CLASSIC",
+        "logo": "https://i.ytimg.com/vi/lldsi8ItNaI/maxresdefault.jpg",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://amg00627-amg00627c40-rakuten-uk-5725.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanpopupcc-rakutenuk/playlist.m3u8"
+      },
+      {
+        "name": "NICKELODEON",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KIDS-LOGO/refs/heads/main/NICKELODEON.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2511/default_ott.mpd"
+      },
+      {
+        "name": "NICK JR",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KIDS-LOGO/refs/heads/main/NICK%20JR.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/9982/default_ott.mpd"
+      },
+      {
+        "name": "POKEMON",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Pokemon_logo.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5606/default_primary.mpd"
+      },
+      {
+        "name": "ZOOMOO",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KIDS-LOGO/refs/heads/main/ZOOMOO.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01553-blueantmediaasi-zoomoonz-samsungnz/playlist.m3u8"
+      },
+      {
+        "name": "ZOOMOO",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/KIDS-LOGO/refs/heads/main/ZOOMOO.png",
+        "group": "KIDS",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://zoomoo-samsungau.amagi.tv/playlist.m3u8"
+      }
+    ],
+    "MOVIES": [
+      {
+        "name": "ASTRO 30",
+        "logo": "https://1000logos.net/wp-content/uploads/2026/08/Astro-30-Logo.jpg",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5166/default_primary.mpd"
+      },
+      {
+        "name": "ACTION HOLLYWOOD MOVIES",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/ACTION%20HOLLYWOOD%20MOVIES.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://lightning-actionhollywood-xiaomi.amagi.tv/playlist.m3u8"
+      },
+      {
+        "name": "ASTRO FAM TIME",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/0/00/Astro_FAM_Time_%282026%29.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5186/default_primary.mpd"
+      },
+      {
+        "name": "ASTRO SHOWCASE",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/SHOWCASE.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5054/default_ott.mpd"
+      },
+      {
+        "name": "ASTRO SHOWTIME",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Astro_Showtime_%282026%29.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5145/default_primary.mpd"
+      },
+      {
+        "name": "AXN HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/AXN%20HD.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2303/default_ott.mpd"
+      },
+      {
+        "name": "BBC FIRST",
+        "logo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/BBC_First_2022.svg/1280px-BBC_First_2022.svg.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/sin-nitro/live/clients/dash/enc/dxhd2i96mn/out/v1/c622abb40a8143d08135f5d8a5fccdc9/cenc.mpd?encoding=segmentBase"
+      },
+      {
+        "name": "BOO HD",
+        "logo": "https://i.ibb.co/hF69DQJq/Astro-Boo-2024.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/dashiso/2407/default_primary.mpd"
+      },
+      {
+        "name": "CINEMA WORLD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/CINEMA%20WORLD.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://iptv12k.com:35461/live/ahlkz1175/111111/1881.ts"
+      },
+      {
+        "name": "CINEMAX",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/CINEMAX%20HD.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://136.239.173.10:6610/001/2/ch00000090990000001108/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BoD7Jkv0l3sE1jz6821dGRWytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001233&contentid=ch00000000000000001233&videoid=ch00000090990000001108&recommendtype=0&userid=1349825919509&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=LAO494UQ9QXXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+      },
+      {
+        "name": "FLICKS OF FURY",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/FLICKS%20OF%20FURY.webp",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/58e55b14ad8e9c364d55f717/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=112&deviceId=58e55b14ad8e9c364d55f717&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&checkedby:hlscat.com"
+      },
+      {
+        "name": "HBO",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HD.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://136.239.158.10:6610/001/2/ch00000090990000001065/manifest.mpd?AuthInfo=v87HD9rEhwHiAdYyrP20Tg5pgSMSITY%2FHYvvCWJRp%2BosKg8aLji3LHWqHUI%2FwQyJytokK1MIobcue1ImXa0ZEA%3D%3D&version=v1.0&BreakPoint=0&virtualDomain=001.live_hls.zte.com&programid=ch00000000000000001085&contentid=ch00000000000000001085&videoid=ch00000090990000001065&recommendtype=0&userid=1362658369654&boid=001&stbid=02%3A00%3A00%3A00%3A00%3A00&terminalflag=1&profilecode=&usersessionid=UVJL5F87UVBXXX&NeedJITP=1&JITPMediaType=DASH&JITPDRMType=NO"
+      },
+      {
+        "name": "HBO",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HD.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=132161&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "HBO FAMILY HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/HBO%20FAMILY%20HD.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=93779&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "HBO HITS HD",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/main/HBO%20HITS%20HD.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=132160&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "HBO SIGNATURE HD",
+        "logo": "https://upload.wikimedia.org/wikipedia/commons/a/af/HBO_Signature_Asia.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://tv.cloudcdn.me/live.ts?channelId=93744&uid=10223&deviceMac=00:1A:79:07:07:43"
+      },
+      {
+        "name": "HITS",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/HITS.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/606/default_primary.mpd"
+      },
+      {
+        "name": "HITS MOVIES",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/HITS%20MOVIES.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/2305/default_ott.mpd"
+      },
+      {
+        "name": "HITS NOW",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/HITS%20NOW.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5110/default_primary.mpd"
+      },
+      {
+        "name": "MIRAMAX FILM",
+        "logo": "https://1000logos.net/wp-content/uploads/2021/05/Miramax-Films-logo.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/jkep4tcfuk/out/v1/13282695f8bb45ae9912e9321bba21b8/cenc.mpd"
+      },
+      {
+        "name": "MN+",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/MN%2B.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://times-ott-live.akamaized.net/mnplus_wv_drm/index.mpd"
+      },
+      {
+        "name": "MNX",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/MNX.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://times-ott-live.akamaized.net/mnxhd_wv_drm/index.mpd"
+      },
+      {
+        "name": "MOVIES NOW",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/MoviesNow.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd"
+      },
+      {
+        "name": "MY CINEMA EUROPE",
+        "logo": "https://4gtvimg2.4gtv.tv/4gtv-Image/Channel/mobile/LOGO-MCE.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://op-flashcon-digdayahd-1.dens.tv/h/h18/index.m3u8"
+      },
+      {
+        "name": "ROCK ACTION",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/ROCK%20ACTION.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5143/default_primary.mpd"
+      },
+      {
+        "name": "ROCK XSTREAM",
+        "logo": "https://linear-poster.astro.com.my/prod/logo/RockXStream.png",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://linearjitp-playback.astro.com.my/dash-wv/linear/5144/default_primary.mpd"
+      },
+      {
+        "name": "ROMEDY NOW",
+        "logo": "https://upload.wikimedia.org/wikipedia/en/7/79/Logo_Romedy_Now.jpg",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "https://times-ott-live.akamaized.net/romedynow_wv_drm/index.mpd"
+      },
+      {
+        "name": "ZEE BIOSKOP",
+        "logo": "https://raw.githubusercontent.com/PuteraPerlis74/MOVIES-LOGO/refs/heads/main/ZEE%20BIOSKOP.webp",
+        "group": "MOVIES",
+        "source": "https://raw.githubusercontent.com/PuteraPerlis74/Tv/refs/heads/main/MYTV.m3u",
+        "url": "http://aflaxtv.xyz:8080/F33848/cbd9779b/157584"
+      }
+    ],
     "Myanmar": [
       {
         "name": "MRTV",
@@ -1433,29 +4650,6 @@
         "url": "https://cdn-evacoder-tv.facecast.io/evacoder_hls_hi/UUMLQVAYVlZyH14GRENQVV0G/2/2.m3u8"
       }
     ],
-    "Uncategorized": [
-      {
-        "name": "Falastini TV (1080p)",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
-        "group": "Uncategorized",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://rp.tactivemedia.com/palestiniantv_source/live/playlist.m3u8"
-      },
-      {
-        "name": "Palestine Edu (1080p)",
-        "logo": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png",
-        "group": "Uncategorized",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://pbc.furrera.ps/PalestineEDU/index.m3u8"
-      },
-      {
-        "name": "Korean Central Television / Đài Truyền Hình Trung uơng Triều Tiên (KCTV)",
-        "logo": "https://i.imgur.com/p02AEOF.png",
-        "group": "Uncategorized",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://kctv.koryofront.org/stream/index.m3u8"
-      }
-    ],
     "Truyền hình chích điện siêu phê": [
       {
         "name": "TVK",
@@ -2255,25 +5449,11 @@
         "url": "https://smart.pendy.dpdns.org/Smart.php?id=TVRI"
       },
       {
-        "name": "TVRI Nasional",
-        "logo": "https://pictr.com/images/2025/01/23/xpbBK2.jpg",
-        "group": "ĐÔNG NAM Á",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8"
-      },
-      {
         "name": "TVRI World",
         "logo": "https://pictr.com/images/2025/01/23/xpb7dl.jpg",
         "group": "ĐÔNG NAM Á",
         "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
         "url": "https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8"
-      },
-      {
-        "name": "TVRI Sport",
-        "logo": "https://pictr.com/images/2025/01/23/xpbxxf.jpg",
-        "group": "ĐÔNG NAM Á",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8"
       },
       {
         "name": "RCTI HD",
@@ -9331,25 +12511,11 @@
         "url": "https://cherry.akiyaresearch.com:444/stream/89/;?type=http&nocache=8"
       },
       {
-        "name": "Radio Klasik",
-        "logo": "https://rtmklik.rtm.gov.my/img/radio-klasik.c7b4564b.jpg",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://28103.live.streamtheworld.com/RADIO_KLASIKAAC.aac"
-      },
-      {
         "name": "Nasional FM",
         "logo": "https://rtmklik.rtm.gov.my/img/radio-nasional.21cbcdbf.jpg",
         "group": "QUỐC TẾ",
         "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
         "url": "https://28103.live.streamtheworld.com/NASIONAL_FMAAC.aac"
-      },
-      {
-        "name": "Traxx FM",
-        "logo": "https://rtmklik.rtm.gov.my/img/radio-traxx.0a686746.jpg",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://22273.live.streamtheworld.com/TRAXX_FMAAC.aac"
       },
       {
         "name": "AI FM",
@@ -9555,20 +12721,6 @@
         "url": "https://stream.rcs.revma.com/1ut6qwtbv4uvv"
       },
       {
-        "name": "Suria FM",
-        "logo": "https://vectorise.net/logo/wp-content/uploads/2013/05/Logo-Radio-Suria-fm-New2013.png",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/SURIA_FMAAC"
-      },
-      {
-        "name": "ZAYAN FM",
-        "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/292_144.png",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://stream.rcs.revma.com/7ww2a4tbv4uvv"
-      },
-      {
         "name": "GO XUAN FM",
         "logo": "https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/293_144.png",
         "group": "QUỐC TẾ",
@@ -9609,13 +12761,6 @@
         "group": "QUỐC TẾ",
         "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
         "url": "https://stream.rcs.revma.com/qp0xrd9mtd3vv"
-      },
-      {
-        "name": "Molek FM",
-        "logo": "https://i.ibb.co/Ms7nftD/MolekFM.png",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://stream.rcs.revma.com/z56xa78mtd3vv"
       },
       {
         "name": "JIA 88.3",
@@ -9756,41 +12901,6 @@
         "group": "QUỐC TẾ",
         "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
         "url": "https://playerservices.streamtheworld.com/api/livestream-redirect/AXRAAC.aac"
-      },
-      {
-        "name": "RTB Pelangi",
-        "logo": "https://rtb-images.glueapi.io/320x0/radio/pelangi-title.png",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd001/chunklist.m3u8"
-      },
-      {
-        "name": "RTB Harmoni",
-        "logo": "https://rtb-images.glueapi.io/320x0/radio/harmoni-title.png",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd002/chunklist.m3u8"
-      },
-      {
-        "name": "RTB Pilihan",
-        "logo": "https://rtb-images.glueapi.io/320x0/radio/pilihan-title.png",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd003/chunklist.m3u8"
-      },
-      {
-        "name": "RTB Nurislam",
-        "logo": "https://rtb-images.glueapi.io/320x0/radio/nurislam-title.png",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd004/chunklist.m3u8"
-      },
-      {
-        "name": "RTB Nasional",
-        "logo": "https://rtb-images.glueapi.io/320x0/radio/nasional-title.png",
-        "group": "QUỐC TẾ",
-        "source": "https://raw.githubusercontent.com/phamanhquan2001/IPTV/refs/heads/main/Conflict%20Zone.m3u",
-        "url": "https://d2kziuzkf9oizb.cloudfront.net/rd005/chunklist.m3u8"
       },
       {
         "name": "Kristal FM",
