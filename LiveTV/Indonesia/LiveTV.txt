@@ -1,29 +1,4 @@
 Group: AGAMA
-Name: Al Quran Al Kareem
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/AlQuranAlKareem/sa_dash_vmx/AlQuranAlKareem.mpd
-Logo: https://i.imgur.com/kdY7kjT.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Muslim TV
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCMuslim/sa_dash_vmx/MNCMuslim.mpd
-Logo: https://i.imgur.com/kdY7kjT.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: TV 9 Nusantara
-URL: https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
-Logo: https://i.imgur.com/kdY7kjT.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Tawaf TV
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/TawafTV/sa_dash_vmx/TawafTV.mpd
-Logo: https://i.imgur.com/kdY7kjT.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: MQ TV
-URL: https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
-Logo: https://i.imgur.com/kdY7kjT.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: RodjaTV
 URL: http://op-group1-swiftservesd-1.dens.tv/s/s14/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=RodjaTV
 Logo: https://i.imgur.com/kdY7kjT.jpeg
@@ -106,34 +81,14 @@ URL: https://cempedak-live-cdn.mncnow.id/live/eds/NickJr-HDD/sa_dash_vmx/NickJr-
 Logo: https://i.imgur.com/aBA4UeI.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: PBS Kids
-URL: https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
-Logo: https://i.imgur.com/qTN1GVJ.jpeg 
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Spacetoon
 URL: https://shls-spacetoon-prod-dub.shahid.net/out/v1/6240b773a3f34cca95d119f9e76aec02/index.m3u8
 Logo: https://i.imgur.com/Sr5FPWg.jpeg 
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Zoo Moo
-URL: https://zoomoo-samsungau.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/x7vBeiA.jpeg 
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: EBS Kids
-URL: https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
-Logo: https://i.imgur.com/KqLYir2.jpeg 
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: DUNIA ANAK
 URL: https://cdn08jtedge.indihometv.com/dassdvr/130/duniaanak_dash/manifest.mpd
 Logo: https://i.imgur.com/6So4Kcj.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: tvg-id="IndiKids" tvg-name="IndiKids" group-title="ANAK" tvg-logo="https://i.imgur.com/6cGSc3e.jpeg" tvg-chno="109", Fun Planet 1 ON
-URL: https://streaming.indihometv.com/atm/DASH/indikids/manifest.mpd
-Logo: https://i.imgur.com/6cGSc3e.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: My Kidz
@@ -144,16 +99,6 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 Name: Dreamworks HD 1 ON
 URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/Dreamwork-HD/sa_dash_vmx/Dreamwork-HD.mpd|Referer=https://www.visionplus.id/&user-agent=Android
 Logo: https://i.imgur.com/wVDBROg.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Dreamworks HD 2 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/Dreamwork-HD/sa_dash_vmx/Dreamwork-HD.mpd
-Logo: https://i.imgur.com/wVDBROg.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Cartoon Network 1 ON
-URL: https://atemeshield1-voe.sysln.id/live/eds/CartoonNetWHD/mpd/CartoonNetWHD.mpd
-Logo: https://i.imgur.com/4KdFidK.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 
@@ -200,68 +145,8 @@ URL: https://cempedak-live-cdn.mncnow.id/live/eds/AustraliaPlus/sa_dash_vmx/Aust
 Logo: https://i.imgur.com/5iu6wvo.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Al Jazeera
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/AlJazeeraInternational/sa_dash_vmx/AlJazeeraInternational.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: CGTN
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/CGTN/sa_dash_vmx/CGTN.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: NHK World JEPANG NON SUB
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/NHKWorldTV/sa_dash_vmx/NHKWorldTV.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: NHK World Premium
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/NHKWorldPremium/sa_dash_vmx/NHKWorldPremium.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: FOX News
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/FoxNews/sa_dash_vmx/FoxNews.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: DW
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/DW/sa_dash_vmx/DW.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: France 24
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/France24/sa_dash_vmx/France24.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Euronews
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/EuroNews/sa_dash_vmx/EuroNews.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: BBC World 1 ON
 URL: https://atemeshield1-voe.sysln.id/live/eds/BBCWorldNewsHD/mpd/BBCWorldNewsHD.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: TRT World
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/TRTWorld/sa_dash_vmx/TRTWorld.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: SEA Today
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/SEA-Channel/sa_dash_vmx/SEA-Channel.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: CNBC Asia
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/CNBC/sa_dash_vmx/CNBC.mpd
-Logo: https://i.imgur.com/5iu6wvo.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Rusia Today
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/RTEnglish/sa_dash_vmx/RTEnglish.mpd
 Logo: https://i.imgur.com/5iu6wvo.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
@@ -3708,11 +3593,6 @@ URL: https://d1abp075u76pbq.cloudfront.net/live/eds/BaliTV/sa_dash_vmx/BaliTV.mp
 Logo: https://i.imgur.com/7ay0SsG.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Bandung TV
-URL: http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
-Logo: https://i.imgur.com/7ay0SsG.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: BRTV
 URL: https://5bf7b725107e5.streamlock.net/brtv/brtv/chunklist_w312881791.m3u8
 Logo: https://i.imgur.com/7ay0SsG.jpeg
@@ -3743,11 +3623,6 @@ URL: https://d1abp075u76pbq.cloudfront.net/live/eds/LifeStyleFashion/sa_dash_vmx
 Logo: https://i.imgur.com/7ay0SsG.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: JITV Jogja
-URL: http://103.255.15.222:1935/tv/jitv/playlist.m3u8
-Logo: https://i.imgur.com/7ay0SsG.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Inspira TV
 URL: https://inspiratv.siar.us/inspiratv/live/playlist.m3u8
 Logo: https://i.imgur.com/7ay0SsG.jpeg
@@ -3773,18 +3648,8 @@ URL: https://d1abp075u76pbq.cloudfront.net/live/eds/JTV/sa_dash_vmx/JTV.mpd|Refe
 Logo: https://i.imgur.com/7ay0SsG.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: PSJ TV
-URL: https://play.accolamedia.id/accola/psj.stream/playlist.m3u8
-Logo: https://i.imgur.com/7ay0SsG.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: RRI NET
 URL: https://public-streaming.rri.co.id/memfs/a3a573d6-1ed3-4d6e-9f9f-e9a4e2cefd9d.m3u8
-Logo: https://i.imgur.com/7ay0SsG.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: TV Kesehatan
-URL: https://5bf7b725107e5.streamlock.net/tvkesehatan/tvkesehatan/playlist.m3u8
 Logo: https://i.imgur.com/7ay0SsG.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
@@ -4463,6 +4328,158 @@ Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiRpILE-UX74s1gN
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 
+Group: ENT & LIFESTYLE
+Name: Warner TV (INDI)
+URL: https://streaming.indihometv.com/atm/DASH/warner/manifest.mpd
+Logo: https://iptvsystem.my.id/img/warner.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HITS Now
+URL: https://atemeshield1-voe.sysln.id/live/eds/HITSNowHD/mpd/HITSNowHD.mpd
+Logo: https://iili.io/JZICFVe.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: One (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/SetOne/sa_dash_vmx/SetOne.mpd
+Logo: https://www.visionplus.id/images/repository/634/634-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TVN (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/tvN/sa_dash_vmx/tvN.mpd
+Logo: https://www.visionplus.id/images/repository/633/633-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Kplus (L)
+URL: https://raw.githubusercontent.com/mimipipi22/lalajo/main/Streaming/entertainment/kplus.m3u8
+Logo: https://images.indihometv.com/logo_kplus_ver2.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Okzone TV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/LifeStyleFashion/sa_dash_vmx/LifeStyleFashion.mpd
+Logo: https://www.visionplus.id/images/repository/643/643-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Vision Prime (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/VisionPrime/sa_dash_vmx/VisionPrime.mpd
+Logo: https://www.visionplus.id/images/repository/641/641-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HGTV[INDIHOME]
+URL: https://cdn08jtedge.indihometv.com/dassdvr/133/hgtv/manifest.mpd
+Logo: https://images.indihometv.com/logo_hgtv_ver1.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Food Travel (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/OKTVnow/sa_dash_vmx/OKTVnow.mpd
+Logo: https://www.visionplus.id/images/repository/534/172534-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fashion TV (L)
+URL: https://raw.githubusercontent.com/mimipipi22/lalajo/main/Streaming/lifestyle/fashiontv.m3u8
+Logo: https://images.indihometv.com/logo_fashiontv_ver2.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fashion TV Midnight (L)
+URL: https://fash1043.cloudycdn.services/slive/ftv_ftv_midnite_k1y_27049_midnite_secr_108_hls.smil/chunklist.m3u8
+Logo: https://images.indihometv.com/logo_fashiontv_ver2.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fashion TV Midnight
+URL: http://fash1043.cloudycdn.services/slive/_definst_/ftv_ftv_midnite_k1y_27049_vidio_id_1533_hls.smil/chunklist_b3628000_t64MTA4MHA=.m3u8
+Logo: https://hometv.pw/logo/lifestyle/ftv_midnight.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fashion TV 3
+URL: https://fashs043.cloudycdn.services/scte/sftv2/playlist.m3u8
+Logo: https://i.imgur.com/Lm4UuRo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fashion One
+URL: https://gist.githubusercontent.com/warningfm/99465dc1aa6d18e87069f7d960a724b7/raw/88fbfe958694c98bf6beb605ffdad069de19f337/364bfe25097b976.m3u8
+Logo: https://warningfm.github.io/v3/img/66p97Rk.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fashion TV Global
+URL: https://gist.githubusercontent.com/warningfm/99465dc1aa6d18e87069f7d960a724b7/raw/9fba94c54aa06dacdd28b3910045c2ab6a5e4148/801a98b42276bac.m3u8
+Logo: https://warningfm.github.io/v3/img/XgrBSh3.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fashion TV Midnight Secrets
+URL: https://gist.githubusercontent.com/warningfm/99465dc1aa6d18e87069f7d960a724b7/raw/be595ba194bcc7c3206fbb1b60838d5e3915482d/700a192f4d09364.m3u8
+Logo: https://warningfm.github.io/v3/img/PNrJJmL.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: FashionTV Asia
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/FashionTV/mpd/FashionTV.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+Logo: https://warningfm.github.io/v3/img/LgeA5wM.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: FashionTV Asia HD
+URL: https://gist.githubusercontent.com/warningfm/99465dc1aa6d18e87069f7d960a724b7/raw/bd8f1eaade6782c3ad8c6916f840f89052a2c590/700a192f4d09363.m3u8
+Logo: https://warningfm.github.io/v3/img/LgeA5wM.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Global Fashion Channel
+URL: https://pubgfc.teleosmedia.com/linear/globalfashionchannel/globalfashionchannel/playlist.m3u8
+Logo: https://i.imgur.com/1MiZ1x0.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Kaloopy TV
+URL: https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/kaloopy/master.m3u8
+Logo: https://i.imgur.com/xWw3uHT.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: group-title="ENT & LIFESTYLE",Biznet Lifestyle
+URL: http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/manifest.mpd?bizkeylivestarttime=0&bizkeyliveendtime=0&bizkeyliveCustomParameter=myParameter&bizkeylivehash=jgDKPclcGdZfvrIDxfMdpT7v_srMWCbubntGo9cCYWpcBBQalMlLQxHswm43PbVR
+Logo: https://www.biznetnetworks.com/assets/img/bizlifestyle.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Dens Life & Style (DNS)
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h222/index.m3u8
+Logo: http://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501284_tvchannels_v1.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: DensFood Channel (DNS)
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h221/index.m3u8
+Logo: https://www.dens.tv/images/channel-logo/117.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TV5 Monde Style (DNS)
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h216/02.m3u8
+Logo: https://cdn.broadbandtvnews.com/wp-content/uploads/2015/03/14121037/TV5_Style_HD.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: LoveStories TV
+URL: https://lovestoriestv-lovestoriestv-1-eu.xiaomi.wurl.tv/playlist.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MyZen TV
+URL: https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01255-secomcofites-my-myzen-en-plex/playlist.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: BBC Food ðŸ‡¬ðŸ‡§
+URL: http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/5fb5844bf5514d0007945bda/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c26f5a0-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=c628f2e9-ff30-4bd0-9ff6-99fb1649f628&serverSideAds=false
+Logo: https://images.pluto.tv/channels/5fb5844bf5514d0007945bda/colorLogoPNG.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: E4
+URL: https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(e4)/manifest.mpd
+Logo: https://iili.io/d9mg8Is.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: More4
+URL: https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(m4)/manifest.mpd
+Logo: https://iili.io/d9mgkpn.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: 4seven
+URL: https://olsp.live.dash.c4assets.com/dash_iso_sp_tl/live/channel(4s)/manifest.mpd
+Logo: https://iili.io/d9mgekX.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+
 Group: EVENT MOTO GP
 Name: Unnamed Channel
 URL: https://raw.githubusercontent.com/whs4030/WahyuIPTV/refs/heads/main/MtrSpt1.m3u8
@@ -4777,11 +4794,6 @@ URL: https://cdnjkt4.transvision.co.id:1000/live/master/4/4028c6856c3db2cc016cdb
 Logo: https://i.imgur.com/Nxcpfaj.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Warner TV (I)
-URL: https://streaming.indihometv.com/atm/DASH/warner/manifest.mpd
-Logo: https://i.imgur.com/zUjyByh.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: AXN 1 ON SUB INDO
 URL: https://atemecdnbalancer-voe.sysln.id/live/eds/AXNHD/mpd/AXNHD.mpd
 Logo: https://i.imgur.com/Suy99cF.jpeg
@@ -4812,18 +4824,8 @@ URL: https://cdn08jtedge.indihometv.com/dassdvr/130/celestialmovie/manifest.mpd
 Logo: https://i.imgur.com/91wxxvj.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: CELESTIAL MOVIE 2 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/CelestialMovie/sa_dash_vmx/CelestialMovie.mpd
-Logo: https://i.imgur.com/91wxxvj.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Celestial Classic 1 ON
 URL: http://op-group1-swiftservesd-1.dens.tv/s/s31/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=CCM_Celestial_Classic_MV-
-Logo: https://i.imgur.com/byz5X8l.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Celestial Classic 2 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/CelestialClassic/sa_dash_vmx/CelestialClassic.mpd
 Logo: https://i.imgur.com/byz5X8l.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
@@ -4857,16 +4859,6 @@ URL: https://cdn08jtedge.indihometv.com/dassdvr/133/flik_dash/manifest.mpd
 Logo: https://i.imgur.com/GOJiQSM.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Galaxy Premium 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/GalaxyPremium-HD/sa_dash_vmx/GalaxyPremium-HD.mpd
-Logo: https://i.imgur.com/H4XmjZG.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Galaxy 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/Galaxy-HD/sa_dash_vmx/Galaxy-HD.mpd
-Logo: https://i.imgur.com/STbf9qL.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: HITS NOW ON
 URL: https://cdn08jtedge.indihometv.com/dassdvr/134/hitsnow/manifest.mpd
 Logo: https://i.imgur.com/7mZwDie.jpeg
@@ -4875,26 +4867,6 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 Name: Hits ON
 URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/HITS/sa_dash_vmx/HITS.mpd|Referer=https://www.visionplus.id/&user-agent=Android
 Logo: https://i.imgur.com/7mZwDie.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: HitsMovies ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/HitsMovies/sa_dash_vmx/HitsMovies.mpd
-Logo: https://i.imgur.com/A58Jd0u.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Indonesia Movie Channel ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/IndonesiaMovieChannels-HD/sa_dash_vmx/IndonesiaMovieChannels-HD.mpd
-Logo: https://i.imgur.com/eyUuO8T.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: KIX 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/KIX/sa_dash_vmx/KIX.mpd
-Logo: https://i.imgur.com/ffr53aW.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: MAXSTREAM ON
-URL: https://cdn08jtedge.indihometv.com/dassdvr/194/maxstream/manifest.mpd
-Logo: https://i.imgur.com/EWvnknn.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: MyCinema
@@ -4922,34 +4894,9 @@ URL: http://op-group1-swiftservehd-1.dens.tv/h/h194/index.m3u8?app_type=web&amp;
 Logo: https://i.imgur.com/OCl4Gh4.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: One (V+)
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/SetOne/sa_dash_vmx/SetOne.mpd
-Logo: https://i.imgur.com/uESN7MW.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Rock Action ON  1
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/Rockaction/sa_dash_vmx/Rockaction.mpd
-Logo: https://i.imgur.com/dl6ewub.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Thrill 1 ON
 URL: http://op-group1-swiftservesd-1.dens.tv/s/s34/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=Thrill
 Logo: https://i.imgur.com/YxDN47W.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Thrill 2 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/Thrill/sa_dash_vmx/Thrill.mpd
-Logo: https://i.imgur.com/YxDN47W.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Zee Bioskop
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/ZeeBIOSKOP/sa_dash_vmx/ZeeBIOSKOP.mpd
-Logo: https://i.imgur.com/UmbvKYp.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: TVN 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/tvN/sa_dash_vmx/tvN.mpd
-Logo: https://i.imgur.com/SR1YPbD.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: tvN Movies HD 2 ON (I)
@@ -5003,11 +4950,6 @@ Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 
 Group: GAYA HIDUP
-Name: Vision Prime 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/VisionPrime/sa_dash_vmx/VisionPrime.mpd
-Logo: https://i.imgur.com/e0ktXo0.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Entertainment 1 On
 URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCEntertainment/sa_dash_vmx/MNCEntertainment.mpd
 Logo: https://i.imgur.com/cJdmpvm.jpeg
@@ -5043,11 +4985,6 @@ URL: https://atemecdnbalancer-voe.sysln.id/live/eds/CitraDangdutHD/mpd/CitraDang
 Logo: https://i.imgur.com/AVDVcZ3.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Crime Investigation (V)
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/CrimeInvestigation/sa_dash_vmx/CrimeInvestigation.mpd
-Logo: https://i.imgur.com/EVYrgDP.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Crime Investigation (I)
 URL: https://atemecdnbalancer-voe.sysln.id/live/eds/CrimeInvestigationHD/mpd/CrimeInvestigationHD.mpd
 Logo: https://i.imgur.com/EVYrgDP.jpeg
@@ -5076,11 +5013,6 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 Name: HGTV SUB INDO HD ON
 URL: https://atemecdnbalancer-voe.sysln.id/live/eds/HGTVHD/mpd/HGTVHD.mpd
 Logo: https://i.imgur.com/06o4ASV.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: TV Okey
-URL: https://d25tgymtnqzu8s.cloudfront.net/smil:okey/manifest.mpd
-Logo: https://i.imgur.com/tVX25En.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: LIFETIME ON
@@ -5561,30 +5493,227 @@ URL: https://dl.dropboxusercontent.com/s/dr95qxd7iaclts5/hbofam.m3u8
 Logo: https://i.imgur.com/s9u5yfA.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: HBO HD NON SUB
-URL: https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_hbohd.mpd
-Logo: https://i.imgur.com/xOVZ5cz.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+
+Group: INDONESIA
+Name: TVRI (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/PemersatuBangsa/sa_dash_vmx/PemersatuBangsa.mpd
+Logo: https://www.visionplus.id/images/repository/593/593-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
-Name: HBO FAMILY NON SUB
-URL: https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_hbofam.mpd
-Logo: https://i.imgur.com/U4lscew.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Name: TVRI
+URL: https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+Logo: https://iptv.urfan.web.id/logo/tvri.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
-Name: CINEMAX NON SUB
-URL: https://qp-pldt-live-grp-01-prod.akamaized.net/out/u/cg_cinemax.mpd
-Logo: https://i.imgur.com/5sJrz8R.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Name: TVRI World
+URL: https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+Logo: https://images.indihometv.com/logo_tvri_small1.png?v=2.0.0.13
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
-Name: HBO SIGNATURE NON SUB
-URL: https://qp-pldt-live-grp-01-prod.akamaized.net/out/u/cg_hbosign.mpd
-Logo: https://i.imgur.com/aTqOJyJ.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Name: TVRI Sport
+URL: https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
+Logo: https://iptv.urfan.web.id/logo/tvrisport.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
-Name: HBO HITS NON SUB
-URL: https://qp-pldt-live-grp-09-prod.akamaized.net/out/u/cg_hbohits.mpd
-Logo: https://i.imgur.com/V9WrhPQ.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Name: RCTI (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/RCTI-DD/sa_dash_vmx/RCTI-DD.mpd
+Logo: https://www.visionplus.id/images/repository/580/580-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: GTV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/GTV-HD/sa_dash_vmx/GTV-HD.mpd
+Logo: https://www.visionplus.id/images/repository/582/582-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MNCTV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCTV-HD/sa_dash_vmx/MNCTV-HD.mpd
+Logo: https://www.visionplus.id/images/repository/581/581-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Trans7 (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Trans7-2/sa_dash_vmx/Trans7-2.mpd
+Logo: https://www.visionplus.id/images/repository/586/586-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Trans7 (DT)
+URL: https://video.detik.com/trans7/smil:trans7.smil/index.m3u8
+Logo: https://iptv.urfan.web.id/logo/trans7.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Transtv (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/TransTV-2/sa_dash_vmx/TransTV-2.mpd
+Logo: https://www.visionplus.id/images/repository/585/585-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Transtv (DT)
+URL: https://video.detik.com/transtv/smil:transtv.smil/index.m3u8
+Logo: https://iptv.urfan.web.id/logo/transtv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: NET
+URL: http://op-group1-swiftservesd-1.dens.tv/h/h06/01.m3u8
+Logo: https://iptv.urfan.web.id/logo/net.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: INDOSIAR
+URL: https://streaming.indihometv.com/atm/DASH/indosiar/manifest.mpd
+Logo: http://www.dens.tv/images/channel-logo/10.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: SCTV
+URL: http://op-group1-swiftservehd-1.dens.tv/h/h217/02.m3u8
+Logo: https://images.indihometv.com/logo_sctv_ver3.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: ANTV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/ANTV/sa_dash_vmx/ANTV.mpd
+Logo: https://www.visionplus.id/images/repository/587/587-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: RTV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/RTV/sa_dash_vmx/RTV.mpd
+Logo: https://www.visionplus.id/images/repository/588/588-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: RTV (DNS)
+URL: http://op-group1-swiftservehd-1.dens.tv/h/h10/01.m3u8
+Logo: https://iptv.urfan.web.id/logo/rtv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Inews (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/iNewsTV-HDD/sa_dash_vmx/iNewsTV-HDD.mpd
+Logo: https://www.visionplus.id/images/repository/583/583-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Sindonews (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCnews-HDD/sa_dash_vmx/MNCnews-HDD.mpd
+Logo: https://www.visionplus.id/images/repository/584/584-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Metro TV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Metro-TV2/sa_dash_vmx/Metro-TV2.mpd
+Logo: https://www.visionplus.id/images/repository/591/591-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TVONE (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/TVOne-2/sa_dash_vmx/TVOne-2.mpd
+Logo: https://www.visionplus.id/images/repository/589/589-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Kompas TV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/KompasTV/sa_dash_vmx/KompasTV.mpd
+Logo: https://www.visionplus.id/images/repository/590/590-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: CNN Indonesia
+URL: https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/master.m3u8
+Logo: https://images.indihometv.com/logo_cnnindonesia_ver1.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: CNBC Indonesia
+URL: https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/master.m3u8
+Logo: https://images.indihometv.com/logo_cnbcindonesia_ver1.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: BTV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/BeritaSatu/sa_dash_vmx/BeritaSatu.mpd
+Logo: https://www.visionplus.id/images/repository/592/592-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Sea Today (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/SEA-Channel/sa_dash_vmx/SEA-Channel.mpd
+Logo: https://www.visionplus.id/images/repository/594/594-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Sea Today
+URL: https://hls.seatoday.com/hls_hd/seatoday.m3u8
+Logo: https://iptv.urfan.web.id/logo/seatoday.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: VTV
+URL: https://flv.intechmedia.net/live/ch107.m3u8
+Logo: https://iptv.urfan.web.id/logo/vtv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Jaktv (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/JakTV/sa_dash_vmx/JakTV.mpd
+Logo: https://www.visionplus.id/images/repository/598/598-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: JTV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/JTV/sa_dash_vmx/JTV.mpd
+Logo: https://www.visionplus.id/images/repository/856/856-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Bali TV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/BaliTV/sa_dash_vmx/BaliTV.mpd
+Logo: https://www.visionplus.id/images/repository/700/700-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Bandung TV
+URL: http://202.150.153.254:65500/bandungtvWEBSITE.m3u8
+Logo: https://iili.io/Jbtnh2j.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Daai TV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/DAAITV/sa_dash_vmx/DAAITV.mpd
+Logo: https://www.visionplus.id/images/repository/595/595-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Magna Channel
+URL: https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/8/83/MagnaChannel.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Metro Globe Network
+URL: https://edge.medcom.id/live-edge/smil:mgnch.smil/playlist.m3u8
+Logo: https://thumbor.prod.vidiocdn.com/A9PXp2pjYWnd8NZ0oQbwniC31So=/640x360/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/8815/metro-globe-network-1ab3f1.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Oxygen TV
+URL: https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: IDX (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/IDX/sa_dash_vmx/IDX.mpd
+Logo: https://www.visionplus.id/images/repository/659/659-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: JITV Jogja
+URL: http://103.255.15.222:1935/tv/jitv/playlist.m3u8
+Logo: https://i.imgur.com/wkK7YNx.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Elshinta TV (DNS)
+URL: https://op-group2-swiftservesd-1.dens.tv/s/s12/index.m3u8
+Logo: http://elshintatv.co.id/public/assets/312f2-logo-elshinta.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: IDTV
+URL: https://b1world.beritasatumedia.com/Beritasatu/B1World_manifest.m3u8
+Logo: https://images.indihometv.com/assets/1705631719_IDTV-88-WARNA-HD.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Indonesiana
+URL: https://dgwubfppws111.cloudfront.net/out/v1/667a86e35ddd496c886fa11598dc184d/index.m3u8
+Logo: https://images.indihometv.com/logo_indonesiana_ver1.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Musik & Folklor
+URL: https://63b2dc7196c38.streamlock.net:1937/musikfolklor/ngrp:musikfolklor_all/playlist.m3u8
+Logo: https://iptv.urfan.web.id/logo/indonesiana.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: PSJ TV
+URL: https://play.accolamedia.id/accola/psj.stream/playlist.m3u8
+Logo: https://iili.io/JZIoj94.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TV Kesehatan
+URL: https://5bf7b725107e5.streamlock.net/tvkesehatan/tvkesehatan/playlist.m3u8
+Logo: https://i.imgur.com/IGIX3o8.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
 
 Group: INDONESIA TV
@@ -5773,11 +5902,6 @@ URL: https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng-avc1_1500000=100
 Logo: https://raw.githubusercontent.com/abidinrj/logo/refs/heads/main/tvri.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
-Name: 33. TVRI WORLD (FEED)
-URL: https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
-Logo: https://mimipipi22.github.io/logo/nasional/tvriworld.jpg
-Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
---------------------------------------------------
 Name: 33. TVRI JATENG
 URL: https://ott-balancer.tvri.go.id/live/eds/Jateng/hls/Jateng-avc1_500000=10007-mp4a_64000=20002.m3u8
 Logo: https://mimipipi22.github.io/logo/nasional/tvriworld.jpg
@@ -5862,6 +5986,163 @@ Name: 38.JOWO TV (DNS)
 URL: https://op-flashcon-digdayasd-1.dens.tv/h/h215/stream.m3u8?app_type=web&userid=lite&chname=Channel_Jowo
 Logo: https://mimipipi22.github.io/logo/nasional/jowotv.jpg
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
+--------------------------------------------------
+
+Group: INT MOVIES & DRAMA
+Name: wedo movies
+URL: https://movies4free-lg.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/jjB3t2K3/wedo-movies.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: AMC USA
+URL: https://webhdrunns.mizhls.ru/lb/premium303/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: http://img2.wikia.nocookie.net/__cb20131130204856/walkingdead/images/f/fd/AMC_2013_logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: FX Movie Channel
+URL: https://webhdrunns.mizhls.ru/lb/premium381/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: The Hallmark Channel
+URL: https://webhdrunns.mizhls.ru/lb/premium320/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Hallmark Movies & Mysterie
+URL: https://webhdrunns.mizhls.ru/lb/premium296/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO USA
+URL: https://webhdrunns.mizhls.ru/lb/premium321/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO2 USA
+URL: https://webhdrunns.mizhls.ru/lb/premium689/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Comedy USA
+URL: https://webhdrunns.mizhls.ru/lb/premium690/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Family USA
+URL: https://webhdrunns.mizhls.ru/lb/premium691/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Latino USA
+URL: https://webhdrunns.mizhls.ru/lb/premium692/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Signature USA
+URL: https://webhdrunns.mizhls.ru/lb/premium693/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Zone USA
+URL: https://webhdrunns.mizhls.ru/lb/premium694/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Poland
+URL: https://webhdrunns.mizhls.ru/lb/premium569/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Showtime USA
+URL: https://webhdrunns.mizhls.ru/lb/premium333/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: SYFY USA
+URL: https://webhdrunns.mizhls.ru/lb/premium373/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Sundance TV
+URL: https://webhdrunns.mizhls.ru/lb/premium658/index.m3u8|referer=https://lewblivehdplay.ru/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://dl.dropbox.com/scl/fi/s9bhqat2nf8iwxrxg9sqh/20240328_162122.png?rlkey=2mtykzok5wq8aj6538oazwlsc&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Baywatch
+URL: https://d3vdwtqqboxhm9.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/BayWatch2-prod/playlist.m3u8
+Logo: https://i.postimg.cc/1tbPwfG0/Baywatch.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: AFV Family
+URL: https://linear-12.frequency.stream/dist/localnow/12/hls/master/playlist.m3u8
+Logo: https://i.postimg.cc/vm2VwySK/a3bJ6x5.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: AMG TV
+URL: https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/chunklist.m3u8
+Logo: https://i.postimg.cc/XYbBnxq5/download-10.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Circle Country
+URL: https://circle-samsung.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/FHySfcFM/Circle-Country-logo.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Comedy Dynamics
+URL: https://comedydynamics-tcl.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/VvX7dvJD/image.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Curiosity Channel
+URL: https://curiosity-africa.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/667Vz85P/Curiosity.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Electric Now
+URL: https://dai2.xumo.com/amagi_hls_data_xumo1212A-electricnow/CDN/master.m3u8
+Logo: https://i.postimg.cc/VLR7KTFJ/image_8.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Film Stream [SamsungTVPlus]
+URL: https://1d508cb028524796ae97266f16331b51.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Samsung-in_Filmstream/playlist.m3u8
+Logo: https://i.postimg.cc/PfvWr2FC/Film-Stream.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Lone Star
+URL: https://lonestar-rakuten.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/d0nHb8wp/2d47fc-32a9c728993d45cc856ef018fa39a014-mv2.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MyTime Movie Network BR
+URL: https://appletree-mytime-samsungbrazil.amagi.tv/playlist360p.m3u8
+Logo: https://i.postimg.cc/fTmvPPjc/site-logo_2.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MyTime Movie Network UK
+URL: https://mytimeuk-rakuten-samsung.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/fTmvPPjc/site-logo_2.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MyTime Movie Network USA
+URL: https://mytime-tcl.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/fTmvPPjc/site-logo_2.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Redbox Rush TV
+URL: https://rush-redbox.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/vBBXLXcg/512x512bb.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Redbox Spotlight TV
+URL: https://spotlight-redbox.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/vBBXLXcg/512x512bb.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Redbox War and Westerns TV
+URL: https://redbox-warandwesterns-lg.amagi.tv/playlist.m3u8
+Logo: https://i.postimg.cc/vBBXLXcg/512x512bb.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
 
 Group: Interactive;News
@@ -6133,12 +6414,79 @@ Logo: https://i.imgur.com/livnmIp.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 
-Group: KOREA
-Name: Tvn Movies (V+)
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/tvNMovies/sa_dash_vmx/tvNMovies.mpd
-Logo: https://i.imgur.com/tCmJ78c.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Group: KNOWLEDGE & DOC
+Name: History
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/HistoryHD/mpd/HistoryHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+Logo: https://iili.io/JmoCPqB.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
+Name: Discovery Asia
+URL: https://atemeshield1-voe.sysln.id/live/eds/DiscoveryAsiaHD/mpd/DiscoveryAsiaHD.mpd
+Logo: https://iili.io/JmoC8Ob.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Discovery Channel
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/DiscoveryHD/mpd/DiscoveryHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+Logo: https://iili.io/JmoCv5u.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: DMAX
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/DMAXHD/mpd/DMAXHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+Logo: https://iili.io/d9HE0l9.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Animal Planet
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/AnimalPlanetHD/mpd/AnimalPlanetHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+Logo: https://iili.io/JmoCOg9.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Outdoor Channel
+URL: https://d1abp075u76pbq.cloudfront.net/live/eds/outdoorchannel/sa_dash_vmx/outdoorchannel.mpd|Referer=https://www.visionplus.id
+Logo: https://iili.io/JmoCZ5g.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: National Geograpic
+URL: http://117tv.icu:8080/live/X5xRz0/944877/47339.m3u8
+Logo: https://dl.dropbox.com/scl/fi/glgjqgnki5pe3d1mjjt9d/natgeo.png?rlkey=xm1rvamvno390ved9cbeiqay5&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Nat Geo Wild
+URL: http://117tv.icu:8080/live/X5xRz0/944877/57280.m3u8
+Logo: https://dl.dropbox.com/scl/fi/zc9pdbeoagvv6f47ep8hk/natgeo_wild.png?rlkey=p3aaawfzt1xrigclwxf3zjt3m&dl=0
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: BBC Earth (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/BBCEarth-HD/sa_dash_vmx/BBCEarth-HD.mpd
+Logo: https://www.visionplus.id/images/repository/648/648-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Crime Investigation (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/CrimeInvestigation/sa_dash_vmx/CrimeInvestigation.mpd
+Logo: https://www.visionplus.id/images/repository/646/646-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Global Trekker (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Globaltrekker/sa_dash_vmx/Globaltrekker.mpd
+Logo: https://www.visionplus.id/images/repository/649/649-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Love Nature (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/lovenature/sa_dash_vmx/lovenature.mpd
+Logo: https://www.visionplus.id/images/repository/651/651-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: LOVE NATURE 4K
+URL: https://d18dyiwu97wm6q.cloudfront.net/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/en/1/1d/Love_Nature_TV.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: INSIGHT
+URL: https://insighttv-samsung-us.amagi.tv/playlist.m3u8
+Logo: https://business.insight.tv/wp-content/uploads/2021/01/Insight-TV-Logo-small-150x150.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+
+Group: KOREA
 Name: KBS Korea (Free Trial)
 URL: http://op-group1-swiftservehd-1.dens.tv/h/h241/index.m3u8?app_type=web&amp;userid=wnctpm5uf2j&amp;chname=KBS_Korea_Free_Trial-
 Logo: https://i.imgur.com/mA8jn7o.jpeg
@@ -6348,6 +6696,131 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 
 Group: Kids
+Name: B Kids
+URL: https://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/manifest.mpd
+Logo: https://warningfm.github.io/v3/img/dsQokrY.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cartoon Network
+URL: https://atemeshield1-voe.sysln.id/live/eds/CartoonNetWHD/mpd/CartoonNetWHD.mpd
+Logo: https://iili.io/JmoBj8g.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cartoonito
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/CartoonitoHD/mpd/CartoonitoHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+Logo: https://iili.io/JmoBXF1.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Nickelodeon (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Nickelodeon/sa_dash_vmx/Nickelodeon.mpd
+Logo: https://www.visionplus.id/images/repository/627/627-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Nick Jr (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/NickJr-HDD/sa_dash_vmx/NickJr-HDD.mpd
+Logo: https://www.visionplus.id/images/repository/147/75147-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Animax
+URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/Animax/sa_dash_vmx/Animax.mpd
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Moonbug (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Moonbug/sa_dash_vmx/Moonbug.mpd
+Logo: https://www.visionplus.id/images/repository/909/162909-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cbeebies (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Cbeebies/sa_dash_vmx/Cbeebies.mpd
+Logo: https://www.visionplus.id/images/repository/624/624-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Dreamworks (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Dreamwork-HD/sa_dash_vmx/Dreamwork-HD.mpd
+Logo: https://www.visionplus.id/images/repository/630/630-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Kids TV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/KidsChannel/sa_dash_vmx/KidsChannel.mpd
+Logo: https://www.visionplus.id/images/repository/623/623-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Zoo Moo (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Zoomoo/sa_dash_vmx/Zoomoo.mpd
+Logo: https://www.visionplus.id/images/repository/626/626-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Davinci (INDI)
+URL: https://cdn08jtedge.indihometv.com/dassdvr/134/davinci/manifest.mpd
+Logo: https://images.indihometv.com/logo_davinci_small1.png?v=2.0.0.13
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Horee
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/HoreeHD/mpd/HoreeHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+Logo: https://iili.io/JmoB8np.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fun Planet (INDI)
+URL: https://streaming.indihometv.com/atm/DASH/indikids/manifest.mpd
+Logo: https://images.indihometv.com/assets/FUNPLANET-OTT-88.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Mentari (INDI)
+URL: https://cdn08jtedge.indihometv.com/dassdvr/134/mentaritv/manifest.mpd
+Logo: https://images.indihometv.com/logo_mentaritv_small.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: ABC KIDS
+URL: https://c.mjh.nz/abc-kids.m3u8
+Logo: https://i.ibb.co.com/2FGJLGg/abckids.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Biznet Kids
+URL: http://livestream.biznetvideo.net/biznet_kids/smil:kids.smil/manifest.mpd?bizkeylivestarttime=0&bizkeyliveendtime=0&bizkeyliveCustomParameter=myParameter&bizkeylivehash=qAri1M2xu_MAlnHwVRtOs24lR8Y_HSDijN2CRNghifUllhYqQSDlkd0qE8CkZwxC
+Logo: https://i.ibb.co.com/R2JqbjY/bkids.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Baby Shark TV
+URL: https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
+Logo: https://i.ibb.co.com/Rpn0Rrf/babyshark.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: KIDOODLE TV
+URL: https://kidoodletv-kdtv-1-us.samsung.wurl.tv/playlist.m3u8
+Logo: https://i.ibb.co.com/tJX1NDf/kidoodletv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Kids TV
+URL: https://jansonmedia-kidstv-1-us.xiaomi.wurl.tv/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/7/7f/Kids_TV_%282020%29.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: KIDSFLIX
+URL: https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+Logo: https://i.ibb.co.com/qNpjCYr/kidsflix.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: PBS KIDS
+URL: https://2-fss-2.streamhoster.com/pl_140/amlst:200914-1298290/playlist.m3u8
+Logo: https://i.ibb.co.com/qrhGpfd/pbskids.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Transformers TV
+URL: https://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/60fb053712f22a0007ff14d2/master.m3u8?advertisingId=&appName=web&appVersion=unknown&appStoreUrl=&architecture=&buildVersion=&clientTime=0&deviceDNT=0&deviceId=94a002fa-b258-11ee-a982-67540c86de73&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&sid=dc17f96c-eab5-42c7-bb41-6e9a3c683eeb&userId=&serverSideAds=true
+Logo: https://i.ibb.co.com/3BDrBvR/transformers.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Zoo Moo
+URL: https://zoomoo-samsungau.amagi.tv/playlist.m3u8
+Logo: https://i.ibb.co.com/Kh5Mwfd/zoomoo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: EBS Kids
+URL: https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/EBS_KIDS.svg/640px-EBS_KIDS.svg.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
 Name: Animax
 URL: https://cempedak-cdn-fly.mncnow.id/live/eds/Animax/sa_dash/Animax.mpd|referer=https://www.visionplus.id/
 Logo: https://mncvision.id/userfiles/image/channel/Animax_150x150.png
@@ -6833,11 +7306,6 @@ URL: https://moiptvhls-i.akamaihd.net/hls/live/652318/secure/master.m3u8
 Logo: https://i.imgur.com/eOvzf3d.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: KidsFlix
-URL: https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
-Logo: https://i.imgur.com/ZbAVzad.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: Toon Goggles
 URL: https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=37
 Logo: https://i.imgur.com/oyIMxzM.png
@@ -7006,11 +7474,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: MARVEL AVENGERS ASSEMBLE
 URL: http://kmkus.wanicelife.com:8880/3ca05163n16/76tgs8vsv/60912
 Logo: https://dl.dropbox.com/scl/fi/m0ebmzk7tnqvpu95vvaj2/marvel-avengers.png?rlkey=p0sxja2ablco5y79gyf8dglxj&dl=0
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: ABC Kids
-URL: https://c.mjh.nz/abc-kids.m3u8
-Logo: https://dl.dropbox.com/scl/fi/d4wgrhg4fe91i1wlxk4xt/abc-kids.png?rlkey=xgy3i04pjqgd5kvkvzi3n4tui&dl=0
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: ABC ME
@@ -7258,11 +7721,6 @@ Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/play
 Name: Animax (V+)
 URL: https://proxy-v.rctiplus.id/live/web/animax/index.m3u8
 Logo: https://object-streamo.emonaja.com/img/animax.png
-Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
---------------------------------------------------
-Name: VTV
-URL: https://flv.intechmedia.net/live/ch107.m3u8
-Logo: https://object-streamo.emonaja.com/img/vtv.png
 Source: https://raw.githubusercontent.com/abidinrj/nontontv/refs/heads/main/playlist
 --------------------------------------------------
 Name: Zoomoo
@@ -7546,11 +8004,6 @@ URL: https://ktpremium.com:443/mkt1420/568765164/26294
 Logo: https://mncvision.id/userfiles/image/channel/HGTV_150x150px-01.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: HGTV
-URL: https://cdn08jtedge.indihometv.com/dassdvr/133/hgtv/manifest.mpd
-Logo: https://images.indihometv.com/logo_hgtv_ver1.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: Lifetime HD
 URL: https://cempedak-cdn-fly.mncnow.id/live/eds/Lifetime/sa_dash/Lifetime.mpd|referer=https://www.visionplus.id/
 Logo: https://myrepublic.co.id/wp-content/uploads/2019/02/Lifetime.jpg
@@ -7624,11 +8077,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: Biznet Lifestyle (1080p)
 URL: http://livestream.biznetvideo.net/biznet_lifestyle/smil:lifestyle.smil/index.m3u8
 Logo: https://i.imgur.com/XqUfQKA.png
-Source: https://iptv-org.github.io/iptv/countries/id.m3u
---------------------------------------------------
-Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Lifestyle",Dens Life & Style [Geo-blocked]
-URL: https://op-group1-swiftservehd-1.dens.tv/h/h222/index.m3u8
-Logo: https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687501284_tvchannels_v1.jpg
 Source: https://iptv-org.github.io/iptv/countries/id.m3u
 --------------------------------------------------
 Name: like Gecko Chrome/144.0.0.0 Safari/537.36" group-title="Lifestyle",Dens Play [Geo-blocked]
@@ -7733,19 +8181,9 @@ URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/chunklist_b2596000_slENG.m3u
 Logo: https://i.imgur.com/dbmZcJq.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: TV 2
-URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/manifest.mpd
-Logo: https://i.imgur.com/V8bNMRP.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: TV 6
 URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/chunklist_b2596000_slENG.m3u8?id=6
 Logo: https://i.imgur.com/5szMpfM.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Sukan RTM
-URL: https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/chunklist.m3u8?id=1|Referer=https://rtmklik.rtm.gov.my
-Logo: https://i.imgur.com/bXhTMNm.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: Berita RTM
@@ -7753,13 +8191,158 @@ URL: https://d25tgymtnqzu8s.cloudfront.net/smil:berita/chunklist_b2596000_slENG.
 Logo: https://i.imgur.com/7yLUZ28.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Astro Awani
-URL: https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
-Logo: https://i.imgur.com/VsDO07Q.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 
 Group: MUSIC
+Name: MTV LIVE (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/MTV/sa_dash_vmx/MTV.mpd
+Logo: https://hometv.pw/logo/music/mtv_live.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MTV 90s (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/MTV-90-HD/sa_dash_vmx/MTV-90-HD.mpd
+Logo: https://hometv.pw/logo/music/mtv90s.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Music Tv (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/MusicChannel/sa_dash_vmx/MusicChannel.mpd
+Logo: https://hometv.pw/logo/music/music_tv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: NOW 70
+URL: https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+Logo: http://s3.i3ns.net/portal/picon/2021-07/a7d0a511226fce3ea3842a91056762d9.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: NOW 80
+URL: https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
+Logo: http://s3.i3ns.net/portal/picon/2021-07/7330c92fcbc8b452e64e160cf048cc21.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: NOW ROCK
+URL: https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+Logo: https://github.com/inspirationlinks/inspiration-1/raw/master/nowrock.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Trace Urban
+URL: https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
+Logo: http://s3.i3ns.net/portal/picon/2023-01/6bf58983d255ceb95c15e53ba64237db.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: XITE 80s FLASHBLACK
+URL: https://d19xo51z4ig5jl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/80sFlashback-Canada-prod/playlist.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB320000647_20231024T231630SQUARE.png_20231024231631.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: XITE 90s THROWBACK
+URL: https://d1xhnb4ptk05mw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/90sThrowback-Canada-prod/playlist.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200007AK_20231024T231632SQUARE.png_20231024231633.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: XITE ROCK ON
+URL: https://delrqw6rbggz6.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/RockMetal-Canada-prod/playlist.m3u8?ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300004KV_20231024T231621SQUARE.png_20231024231622.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: XITE Hits
+URL: https://i.mjh.nz/SamsungTVPlus/USBD3300004RH.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300004RH_20231024T231908SQUARE.png_20231024231909.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: XITE Only Love
+URL: https://i.mjh.nz/SamsungTVPlus/USBD3300008DG.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300008DG_20231024T231916SQUARE.png_20231024231917.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MTV
+URL: http://187.95.95.243/mtv/mono.m3u8
+Logo: https://www.indihometv.com/images/logo_mtvlive_small.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Vevo 2K
+URL: https://i.mjh.nz/SamsungTVPlus/USBB4400015F5.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB4400015F5_20230322T000025SQUARE.png_20230322000026.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Vevo '80s
+URL: https://i.mjh.nz/SamsungTVPlus/USBD300012YC.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD300012YC_20230322T000021SQUARE.png_20230322000021.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Vevo '90s
+URL: https://i.mjh.nz/SamsungTVPlus/USBD3000133M.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000133M_20230322T000023SQUARE.png_20230322000024.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Vevo 2010s
+URL: https://i.mjh.nz/SamsungTVPlus/USBD120002431.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD120002431_20230627T215025SQUARE.png_20230627215025.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Vevo Retro Rock
+URL: https://i.mjh.nz/SamsungTVPlus/USBD3000145P.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000145P_20230809T005430SQUARE.png_20230809005431.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Vevo Pop
+URL: https://i.mjh.nz/SamsungTVPlus/USBC3600008WY.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBC3600008WY_20231024T234728SQUARE.png_20231024234729.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: NEW KPOP
+URL: https://i.mjh.nz/SamsungTVPlus/USAJ3000013FJ.m3u8|user-agent=okhttp/4.10.0
+Logo: https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USAJ3000013FJ_20231031T225103SQUARE.png_20231031225104.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: K Pop Channel
+URL: https://raw.githubusercontent.com/AqFad2811/randomlivefromyt/main/TheKPOP.m3u8
+Logo: https://i.postimg.cc/zfkfJPft/the-kpop.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: K Pop2 Channel
+URL: https://raw.githubusercontent.com/AqFad2811/randomlivefromyt/main/TheKPOP2.m3u8
+Logo: https://i.postimg.cc/nhBzWLft/the-kpop2.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: K Pop
+URL: https://marine2.miplay.cl/kpop/playlist.m3u8
+Logo: https://pbs.twimg.com/media/FSiqLLSWQAIxK78?format=png&name=240x240
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Retro tv ðŸ‡¨ðŸ‡¿
+URL: http://stream.mediawork.cz/retrotv/retrotvHQ1/playlist.m3u8?wmsAuthSign=InspirationLinks
+Logo: https://github.com/inspirationlinks/inspiration-1/raw/master/retromusic.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: IHeart 80s
+URL: https://iheart-iheart80s-1-us.roku.wurl.tv/playlist.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: IHeart 90s
+URL: https://iheart-iheart90s-1-us.roku.wurl.tv/playlist.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Nagaswara Dangdut
+URL: https://nagaswaraclip.fiqriaw8.workers.dev/stream/nagaswarafmbgr/master.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Nagaswara Koplo
+URL: https://nagaswarakoplo.fiqriaw8.workers.dev/stream/nagaswarafmbgr/master.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Nagaswara Pop
+URL: https://nagaswara-pop.fiqriaw8.workers.dev/stream/nagaswarafmbgr/master.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: IMTV
+URL: https://5bf7b725107e5.streamlock.net/imtv/imtv/playlist.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
 Name: Clubbing TV
 URL: http://www.geocities.ws/wahyuiptv/ClubbingTV.m3u8
 Logo: https://i.imgur.com/CctbVah.jpeg
@@ -7775,30 +8358,87 @@ URL: https://raw.githubusercontent.com/whs4030/WahyuIPTV/refs/heads/main/FreshDa
 Logo: https://i.imgur.com/CctbVah.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: MTV Live HD
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/MTV/sa_dash_vmx/MTV.mpd
-Logo: https://i.imgur.com/CctbVah.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+
+Group: Malaysia
+Name: TV 1
+URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv1/manifest.mpd
+Logo: https://upload.wikimedia.org/wikipedia/en/thumb/f/f4/Logo_of_TV1_%28Malaysia%29.svg/1200px-Logo_of_TV1_%28Malaysia%29.svg.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
-Name: MTV 90's
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/MTV-90-HD/sa_dash_vmx/MTV-90-HD.mpd
-Logo: https://i.imgur.com/CctbVah.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Name: TV 2
+URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv2/manifest.mpd
+Logo: https://upload.wikimedia.org/wikipedia/en/thumb/7/71/TV2_%28Malaysia%29_logo.svg/1200px-TV2_%28Malaysia%29_logo.svg.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
-Name: NOW 70
-URL: https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/CctbVah.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Name: TV3
+URL: https://tonton-live-ssai.akamaized.net/live/2dd2b7cd-1b34-4871-b669-57b5c9beca23/cmaf.isml/.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/id/thumb/f/f5/TV3_%28Malaysia%29.svg/640px-TV3_%28Malaysia%29.svg.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
-Name: NOW 80
-URL: https://lightning-now80s-samsunguk.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/CctbVah.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Name: Dunia Sinema HD
+URL: https://raw.githubusercontent.com/MIFNtechnology/siaranMy/main/channels/DuniaSinema/index.m3u8
+Logo: https://playtv.unifi.com.my:7041/CPS/images/universal/film/logo/201907/20190716/20190716074123890vav.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
-Name: NOW ROCK
-URL: https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/CctbVah.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+Name: TV Okey
+URL: https://d25tgymtnqzu8s.cloudfront.net/smil:okey/manifest.mpd
+Logo: https://upload.wikimedia.org/wikipedia/commons/b/b9/Okey_RTM.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TV 6
+URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/manifest.mpd
+Logo: https://rtm-images.glueapi.io/320x0/live_channel/SALURAN_1920x1080px_TV6.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TV9 (Unifi)
+URL: https://unifi-live01.secureswiftcontent.com/UnifiHD/live09.mpd
+Logo: https://astrocontent.s3.amazonaws.com/Images/ChannelLogo/Pos/149.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: 8TV Malaysia
+URL: https://tonton-live-ssai.akamaized.net/live/a884c33b-6b11-4433-8bf9-a8899939e224/cmaf.isml/.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/en/thumb/1/17/8TV_%28Malaysia%29_logo_in_Chinese.svg/2560px-8TV_%28Malaysia%29_logo_in_Chinese.svg.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Sukan RTM
+URL: https://d25tgymtnqzu8s.cloudfront.net/smil:sukan/chunklist.m3u8?id=1|Referer=https://rtmklik.rtm.gov.my
+Logo: https://rtm-images.glueapi.io/320x0/live_channel/SALURAN_1920x1080px_SUKANRTM.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Berita RTM
+URL: https://d25tgymtnqzu8s.cloudfront.net/smil:berita/manifest.mpd
+Logo: https://rtm-images.glueapi.io/320x0/live_channel/berita_bckg.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Astro Awani
+URL: https://d2idp3hzkhjpih.cloudfront.net/out/v1/4b85d9c2bf97413eb0c9fd875599b837/index.m3u8
+Logo: https://upload.wikimedia.org/wikipedia/commons/f/ff/Astro_Awani.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: group-title="Malaysia" tvg-id="" tvg-logo="https://i.postimg.cc/wBFj2rLb/download-2024-01-19-T210746-192.png",Travel&Taste Malaysia
+URL: https://068877e598224108a60fb9cd5db3717f.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_5_Ad/dash.mpd
+Logo: https://i.postimg.cc/wBFj2rLb/download-2024-01-19-T210746-192.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: group-title="Malaysia" tvg-id="" tvg-logo="https://telegra.ph/file/d58fe99a006c3ad4b9e24.png",Drama Hotpot Malaysia
+URL: https://770c1b3657e94bc4b76ecd3e12882bcc.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_4_Ad/dash.mpd?aws.sessionId=58442df2-7820-4010-9a73-56381a7afe27
+Logo: https://telegra.ph/file/d58fe99a006c3ad4b9e24.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: group-title="Malaysia" tvg-id="" tvg-logo="https://telegra.ph/file/6c1ea8ba4e4fd18681306.png",Filem Mantap Malaysia
+URL: https://78470390525b4b03b023113696878114.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_2_Ad/dash.mpd?aws.sessionId=e5afa272-3bef-427f-9c68-976c25e8d27b
+Logo: https://telegra.ph/file/6c1ea8ba4e4fd18681306.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: group-title="Malaysia" tvg-id="" tvg-logo="https://telegra.ph/file/1621221a6795938224b62.png",Lawak Sentral Malaysia
+URL: https://4940c5f69db24a558151436f708d5a69.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_3_Ad/dash.mpd?aws.sessionId=bd2627a3-77a3-4364-8072-da33bbff1c5e
+Logo: https://telegra.ph/file/1621221a6795938224b62.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: group-title="Malaysia" tvg-id="" tvg-logo="https://telegra.ph/file/0c4afb9624d691ef282a4.png",Drama Hebat Malaysia
+URL: https://ce2388031147403ca25a81e56607a193.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_1_Ad/dash.mpd?aws.sessionId=44e175e1-eb16-4e7c-8aaa-e04e865974e9
+Logo: https://telegra.ph/file/0c4afb9624d691ef282a4.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
 
 Group: Malaysia 🇲🇾
@@ -7902,11 +8542,6 @@ URL: http://yesimes.oknirvana.club:8880/live/D12m2846/23828775/1732.ts
 Logo: https://i.ibb.co.com/df9KzwF/20240903-015422.jpg
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: TV 6
-URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/manifest.mpd
-Logo: https://i.ibb.co/LPVMhTq/tv6.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: TV 6_
 URL: https://d25tgymtnqzu8s.cloudfront.net/smil:tv6/playlist.m3u8?id=6
 Logo: https://i.ibb.co/LPVMhTq/tv6.png
@@ -7922,11 +8557,6 @@ URL: https://unifi-live01.secureswiftcontent.com/UnifiHD/live06.mpd
 Logo: https://divign0fdw3sv.cloudfront.net/Images/ChannelLogo/contenthub/93_144.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: TV 8
-URL: https://tonton-live-ssai.akamaized.net/live/a884c33b-6b11-4433-8bf9-a8899939e224/cmaf.isml/.m3u8
-Logo: https://upload.wikimedia.org/wikipedia/en/thumb/f/fc/8TV_Chinese.png/220px-8TV_Chinese.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: TV 8_
 URL: https://mifntechnology.github.io/siaranMy/channels/8tv/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/en/thumb/f/fc/8TV_Chinese.png/220px-8TV_Chinese.png
@@ -7935,11 +8565,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: TV 9
 URL: https://tonton-live-ssai.akamaized.net/live/2020783a-0303-401a-9c92-b7c3c9108c0b/cmaf.isml/.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/en/b/be/NewlogoTV9_%28Malaysia%29.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: TV_9
-URL: https://unifi-live01.secureswiftcontent.com/UnifiHD/live09.mpd
-Logo: https://cdn4.mbahnunungonline.net/img/SQWHP5j.png?v=1.0.0.1
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: Berita RTM
@@ -8012,39 +8637,9 @@ URL: https://raw.githubusercontent.com/whs4030/WahyuIPTV/refs/heads/main/DramaSa
 Logo: https://static.wikia.nocookie.net/logopedia/images/1/1b/Dramasangat.png/revision/latest?cb=20191016084737
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: tvg-logo="https://i.postimg.cc/wBFj2rLb/download-2024-01-19-T210746-192.png" group-title="Malaysia 🇲🇾", Travel & Taste
-URL: https://068877e598224108a60fb9cd5db3717f.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_5_Ad/dash.mpd
-Logo: https://i.postimg.cc/wBFj2rLb/download-2024-01-19-T210746-192.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Drama Hotpot
-URL: https://770c1b3657e94bc4b76ecd3e12882bcc.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_4_Ad/dash.mpd?aws.sessionId=58442df2-7820-4010-9a73-56381a7afe27
-Logo: https://upload.wikimedia.org/wikipedia/commons/5/5d/Sooka_Drama_Hotpot.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Filem Mantap
-URL: https://78470390525b4b03b023113696878114.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_2_Ad/dash.mpd?aws.sessionId=e5afa272-3bef-427f-9c68-976c25e8d27b
-Logo: https://upload.wikimedia.org/wikipedia/commons/c/cb/Sooka_Filem_Mantap.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Lawak Sentral
-URL: https://4940c5f69db24a558151436f708d5a69.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_3_Ad/dash.mpd?aws.sessionId=bd2627a3-77a3-4364-8072-da33bbff1c5e
-Logo: https://i.postimg.cc/QtgS6JVY/download-2024-01-19-T210328-208.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Drama Hebat
-URL: https://ce2388031147403ca25a81e56607a193.mediatailor.ap-southeast-1.amazonaws.com/v1/dash/7d6144f66f990e10fc667942d522b82f89ae5cd9/FAST_1_Ad/dash.mpd?aws.sessionId=44e175e1-eb16-4e7c-8aaa-e04e865974e9
-Logo: https://i.postimg.cc/8CyTM6g2/download-2024-01-19-T210600-559.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: SIAR HD
 URL: https://unifi-live31.secureswiftcontent.com/UnifiHD/live31.mpd
 Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjGEtmzSQ-Z_NAW4gkkwpXua8MpKVbgRlr6Q-59kA1kdgpZ_pNT4qtYr0YZCv98bhIM2iFyZ4Sk6tBZM09Ep3fMiV22oX4pjdBMWIOrCsmZszNV9rimeHhqUiPuV2ZrH6rlL7Y_6Dp0AHQ-SfK66fXAV_cjO__DByC43TN3aVtUkOxzKZDdNFxazql_2CDZ/s700/SIAR.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Berita RTM HD
-URL: https://d25tgymtnqzu8s.cloudfront.net/smil:berita/manifest.mpd
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Logo_Berita_RTM.png/320px-Logo_Berita_RTM.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: Sensasi
@@ -8249,6 +8844,226 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 --------------------------------------------------
 
 Group: Movies
+Name: HBO PH
+URL: https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_hbohd.mpd
+Logo: https://seeklogo.com/images/H/hbo-logo-9BCB43E157-seeklogo.com.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Hits PH
+URL: https://qp-pldt-live-grp-09-prod.akamaized.net/out/u/cg_hbohits.mpd
+Logo: https://upload.wikimedia.org/wikipedia/en/f/fc/HBOHits-ASIA.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Family PH
+URL: https://qp-pldt-live-grp-03-prod.akamaized.net/out/u/cg_hbofam.mpd
+Logo: https://www.liblogo.com/img-logo/hb7524h5d2-hbo-family-logo-hbo-family-logopedia-.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HBO Signature PH
+URL: https://qp-pldt-live-grp-01-prod.akamaized.net/out/u/cg_hbosign.mpd
+Logo: https://upload.wikimedia.org/wikipedia/commons/a/af/HBO_Signature_Asia.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cinemax PH
+URL: https://qp-pldt-live-grp-01-prod.akamaized.net/out/u/cg_cinemax.mpd
+Logo: https://upload.wikimedia.org/wikipedia/commons/f/f0/611-cinemax.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Maxstream
+URL: https://cdn08jtedge.indihometv.com/dassdvr/194/maxstream/manifest.mpd
+Logo: https://iili.io/2P45iIn.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: IMC (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/IndonesiaMovieChannels-HD/sa_dash_vmx/IndonesiaMovieChannels-HD.mpd
+Logo: https://www.visionplus.id/images/repository/342/10342-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Flik
+URL: https://cdn08jtedge.indihometv.com/dassdvr/133/flik/manifest.mpd
+Logo: https://iili.io/JmnyrVs.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Citra Bioskop
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/CitraBioskopHD/mpd/CitraBioskopHD.mpd|user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
+Logo: https://thumbor.prod.vidiocdn.com/AC-3tXEL_aNdU-jHErZHxSrazrk=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6684/citra-bioskop-2be866.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cinemachi (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Cinemachi-HD/sa_dash_vmx/Cinemachi-HD.mpd
+Logo: https://www.visionplus.id/images/repository/604/604-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cinemachi Action (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Cinemachi-Action/sa_dash_vmx/Cinemachi-Action.mpd
+Logo: https://www.visionplus.id/images/repository/608/608-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cinemachi Extra (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Cinemachi-Xtra-HD/sa_dash_vmx/Cinemachi-Xtra-HD.mpd
+Logo: https://www.visionplus.id/images/repository/606/606-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cinemachi Max (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Cinemachi-Max-HD/sa_dash_vmx/Cinemachi-Max-HD.mpd
+Logo: https://www.visionplus.id/images/repository/607/607-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cinemachi Kids (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Cinemachi-Kids-HD/sa_dash_vmx/Cinemachi-Kids-HD.mpd
+Logo: https://www.visionplus.id/images/repository/605/605-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Galaxy Premium (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/GalaxyPremium-HD/sa_dash_vmx/GalaxyPremium-HD.mpd
+Logo: https://www.visionplus.id/images/repository/616/616-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Galaxy (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Galaxy-HD/sa_dash_vmx/Galaxy-HD.mpd
+Logo: https://www.visionplus.id/images/repository/617/617-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Cinemaworld
+URL: https://cdn08jtedge.indihometv.com/dassdvr/134/cinemaworld/manifest.mpd
+Logo: https://iili.io/Jmo9ReI.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Lifetime (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Lifetime/sa_dash_vmx/Lifetime.mpd
+Logo: https://www.visionplus.id/images/repository/639/639-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: AXN (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/AXN/sa_dash_vmx/AXN.mpd
+Logo: https://www.visionplus.id/images/repository/638/638-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Warner TV
+URL: https://streaming.indihometv.com/atm/DASH/warner/manifest.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/111.0.0.0 Firefox/101.0 Safari/537.36 Edg/111.0.1661.43
+Logo: https://w7.pngwing.com/pngs/462/535/png-transparent-warner-tv-television-channel-wb-channel-warner-bros-wbtv-the-warner-channel-uk-television-emblem-logo-thumbnail.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Rock Entertainment (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Rockentertainment/sa_dash_vmx/Rockentertainment.mpd
+Logo: https://www.visionplus.id/images/repository/644/644-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Rock Action (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Rockaction/sa_dash_vmx/Rockaction.mpd
+Logo: https://www.visionplus.id/images/repository/645/645-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Celestial Movie (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/CelestialMovie/sa_dash_vmx/CelestialMovie.mpd
+Logo: https://www.visionplus.id/images/repository/612/612-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: CCM (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/CelestialClassic/sa_dash_vmx/CelestialClassic.mpd
+Logo: https://www.visionplus.id/images/repository/613/613-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Tvn Movies (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/tvNMovies/sa_dash_vmx/tvNMovies.mpd
+Logo: https://www.visionplus.id/images/repository/614/614-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Hits (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/HITS/sa_dash_vmx/HITS.mpd
+Logo: https://www.visionplus.id/images/repository/637/637-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Hits Movie (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/HitsMovies/sa_dash_vmx/HitsMovies.mpd
+Logo: https://www.visionplus.id/images/repository/610/610-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: KIX (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/KIX/sa_dash_vmx/KIX.mpd
+Logo: https://www.visionplus.id/images/repository/635/635-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Thrill (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Thrill/sa_dash_vmx/Thrill.mpd
+Logo: https://www.visionplus.id/images/repository/609/609-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Zee Bioskop (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/ZeeBIOSKOP/sa_dash_vmx/ZeeBIOSKOP.mpd
+Logo: https://www.visionplus.id/images/repository/615/615-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MyCinema Europe (DNS)
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h18/02.m3u8
+Logo: https://raw.githubusercontent.com/quuen2024/queen_logo/queen/mce.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Paramount Network Pinoy
+URL: https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_paramount.mpd
+Logo: https://i.imgur.com/fx1Y2Eh.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Lotus Macau
+URL: https://qp-pldt-live-grp-07-prod.akamaized.net/out/u/lotusmacau_prd.mpd
+Logo: https://pictr.com/images/2025/02/02/xGHGrZ.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Sphere by Lionsgate¸
+URL: https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-hersphere-lgus/playlist.m3u8
+Logo: https://github.com/inspirationlinks/m3u/raw/live/Logos/HerSphereLionsgate.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: IFC Films Picks¸
+URL: https://423a4f21fb8d45a4a7e4bd304a14e2f0.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_IFCFilmsPicks/playlist.m3u8
+Logo: https://provider-static.plex.tv/9/epg/channels/logos/gracenote/956bc5f750ddad6a83cc2411a447a984.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Action Hollywood Movies¸
+URL: https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+Logo: https://github.com/inspirationlinks/m3u/raw/live/Logos/ActionHollywoodMovies.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: AMC+ East
+URL: https://bcovlive-a.akamaihd.net/ba853de442c140b7b3dc020001597c0a/us-east-1/6245817279001/playlist.m3u8
+Logo: https://i.imgur.com/abtANyj.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: AMC¸
+URL: http://stitcher-ipv4.pluto.tv/v1/stitch/embed/hls/channel/5e8254118601b80007b4b7ae/master.m3u8?deviceType=samsung-tvplus&deviceMake=samsung&deviceModel=samsung&deviceVersion=unknown&appVersion=unknown&deviceLat=0&deviceLon=0&deviceDNT=%7BTARGETOPT%7D&deviceId=%7BPSID%7D&advertisingId=%7BPSID%7D&us_privacy=1YNY&samsung_app_domain=%7BAPP_DOMAIN%7D&samsung_app_name=%7BAPP_NAME%7D&profileLimit=&profileFloor=&embedPartner=samsung-tvplus
+Logo: https://github.com/inspirationlinks/m3u/raw/live/LogosTv/amc1.webp
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: AMC Thrillers¸
+URL: https://436f59579436473e8168284cac5d725f.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/Plex_RushByAMC/playlist.m3u8
+Logo: https://github.com/inspirationlinks/m3u/raw/live/LogosTv/amcthrillers.webp
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MBC Bollywood (1080p) [Geo-blocked]
+URL: https://shls-mbcbollywood-prod-dub.shahid.net/out/v1/a79c9d7ef2a64a54a64d5c4567b3462a/index.m3u8
+Logo: https://i.imgur.com/TTAGFHG.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: WOWOW Cinema
+URL: https://luong.utako.moe/wcinema/index.m3u8
+Logo: https://i.ibb.co/WNQ7dqZ5/OIP-15-removebg-preview.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: WOWOW Prime
+URL: https://luong.utako.moe/wprime/index.m3u8
+Logo: https://vignette.wikia.nocookie.net/logosfake/images/8/88/WOWOW_Prime.png/revision/latest?cb=20170708073145
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: WOWOW Live
+URL: https://luong.utako.moe/wlive/index.m3u8
+Logo: https://i.ibb.co/tMdSr4YY/Wowow-live.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Aniplus (DNS),
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h201/index.m3u8?app_type=web&userid=lite&chname=ANIPLUS_HD
+Logo: https://images.indihometv.com/logo_aniplus_small1.png?v=2.0.0.13
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
 Name: HBO
 URL: http://spmid.pw:80/play/GilYnrCW_MM0O4y8RxRw4q_QzqDDpib6iIH4CQh0JGk
 Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTApkt8KT6AC4W2FPqj8FNrtiMnoxHRCBnW8B90yCVoimNalodrsPFXxJCl&s=10
@@ -8884,11 +9699,6 @@ URL: https://atemecdnbalancer-voe.sysln.id/live/eds/CitraBioskopHD/mpd/CitraBios
 Logo: https://i.ibb.co.com/5VqGmYr/CB.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: Cinema World (INDIHOME)
-URL: https://cdn08jtedge.indihometv.com/dassdvr/134/cinemaworld/manifest.mpd
-Logo: https://i.ibb.co.com/Q7G9CsDq/CW.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: Chinese Drama (INDIHOME)
 URL: https://cdn08jtedge.indihometv.com/dassdvr/130/chinesedrama/manifest.mpd
 Logo: https://i.ibb.co.com/ym0tywNv/CD.png
@@ -9042,11 +9852,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: DiscoverFilm
 URL: https://discoverfilm-discoverfilm-1-nl.samsung.wurl.tv/playlist.m3u8
 Logo: https://i.imgur.com/oMnpsQ5.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: MyTime Movie Network
-URL: https://mytime-tcl.amagi.tv/playlist.m3u8
-Logo: https://i.imgur.com/HYgxPVQ.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: Action Movies 1
@@ -9364,11 +10169,6 @@ URL: http://tvn.x10.bz/xchannel/master-1.m3u8
 Logo: https://1.bp.blogspot.com/-nBglMMe-UwM/XYTVyvQBUKI/AAAAAAAAojg/RMUFuuH7N3cqMJsGKEDhqY8sYAoEMhihwCLcBGAsYHQ/s1600/citra-bioskop-channel-tv-logo.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: Flik
-URL: https://cdn08jtedge.indihometv.com/dassdvr/133/flik/manifest.mpd
-Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Logo_FLIX_TV.png/320px-Logo_FLIX_TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: Flik *
 URL: https://raw.githubusercontent.com/hendroagung2904/IDH/refs/heads/main/IDH-Flik.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Logo_FLIX_TV.png/320px-Logo_FLIX_TV.png
@@ -9451,11 +10251,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: ShowBiz
 URL: http://210.210.155.37/x6bnqe/s/s35/index.m3u8
 Logo: https://e7.pngegg.com/pngimages/893/782/png-clipart-competitive-dance-competition-award-talent-show-award-love-television.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Trace Urban
-URL: https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
-Logo: https://ewsat.com/img/TRACE_URBAN.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: MTV Spankin New
@@ -9685,16 +10480,6 @@ URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/RCTI-DD/sa_dash_vmx/RCTI-DD.m
 Logo: https://i.imgur.com/C0a9fdx.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: RCTI 3 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/RCTI-DD/sa_dash_vmx/RCTI-DD.mpd
-Logo: https://i.imgur.com/C0a9fdx.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: SCTV 1 ON
-URL: http://op-group1-swiftservehd-1.dens.tv/h/h217/02.m3u8
-Logo: https://i.imgur.com/brh5EU7.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: SCTV FHD
 URL: https://atemecdnbalancer-voe.sysln.id/live/eds/SCTVHD/mpd/SCTVHD.mpd
 Logo: https://i.imgur.com/brh5EU7.jpeg
@@ -9703,11 +10488,6 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 Name: SCTV Indihome TSA
 URL: https://streaming.indihometv.com/atm/DASH/sctv/manifest.mpd
 Logo: https://i.imgur.com/brh5EU7.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: INDOSIAR 1 ON
-URL: https://streaming.indihometv.com/atm/DASH/indosiar/manifest.mpd
-Logo: https://i.imgur.com/bjNCrmL.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: INDOSIAR (Bola)
@@ -9740,11 +10520,6 @@ URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/iNewsTV-HDD/sa_dash_vmx/iNews
 Logo: https://i.imgur.com/NTYY97h.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: ANTV 1 ON -
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/ANTV/sa_dash_vmx/ANTV.mpd
-Logo: https://i.imgur.com/tdlUrDv.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: ANTV 2 ON -
 URL: https://op-group1-swiftservehd-1.dens.tv/s/s07/01.m3u8
 Logo: https://i.imgur.com/tdlUrDv.jpeg
@@ -9760,23 +10535,8 @@ URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/GTV-HD/sa_dash_vmx/GTV-HD.mpd
 Logo: https://i.imgur.com/padzXjE.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: GTV 3 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/GTV-HD/sa_dash_vmx/GTV-HD.mpd
-Logo: https://i.imgur.com/padzXjE.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: TransTV HD
 URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/TransTV-2/sa_dash_vmx/TransTV-2.mpd|Referer=https://www.visionplus.id/&user-agent=Android
-Logo: https://i.imgur.com/lKH1wII.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Trans TV 2 ON
-URL: https://video.detik.com/transtv/smil:transtv.smil/index.m3u8
-Logo: https://i.imgur.com/lKH1wII.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: TransTV HD 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/TransTV-2/sa_dash_vmx/TransTV-2.mpd
 Logo: https://i.imgur.com/lKH1wII.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
@@ -9785,29 +10545,9 @@ URL: https://video.detik.com/trans7/smil:trans7.smil/playlist.m3u8
 Logo: https://i.imgur.com/WSnhDLn.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Mentari TV
-URL: https://cdn08jtedge.indihometv.com/dassdvr/134/mentaritv/manifest.mpd
-Logo: https://i.imgur.com/xtbagd5.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Trans7 HD 1 ON
 URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/Trans7-2/sa_dash_vmx/Trans7-2.mpd|Referer=https://www.visionplus.id/&user-agent=Android
 Logo: https://i.imgur.com/WSnhDLn.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Trans 7 HD 2 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/Trans7-2/sa_dash_vmx/Trans7-2.mpd
-Logo: https://i.imgur.com/WSnhDLn.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Trans 7 HD 3 ON
-URL: https://video.detik.com/trans7/smil:trans7.smil/index.m3u8
-Logo: https://i.imgur.com/WSnhDLn.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: MNC TV 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCTV-HD/sa_dash_vmx/MNCTV-HD.mpd
-Logo: https://i.imgur.com/JXLOOxS.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: MNC TV 2 ON
@@ -9820,29 +10560,9 @@ URL: https://b1news.beritasatumedia.com/Beritasatu/B1News_manifest.m3u8
 Logo: https://i.imgur.com/sHTGdK6.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: CNBC INDONESIA 🇮🇩
-URL: https://live.cnbcindonesia.com/livecnbc/smil:cnbctv.smil/master.m3u8
-Logo: https://i.imgur.com/yxjrNLR.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: CNN INDONESIA 🇮🇩
-URL: https://live.cnnindonesia.com/livecnn/smil:cnntv.smil/master.m3u8
-Logo: https://i.imgur.com/yxjrNLR.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Garuda TV
 URL: https://hgmtv.com:19360/garudatvlivestreaming/720p.m3u8
 Logo: https://i.imgur.com/YtOBEpp.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: MAGNA TV 🇮🇩
-URL: https://edge.medcom.id/live-edge/smil:magna.smil/playlist.m3u8
-Logo:  https://i.imgur.com/d7hjhxi.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: METRO GLOBE NETWORK 🇮🇩
-URL: https://edge.medcom.id/live-edge/smil:mgnch.smil/playlist.m3u8
-Logo: https://i.imgur.com/ydZkp17.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: Metro TV
@@ -9885,16 +10605,6 @@ URL: http://op-group1-swiftservehd-1.dens.tv/h/h223/02.m3u8
 Logo: https://i.imgur.com/2I1JVRz.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: RTV ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/RTV/sa_dash_vmx/RTV.mpd
-Logo: https://i.imgur.com/LoyaFMC.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: SindoNews 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCnews-HDD/sa_dash_vmx/MNCnews-HDD.mpd
-Logo: https://i.imgur.com/vLo0ZHI.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: TV One 1 ON
 URL: https://dsgtq5sngxkde.cloudfront.net/live/eds/TVOne-2/sa_dash_vmx/TVOne-2.mpd|Referer=https://www.visionplus.id/&user-agent=Android
 Logo: https://i.imgur.com/0TDfyNw.jpeg
@@ -9903,16 +10613,6 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 Name: TV One 2 ON 🇮🇩
 URL: http://op-group1-swiftservehd-1.dens.tv/h/h224/02.m3u8
 Logo: https://i.imgur.com/0TDfyNw.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: TV One 3 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/TVOne-2/sa_dash_vmx/TVOne-2.mpd
-Logo: https://i.imgur.com/0TDfyNw.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Kompas TV 1 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/KompasTV/sa_dash_vmx/KompasTV.mpd
-Logo: https://i.imgur.com/AE6rBhB.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: Kompas TV 2 ON
@@ -9930,20 +10630,112 @@ URL: http://op-group1-swiftservesd-1.dens.tv/s/s11/index.m3u8?app_type=web&amp;u
 Logo: https://i.imgur.com/coLpmrh.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: TVRI Nasional 2 ON
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/PemersatuBangsa/sa_dash_vmx/PemersatuBangsa.mpd
-Logo: https://i.imgur.com/coLpmrh.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: TVRI SPORT HD 1
 URL: https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD-avc1_2500000=10004-mp4a_96000_eng=20003.m3u8
 Logo: https://i.imgur.com/XZ1Y89G.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: TVRI Sport 3
-URL: https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
-Logo: https://i.imgur.com/XZ1Y89G.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
+
+Group: NEWS
+Name: Liputan 6
+URL: https://kister.net/mpl/yt2m3u8?w=@liputan6_news
+Logo: https://iptv.urfan.web.id/logo/liputan6.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: CNN International (*)
+URL: https://cnn-cnninternational-1-eu.rakuten.wurl.tv/playlist.m3u8
+Logo: https://www.useetv.com/assets/images/channel/logo_cnninternational_big.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: CNBC ASIA (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/CNBC/sa_dash_vmx/CNBC.mpd
+Logo: https://hometv.pw/logo/news/cnbc_asia.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: RT English (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/RTEnglish/sa_dash_vmx/RTEnglish.mpd
+Logo: https://hometv.pw/logo/news/rt_english.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: ALJAZEERA ENGLISH (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/AlJazeeraInternational/sa_dash_vmx/AlJazeeraInternational.mpd
+Logo: https://hometv.pw/logo/news/aljazeera.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: ALJAZEERA ENGLISH LIVE
+URL: https://live-hls-web-aje.getaj.net/AJE/index.m3u8
+Logo: https://hometv.pw/logo/news/aljazeera.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Al Jazeera Arabic
+URL: https://live-hls-web-aja.getaj.net/AJA/index.m3u8
+Logo: https://i.postimg.cc/ydxMLn71/Aljazeera.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: BLOOMBERG (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/Bloomberg/sa_dash_vmx/Bloomberg.mpd
+Logo: https://hometv.pw/logo/news/bloomberg.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: CGTN (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/CGTN/sa_dash_vmx/CGTN.mpd
+Logo: https://hometv.pw/logo/news/cgtn.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: DW ENGLISH (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/DW/sa_dash_vmx/DW.mpd
+Logo: https://hometv.pw/logo/news/dw_tv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: EURO NEWS (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/EuroNews/sa_dash_vmx/EuroNews.mpd
+Logo: https://hometv.pw/logo/news/euro_news.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: FRANCE 24 (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/France24/sa_dash_vmx/France24.mpd
+Logo: https://hometv.pw/logo/news/france_24.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: FOX NEWS (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/FoxNews/sa_dash_vmx/FoxNews.mpd
+Logo: https://hometv.pw/logo/news/fox_news.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Sky News
+URL: http://startv365.com:80/8521968645/9588171370/191981
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TRT World (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/TRTWorld/sa_dash_vmx/TRTWorld.mpd
+Logo: https://www.lyngsat.com/logo/tv/tt/trt_world_tr.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TRT World
+URL: https://tv-trtworld.live.trt.com.tr/master_720.m3u8
+Logo: https://www.firstmedia.com/files/logos/channels/11-NEWS/TRT%20World%20SD-FirstMedia-Chl-240.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: WION (World is One News)
+URL: https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
+Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: NHK World Japan (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/NHKWorldTV/sa_dash_vmx/NHKWorldTV.mpd
+Logo: https://www.mncvision.id/userfiles/image/channel/channel_355.jpeg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: NHK World Premium (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/NHKWorldPremium/sa_dash_vmx/NHKWorldPremium.mpd
+Logo: https://www.mncvision.id/userfiles/image/channel/nhk_150.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TVRI WORLD
+URL: http://ott.tvri.co.id/Content/HLS/Live/Channel(TVRI3)/index.m3u8?checkedby:iptvcat.com
+Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/New_Logo_TVRI.png/800px-New_Logo_TVRI.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
 --------------------------------------------------
 
 Group: NasioNaL DiGitaL 📡
@@ -10889,11 +11681,6 @@ URL: https://op-flashcon-digdayahd-1.dens.tv/h/h37/02.m3u8
 Logo: https://i.imgur.com/lZO4muM.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: Oxygen TV
-URL: https://cdn4-reg2.mm.oxygen.id:8080/hls/oxygentv-web/index.m3u8
-Logo: https://home.oxygen.id/oxygen/logo_Oxygen.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: RCTI
 URL: https://rplus.inisemar.my.id/rcti.m3u8
 Logo: https://i.imgur.com/n0pnMMg.png
@@ -11633,11 +12420,6 @@ URL: http://ghosttv.art:80/play/live.php?mac=00:1A:79:64:07:12&stream=80474&exte
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/Canal-Logo.png/330px-Canal-Logo.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: DUBAI SPORTS 1
-URL: https://dmidspta.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/master.m3u8
-Logo: https://i.imgur.com/gsn3T3v.jpg
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: DUBAI SPORTS 2
 URL: https://dmitwlvvll.cdn.mgmlcdn.com/dubaisportshd/smil:dubaisportshd.smil/master.m3u8
 Logo: https://i.imgur.com/IV8snO1.jpg
@@ -11788,24 +12570,9 @@ URL: https://fta2-cdn-flr.visionplus.id/out/v1/73b7057c72da4615888a11b02a6cbb3c/
 Logo: https://www.visionplus.id/images/repository/658/658-LOGO-m.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: Eurosport 🟢
-URL: https://atemecdnbalancer-voe.sysln.id/live/eds/EUROSPORTHD/mpd/EUROSPORTHD.mpd|user-agent=ExoPlayerDemo/4.0 (Linux;Android 11) ExoPlayerLib/2.11.4
-Logo: https://warningfm.github.io/v3/img/38THVeh.png?v=1.1.1.1
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: NBA TV
 URL: https://nijineh-lalajo.hf.space/proxy?url=https://zekonew.newkso.ru/zeko/premium404/mono.m3u8
 Logo: https://warningfm.github.io/v3/img/Zy6ODEg.png?v=1.0.0.1
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Fight Network
-URL: http://cdn.nng.cloudns.us/live/m3u8/sprt/e1455ce9a0e857a.m3u8
-Logo: https://warningfm.github.io/v3/img/MtO1ReC.png?v=1.1.1.1
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: HorizonSports
-URL: https://jmp2.uk/sam-ITBA1500002UB.m3u8
-Logo: https://warningfm.github.io/v3/img/7syze5e.png?v=1.0.0.1
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: Motorvision+ ⚪
@@ -11816,16 +12583,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: WSport ⚪
 URL: https://op-flashcon-digdayahd-1.dens.tv/h/h26/index.m3u8?app_type=web&userid=lite&chname=W-Sport
 Logo: https://picture.dens.tv/wp/img/tvchannels_v1/340x160/1687503269_tvchannels_v1.jpg
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: DubaiSports 2
-URL: https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/master.m3u8
-Logo: https://warningfm.github.io/v3/img/rACeM3m.png?v=1.1.1.1
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: DubaiSports 3
-URL: https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/master.m3u8
-Logo: https://i.imgur.com/FzcQgKU.png?v=1.1.1.1
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: Golf+ 🔴
@@ -11861,11 +12618,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: PSJ TV 🔴
 URL: https://cdnjkt913.transvision.co.id:1000/live/master/1/000000008d1b3a72018dbfcd427f46ab/manifest.mpd
 Logo: https://cdnjktbpid02.transvision.co.id/image/web/channel/4028c6858d6351f0018dc0100d513246/cf58fdbdfa9f44a9b848d6c7097c3da9.jpg
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: unifi Sports 1
-URL: https://unifi-live01.secureswiftcontent.com/UnifiHD/live11.mpd
-Logo: https://warningfm.github.io/v3/img/fEuREpo.png?v=1.0.0.1
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: RCTI ʳ⁺
@@ -12056,11 +12808,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: beIN Sports 5 ID
 URL: https://d6m3sfa7e58z5.cloudfront.net/out/v1/fe4d00f07e2f43b789102b84b4d243a9/index.mpd|Referer=https://www.visionplus.id
 Logo: https://iili.io/JhkQzk7.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Champions TV 2
-URL: https://sweet-night-1d1d.worst.workers.dev/?id=17939&type=dash
-Logo: https://iili.io/2lP43sS.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: PREMIER LEAGUE 7
@@ -12308,11 +13055,6 @@ URL: https://cdnjkt913.transvision.co.id:1000/live/master/4/4028c6857fe540a10180
 Logo: https://cdnjkt913.transvision.co.id:1000/image/web/channel/4028c6857fe540a10180164d05a65db4/6b9d345a4bc24545b42f2034d15147af.jpg
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: Elshinta TV
-URL: https://op-group2-swiftservesd-1.dens.tv/s/s12/index.m3u8
-Logo: http://elshintatv.co.id/public/assets/312f2-logo-elshinta.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: Live Event | BRI SUPER LEAGUE
 URL: https://t6nt2-cf.wooblzlhl524.com/auth%3D7f66f814cd3d3fc068b0cc768d178f9cdb9a7dafcefead12e48187eef42848087294678158f79e526d36ae5cdd4b36e6115f83d407d2b1b02cf4ae795dda8da7e1c31c7f6a20e8ad697ff68f37fe954000c56ce3b11df87f35b793b5122b9750a2d3b6e2ed0095163899777e8904ed7fd85549f2611a6ef5484fb99815ba8c89729452f8e0de9590a7528135234d9c82a3b1d5a169c5ff29880de7a1ac9ac195428ae5c915fb38dac6a78d30f90f9f94dcd6ad6275099fa580a2ad57c4938ca2%26cid%3DKC2etOFOEr-FwLfrUP9TT251103%26_v%3D2%26_r%3DS5kALZ%26_vis%3D1a6ec3a3ffc04d50163746a2a2d7167afb5f75e2991e78f1015a7c82b296ec5b%26_vvs%3D0c2ac47295dcbde373c1989a62f6278bb705f956ee3a1bd09bdfad777e15abe0/app/c382013.m3u8
 Logo: https://i.imgur.com/f2vDcX1.gif
@@ -12553,23 +13295,6 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 Name: SPOTV 2 (I)
 URL: https://atemecdnbalancer-voe.sysln.id/live/eds/SPOTV2HD/mpd/SPOTV2HD.mpd
 Logo: https://i.imgur.com/C2mSfor.jpegg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: SPO TV
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/SPOTV-HD/sa_dash_vmx/SPOTV-HD.mpd
-Logo: https://i.imgur.com/cot18OJ.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: SPO TV 2
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/SPOTV2-HD/sa_dash_vmx/SPOTV2-HD.mpd
-Logo: https://i.imgur.com/C2mSfor.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-
-Group: OLAHRAGA LOKAL 
-Name: SOCCER CHANNEL
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/soccerchannel-test/sa_dash_vmx/soccerchannel-test.mpd
-Logo: https://i.imgur.com/WoZKvR1.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 
@@ -12868,29 +13593,9 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 
 Group: PENGETAHUAN
-Name: Global Trekker
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/Globaltrekker/sa_dash_vmx/Globaltrekker.mpd
-Logo: https://i.imgur.com/z2c3zHp.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: National Geographic ON
-URL: http://117tv.icu:8080/live/X5xRz0/944877/47339.m3u8
-Logo: https://i.imgur.com/Odax9dC.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: National Geographic Wild ON
-URL: http://117tv.icu:8080/live/X5xRz0/944877/57280.m3u8
-Logo: https://i.imgur.com/Odax9dC.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Animal Planet Sub Indo ON 1
 URL: https://atemecdnbalancer-voe.sysln.id/live/eds/AnimalPlanetHD/mpd/AnimalPlanetHD.mpd
 Logo: https://i.imgur.com/Ln9oHhJ.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: Discovery Asia ON
-URL: https://atemeshield1-voe.sysln.id/live/eds/DiscoveryAsiaHD/mpd/DiscoveryAsiaHD.mpd
-Logo: https://i.imgur.com/je8MaLy.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 Name: BBC Earth
@@ -12918,16 +13623,6 @@ URL: https://atemecdnbalancer-voe.sysln.id/live/eds/HistoryHD/mpd/HistoryHD.mpd
 Logo: https://i.imgur.com/m5mZ93L.jpeg
 Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
-Name: Love Nature (V)
-URL: https://cempedak-live-cdn.mncnow.id/live/eds/lovenature/sa_dash_vmx/lovenature.mpd
-Logo: https://i.imgur.com/A4jOROs.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
-Name: LOVE NATURE 4K 🇨🇦
-URL: https://d18dyiwu97wm6q.cloudfront.net/playlist.m3u8
-Logo:  https://i.imgur.com/A4jOROs.jpeg
-Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
---------------------------------------------------
 Name: Outdoor Channel
 URL: https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00718-outdoorchannela-outdoortvnz-samsungnz/playlist.m3u8
 Logo:  https://i.imgur.com/nhU4IwA.jpeg
@@ -12945,6 +13640,146 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 
 Group: RELIGI
+Name: MUSLIM TV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCMuslim/sa_dash_vmx/MNCMuslim.mpd
+Logo: https://hometv.pw/logo/RELIGI/muslim_tv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: AL QURAN AL KAREEM (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/AlQuranAlKareem/sa_dash_vmx/AlQuranAlKareem.mpd
+Logo: https://hometv.pw/logo/RELIGI/alquran.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TAWAF TV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/TawafTV/sa_dash_vmx/TawafTV.mpd
+Logo: https://hometv.pw/logo/RELIGI/tawaf.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Peace TV
+URL: http://82.114.67.178:8081/hls/PeaceTV.m3u8
+Logo: https://i.postimg.cc/BQQszkbN/main-logo.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Al Wafa Tarim TV
+URL: https://ammedia.siar.us/ammedia/live/playlist.m3u8
+Logo: https://iptv.urfan.web.id/logo/alwafa.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Walad TV
+URL: https://flv.intechmedia.net/live/ch30.m3u8
+Logo: https://iptv.urfan.web.id/logo/info.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Insan TV
+URL: https://flv.intechmedia.net/live/ch1.m3u8
+Logo: https://iptv.urfan.web.id/logo/insantv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Ashiil TV
+URL: https://flv.intechmedia.net/live/ch2.m3u8
+Logo: https://iptv.urfan.web.id/logo/ashiiltv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Ahsan TV
+URL: https://flv.intechmedia.net/live/ch4.m3u8
+Logo: https://iptv.urfan.web.id/logo/ahsantv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Muadz TV
+URL: https://flv.intechmedia.net/live/ch5.m3u8
+Logo: https://iptv.urfan.web.id/logo/muadztv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Izzah TV
+URL: https://flv.intechmedia.net/live/ch28.m3u8
+Logo: https://iptv.urfan.web.id/logo/izzahtv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Hijrah TV
+URL: https://flv.intechmedia.net/live/ch8.m3u8
+Logo: https://iptv.urfan.web.id/logo/hijrahtv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Al Iman TV
+URL: https://flv.intechmedia.net/live/ch9.m3u8
+Logo: https://iptv.urfan.web.id/logo/alimantv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Niaga TV
+URL: https://flv.intechmedia.net/live/ch10.m3u8
+Logo: https://iptv.urfan.web.id/logo/niagatv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: BinBaz TV
+URL: https://flv.intechmedia.net/live/ch22.m3u8
+Logo: https://iptv.urfan.web.id/logo/binbaztv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: TV Sunnah
+URL: https://flv.intechmedia.net/live/ch16.m3u8
+Logo: https://iptv.urfan.web.id/logo/tvsunnah.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: SunnahJalanPasti TV
+URL: https://flv.intechmedia.net/live/ch17.m3u8
+Logo: https://iptv.urfan.web.id/logo/sjptv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MedSTV
+URL: https://flv.intechmedia.net/live/ch23.m3u8
+Logo: https://iptv.urfan.web.id/logo/medstv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Naajiya TV
+URL: https://flv.intechmedia.net/live/ch7.m3u8
+Logo: https://iptv.urfan.web.id/logo/naajiyatv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Rodja TV
+URL: https://flv.intechmedia.net/live/ch26.m3u8
+Logo: https://iptv.urfan.web.id/logo/rodjatv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MGI TV
+URL: https://flv.intechmedia.net/live/ch25.m3u8
+Logo: https://iptv.urfan.web.id/logo/mgitv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: PULDAPII TV
+URL: https://flv.intechmedia.net/live/ch15.m3u8
+Logo: https://iptv.urfan.web.id/logo/puldapiitv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MUI TV
+URL: https://mui.siar.us/mui/live/playlist.m3u8
+Logo: https://iptv.urfan.web.id/logo/muitv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Surau TV
+URL: https://ams.juraganstreaming.com:5443/LiveApp/streams/surautv.m3u8
+Logo: https://iptv.urfan.web.id/logo/surautv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: DeiKids TV
+URL: https://flv.intechmedia.net/live/ch29.m3u8
+Logo: https://iptv.urfan.web.id/logo/deikids.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MQTV
+URL: https://5bf7b725107e5.streamlock.net/mqtv/mqtv/playlist.m3u8
+Logo: https://iptv.urfan.web.id/logo/mqtv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: tv9 Nusantara
+URL: https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
+Logo: https://iptv.urfan.web.id/logo/tv9.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Wesal TV
+URL: https://ams.juraganstreaming.com:5443/LiveApp/streams/wesaltv.m3u8
+Logo: https://iptv.urfan.web.id/logo/wesaltv.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
 Name: TVMU
 URL: https://e.siar.us/live/tvmu.m3u8
 Logo: https://i.imgur.com/yA25GaB.jpeg
@@ -13057,11 +13892,6 @@ URL: https://ams.juraganstreaming.com:5443/LiveApp/streams/ashiiltv2.m3u8
 Logo: https://i.ibb.co.com/2Jyd7dT/Ashiil-TV.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: SURAU TV
-URL: https://ams.juraganstreaming.com:5443/LiveApp/streams/surautv.m3u8
-Logo: https://i.ibb.co.com/JtnNMPM/surau.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: NIAGA TV
 URL: https://ams.juraganstreaming.com:5443/LiveApp/streams/niagatv.m3u8
 Logo: https://i.ibb.co.com/yBJ6G2L/NiagaTV.png
@@ -13115,11 +13945,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: MTA TV
 URL: https://cdn-telkomsel-01.akamaized.net/Content/DASH/Live/channel(b3673fde-4acd-4f1d-95a5-a204d62545ac)/manifest.mpd
 Logo: https://i.postimg.cc/Y9zvqg6X/logo-mtatv-big1.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Al Wafa Tarim
-URL: https://ammedia.siar.us/ammedia/live/playlist.m3u8
-Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTn96XMFHcAHXLJkBBYHyGWqWU7M_7EO5QSAg&usqp=CAU
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: Naajiya TV
@@ -13302,11 +14127,6 @@ URL: https://cempedak-cdn-fly.mncnow.id/live/eds/TawafTV/sa_dash/TawafTV.mpd
 Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmrPQhIFluAsZBMbCg1zLGz_lsigRSw3eVkbGEJgVJTdX2M3D65gMJFI3fuuIuMFlw7JgC7TIeyG0n8QshFICHAIy7YG-wYKqgn0N6if4HABd4yDh9Zys4Ss6BWZCUiFJxLN2an9C0uuhyphenhyphenPP3IYZK3Ej4tg4_Jyy5rbZEKpLlEqNnW2bsuc0WGul_wloSf/s700/TAWAF%20TV.png group-title=
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: TV MUI
-URL: https://mui.siar.us/mui/live/playlist.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjFBaxC2mEqPHC8KLpOwdBANPqJGQBGV6sLmEvLoaZqGR_vFMTXj6qume4C1nCVFMuLEbfW_Bda45uQoI_DJGgBI6NeOI97RV3wb9ePTyfZ-Bw7IoAmsTHaUBryscbHVNn_dgD1-56Ua_1TtIH2dseheFId40fq6C3xOBZGTzBKoM1ZSogh2EMmPMsVH9ON/s700/TV%20MUI.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: TV 10 HD
 URL: https://video1.earthcam.com/myearthcam/641f889a7774a38d5fc93dc76c4aeded.flv/playlist.m3u8
 Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiPVyhqJR4TYek-4gNVtlm9AXkKw__n5p_rxpkorR6spzNtMSf02ZoMfrfLsSXW66ZGcc_JyfBOQ6BQsalP_WPkyyut3zwgtgelAVvHZxR0L-LG9jvoMh2lc7pn608-iS6-bzaJ29qfxxxmBakAxKUDYBw47bWnpBsQNj2YGtaT8IJCM9oX3Bq1Xfyjgo33/s700/TV10.png
@@ -13330,11 +14150,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: BRTV HD
 URL: https://5bf7b725107e5.streamlock.net/brtv/brtv/playlist.m3u8
 Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhpOeYJ0iMH60mHTbosEBCji0UM9gS-00hnCDyUJ3pszXGkVO9axImEiSyp2SAAtpmGks-GRu-jGuq4qZuSggGwwWvvySL8Eb-gfKdYaSWKNd-t6pQriqYxYzvGOHXwWSu19gumF-K-BnF5Wyx_NWznW16Hi2gJmkpYihwEqtzUSIl-gG8l1ObcXRAg0eK2/s700/BRTV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: WESAL TV
-URL: https://ams.juraganstreaming.com:5443/LiveApp/streams/wesaltv.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiZLWQMGQhFF8I1TYi8Knszs-k77aEA9ZxT1pl6ZT5qscciWzUlKMxQnENjWelfSXEIklM_vBf2jHepBHz1V-495KjrC8x1m0k1X3Pm5gHilJ4MnD4VAOPCo3k6JEyiAXkBRgnzqWN_h2tMbl1ahNG4XfMlrVr2KNpQ1OOa3dZuS24CDCtcAbZF-IpcQJoL/s700/WESAL%20TV.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: MADANI TV
@@ -13402,94 +14217,14 @@ URL: https://flv.intechmedia.net/live/ch13.m3u8
 Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiA0OBzax2xlsez0c0UQ-mioj5ujL4zO3HzJHN2BWb2tQVhsOY0fPvr_yc70W7-wD2XW6IuszziReUGkf6xUZ2nUwaY4f34boRWa-L0h9e4qq_7-zMd5zd3skBGWbZZGObUL2qzw00gl6_PX2EvWGO1hYNdS4nIrYYybfVX2YB7Iv1NzMmZ5kO9AvzXinsk/s700/AL%20SUNNAH%20NABAWIYAH.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: DEI KIDS TV IMT
-URL: https://flv.intechmedia.net/live/ch29.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg-GPl8RZIs7zxzAsb8HLz4rJfpob9VnsGlQSksRA3Rdj0q5qpf3EYmtrb0vqIukIIM3px6y04hFXKKLv02S2NFShFzspwotqgv8v9ZJC1CeqV4PAc-zaVWSX-BtaYGaxZZ5Vj-2lV_nGQdrxKbNMhisdjHYyIX18rWTQ27mNn40YVYdXh0GpUurquEiyra/s700/DEI%20KIDS.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: PALIKO TV IMT
 URL: https://flv.intechmedia.net/live/ch31.m3u8?chcat=FTA&md5=PIk2DnmAEuUIFLYcfS0guA&expires=1737651282
 Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjCWTp0YPoXWqhHph2Q6APcKACUI7efhUniBVQikf6IE_KYG5C50-JbVy5wVANsiqZ-Vn07B_3lPlhZXPc46ijo2616YoCsEdutIFvR1Jcg6sk4djgPh2N2l11pKWEgID7s1YZ3wEla3AsRsW9JQNXmTX33ZVnLosn6HeztqSF3nyjmtgOdLEWaylkTHxh1/s700/PALIKO%20TV.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: WALAD TV IMT
-URL: https://flv.intechmedia.net/live/ch30.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjo8-uhDGyPajIWoNPS0lTRTHmLkduRnqGNKXO2bYWLT43BbOT7vs4XbcXRmYZpkXkvcJfhnqHrY79pOJwT65jz1N53W-82Ja3Q39ouXH1F32mQOLGL2h56ZOHJw-3Vj5wka4pYmVMmJ9dYVy06RJzBKCMIb84vXGIkP-xw4L4p9zV8603Cwws-ED8vMFsM/s700/WALAD%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: INSAN TV IMT
-URL: https://flv.intechmedia.net/live/ch1.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgstrFE92UyCAmUvi14ocyFv2htaqXQ2FUsatz7pYBcW8YUc9o8vA1zPnGtKgHlBsRe5JeRD-dS2wpmDNf3Fzw2erY_i7k2dbnmvocLgOsx4q0clhVfJRSEUqP2ADNPzvd1xo6cBgPRtgm1gjXqYppRMWhc7OgmuwlIO6eyM2cU0hEJqQ3XR1L0kfdzIxRN/s700/INSAN%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: ASHIIL TV IMT
-URL: https://flv.intechmedia.net/live/ch2.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgYlRVPfatQiHsh8pOw3t5cIp0mCChURNJhyphenhypheno-OC0fI23gX59ZkdJ6JOMBkDXPmCIc5UdU_M3kP7q6QL_vqBHEm7JwuUA1TzLNYzk1Fk0O8Blze3rPTkMtiYR-7gTHkgXwbzV0cG9xN2WOqB7O29UvSmRtYp0JR5XIbUS8fYDAV4j6BnhfbwEEyiteD-be3/s700/ASHILL%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: SURAU TV IMT
 URL: https://flv.intechmedia.net/live/ch3.m3u8
 Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEikiIMPA4AgnkmjBjetRlpoTH_tFnCmKlvyPhIEJNkogtX8oKIe00yiqtpdtzBwBwzn-Qj7ir4WJ9KhuHplNSajIsW2yw63__FesWFenamxnhz1x4rUknhGzE7BcKhgxh4yaFma-w5_iKqyv9PZiCxkEZLfhdGl5ED-f3uJdZwNn5FDvmFItiqs2XPyAl1a/s700/SURAU%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: AHSAN TV IMT
-URL: https://flv.intechmedia.net/live/ch4.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhb7PbBUrD7LIONGfO7wLsrarT1hGjigS9eosbH5kryk24OduWloyq2W4YyleVo81sS_AMiOZjU5oir9824QUDuXc70ppk2SPdVTseBbYGMD2hz2W_7S_0WA3rr2GNTcE9i0DqW5xBd9SZtvrhcnhijzDW_DZF571OGDXoDbgMsGwPUEqjstcNtoIQ5ZRmU/s700/AHSAN%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: MUADZ TV HD IMT
-URL: https://flv.intechmedia.net/live/ch5.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgq8ckJrXyu3dh1I_u_TnWxYXz7t-LtWlej8ofibBV920d6N7KUgTQAMe8O1wmfFsFhI6SRRPtagAvD2Q5mOjwVqfqTvfTaximE_jis-hu-IrcN4didAm_vOvN9A2qimvLnEZ0S4cb3sBEmgbdBEOrPpkjRMDaEn_AFQPCAm8HoKLgw7BM5r5Mezz6DAVxi/s700/MUADZ%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: HIJRAH TV IMT
-URL: https://flv.intechmedia.net/live/ch8.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJH1FI1jpcKOHg21zWl_1W6mDiNTlkloyVLSgHMb-_ASvqhBLnqpz4uqmz51Sk7aNDKjTdrFX6zPkxjR5Mqv0omPA4CCtAkif_toFayvtEr7-j50je79_Pp25MYXck6pyupTNN-4sM13654lVKrFuiO9lrQgeDLNp5lxJt1L-NVeZ_JIptRazs-tzXmh5H/s700/HIJRAH%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: AL IMAN TV IMT
-URL: https://flv.intechmedia.net/live/ch9.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi1owYWhL8wgtdGA2j-WBISFVTHLB4scnQOoNIn_NsdOXS8S19Y1XZZRbQssaYJ1SLNj5_1ANdKZcrQ3HMo4YvYfYbr0xUlr0cFrTdtH6JDG6oL3eGjppTdggMAEnFbSuzEsOLete2rcQipXEHVHFBZhNs6-rYP56bK3lav4Nj42BZ_Px6ZdzpQAWKDU-zJ/s700/AL%20IMAN%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: NIAGA TV IMT
-URL: https://flv.intechmedia.net/live/ch10.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjBZPEKGdmMStBNPzqtJ8YccyZ7CAC-0FAl2tM7XTEh3KYJieGoWxcpQytyi_9At6P9E6I2UAVftE591FMXLf8nZaEGekkv2_WAh6CXJw1AvI5akeb8l0gMthLIKAdDRBEaLXvdEMt9NNl_z-fYaq67mmqdZI48lnJBAdide186xU0IiPg61bVHfKthTAf8/s700/NIAGA%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: PULDAPII TV IMT
-URL: https://flv.intechmedia.net/live/ch15.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh-fZGu9VoghP0h8O2C6neQ__iEhhlUVe7x87oRcBaXPNZBO0JINCNtIBba4HiM0P2VcVjFfgByPjWqZ-67-HdTw_fumm7J_zF5jcxQWycLfo0eQcM3_wbvFCEnO6IYpnQsaLVby1858fBxNOKugDIdwUcopsBxeuMFdaPX3B_x7YaOMH_UQ5dSagnq6dMD/s700/PULDAPII%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: BIN BAZ TV IMT
-URL: https://flv.intechmedia.net/live/ch22.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhsAKnmH6O5fGBYxlr2fe5bt-XYZLyp_0eW0hUO2OdrgCWz_JoK60_yznq2uuyBCOtm4fnLORQp6iwJcrhMCOwwV2G4-EdhEVid7EFBDKl6uPhCKgliO4-8CrgU9a2cQzuBgpEeRIFtd_wb28zn_hV0EaIH5A5T2H6Pv0XvT4LHhR_I_SsIugMfllMOrT7s/s700/BINBAZ%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: MEDS TV IMT
-URL: https://flv.intechmedia.net/live/ch23.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh7MRRlGGnp5lJeIX955C5nsoYKPG0vURSUBeBbJCDuN4DhgspwwFPHYgNg02Ub5E8-kwER4ELBBWlI-FBznC8UNO7TimJXEJh5A6LPj66cbRL4FB6Vt-ZPYAGB2NivYS9Mym9xYPzgtkn881XGhFAORkXc9XzKUIJApuG1CCju7-Ja7E17F_kGuxrmUvMv/s700/MEDS%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: MGI TV IMT
-URL: https://flv.intechmedia.net/live/ch25.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEihyphenhyphenDXBJf-IPOqQtNroCzNSoscPG18wTOrkA_d8zoL6ujSFTfsNEIj0ZgMWWLzOnNGhsh_zw_iXcT6qpYvl8dKSKTFOK9-PPCePzoAhes8l_7aEeavkI_RJy29fFRPYOn0_CcOn4EJ9WbAjf4mhK8KimhxKIimaGIrKTsN-LcKJR4L_BAOX4vmFZuXM2UYt/s700/MGI%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: IZZAH TV IMT
-URL: https://flv.intechmedia.net/live/ch28.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjoPNyDt03raOIYwMyvRXBSX77C5n2ScDV4ATR0tQhk6wXnOmmEc23uqtcvGXYZRgstgHhC8Et7DLJ78Bn-R1vdcXUB1x1ebQfJIbs8A0O9jkmBbT74gXmwVdl1ICcQfsei3mPnb-jQwCpKEqWowQO6uNXztXUhWAvW3A90mZlv3to9vcATfiDc9D_M_RGq/s700/IZZAH%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: SJP TV IMT
-URL: https://flv.intechmedia.net/live/ch17.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEirqu59kedv52ry2s61Zh1cKesX4jws8Lkxev4dbiLOG5Ep_y-XDjHORvIqdxR4wApd0Erp4pJePe7IHmYHALZ7H_DPIkolYuBD0Opopt63jOlqPasL41F0pCnQK5N5u2d7Y46HYBI2nObr7liVjno09OjiNaulQwinKd0pKVHLugSJMKLI1ItpWF-Nk601/s700/SJP%20TV.png
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: NAAJIYA TV IMT
-URL: https://flv.intechmedia.net/live/ch7.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhJd3oFNXOIeGXXhLgGBvGDbBsEzcExSoBwfmjwzOWPOLARlEh5hKREBdkhyv1IMvPsVvypU3TpndP6klw5BbFGOqqjr-bX1BSLo_LHVdfUE9PSRwcRa6qZnYIy9_-FsQAC1NpRwLNc70T43vIzjVe4bsuBsOn47gWfTAd6ojDM0x24g1HrjUvctMM8VX88/s700/NAAJIYA%20TV.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: SALAM TV IMT
@@ -13892,11 +14627,6 @@ URL: https://surautv.siar.us/live/surautv.m3u8
 Logo: https://i.imgur.com/jfSxQ3c.jpg
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: TV SUNNAH-YouTV
-URL: https://flv.intechmedia.net/live/ch16.m3u8
-Logo: https://i.imgur.com/6njOBB7.jpg
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: PALIKO TV-YouTV
 URL: https://flv.intechmedia.net/live/ch31.m3u8
 Logo: https://i.imgur.com/rUrVznz.jpg
@@ -13998,6 +14728,116 @@ Source: https://raw.githubusercontent.com/okasahisnu/IPTV/refs/heads/main/Main
 --------------------------------------------------
 
 Group: Sports
+Name: SPORTSTARS 1 (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCSports-HD/sa_dash_vmx/MNCSports-HD.mpd
+Logo: https://www.visionplus.id/images/repository/652/652-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: SPORTSTARS 2 (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/MNCSports2-HD/sa_dash_vmx/MNCSports2-HD.mpd
+Logo: https://www.visionplus.id/images/repository/653/653-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Champions TV 1
+URL: https://sweet-night-1d1d.worst.workers.dev/?id=17938&type=dash
+Logo: https://thumbor.prod.vidiocdn.com/zUeO5Z0qWsLChLPVtUmiW7wjXP4=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-3beebf.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Champions TV 2
+URL: https://sweet-night-1d1d.worst.workers.dev/?id=17939&type=dash
+Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQcHhZ7FRYzUwguZEO9bMS6h2EcUVm15_UO7S752Zxbd-WU7D6ck_J2zzg&s=10
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Soccer Channel (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/soccerchannel-test/sa_dash_vmx/soccerchannel-test.mpd
+Logo: https://www.visionplus.id/images/repository/655/655-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: SPOTV (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/SPOTV-HD/sa_dash_vmx/SPOTV-HD.mpd
+Logo: https://www.visionplus.id/images/repository/656/656-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: SPOTV 2 (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/SPOTV2-HD/sa_dash_vmx/SPOTV2-HD.mpd
+Logo: https://www.visionplus.id/images/repository/657/657-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: DubaiSports 1
+URL: https://dmidspta.cdn.mgmlcdn.com/dubaisports/smil:dubaisports.stream.smil/master.m3u8
+Logo: https://warningfm.github.io/v3/img/easjB2c.png?v=1.1.1.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: DubaiSports 2
+URL: https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd/smil:dubaisportshd.smil/master.m3u8
+Logo: https://warningfm.github.io/v3/img/rACeM3m.png?v=1.1.1.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: DubaiSports 3
+URL: https://dmitwlvvll.cdn.mangomolo.com/dubaisportshd5/smil:dubaisportshd5.smil/master.m3u8
+Logo: https://i.imgur.com/FzcQgKU.png?v=1.1.1.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Eurosport
+URL: https://atemecdnbalancer-voe.sysln.id/live/eds/EUROSPORTHD/mpd/EUROSPORTHD.mpd|user-agent=ExoPlayerDemo/4.0 (Linux;Android 11) ExoPlayerLib/2.11.4
+Logo: https://warningfm.github.io/v3/img/38THVeh.png?v=1.1.1.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fight Network
+URL: http://cdn.nng.cloudns.us/live/m3u8/sprt/e1455ce9a0e857a.m3u8
+Logo: https://warningfm.github.io/v3/img/MtO1ReC.png?v=1.1.1.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Fight Sports (V+)
+URL: https://cempedak-live-cdn.mncnow.id/live/eds/FightSports/sa_dash_vmx/FightSports.mpd
+Logo: https://www.visionplus.id/images/repository/658/658-LOGO-m.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: MU TV
+URL: https://bcovlive-a.akamaihd.net/r2d2c4ca5bf57456fb1d16255c1a535c8/eu-west-1/6058004203001/playlist.m3u8
+Logo: https://i.imgur.com/mp6mgwy.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: REDBULL TV
+URL: https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
+Logo: https://logodix.com/logo/18135.png
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: HorizonSports
+URL: https://jmp2.uk/sam-ITBA1500002UB.m3u8
+Logo: https://warningfm.github.io/v3/img/7syze5e.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: NBA TV
+URL: https://zekonew.koskoros.ru/zeko/premium404/mono.m3u8|referer=https://pkpakiplay.xyz/&origin=https://pkpakiplay.xyz/&user-agent=Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1
+Logo: https://warningfm.github.io/v3/img/Zy6ODEg.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Soccer Channel
+URL: https://d1abp075u76pbq.cloudfront.net/live/eds/soccerchannel-test/sa_dash_vmx/soccerchannel-test.mpd|Referer=https://www.visionplus.id
+Logo: https://warningfm.github.io/v3/img/hZRtYEf.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Motor Racing (DNS)
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h123/live.m3u8
+Logo: https://www.dens.tv/images/channel-logo/120.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Motorvision+ (DNS)
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h09/index.m3u8
+Logo: https://www.dens.tv/images/channel-logo/98.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: Wsport (DNS)
+URL: https://op-group1-swiftservehd-1.dens.tv/h/h26/index.m3u8
+Logo: https://www.dens.tv/images/channel-logo/123.jpg
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
+Name: unifi Sports 1
+URL: https://unifi-live01.secureswiftcontent.com/UnifiHD/live11.mpd
+Logo: https://warningfm.github.io/v3/img/fEuREpo.png?v=1.0.0.1
+Source: https://raw.githubusercontent.com/djonyttnt/mytvnet/refs/heads/main/nonton
+--------------------------------------------------
 Name: beIN Sports 2
 URL: http://103.165.207.108:8000/play/a012/index.m3u8
 Logo: https://www.mncvision.id/userfiles/image/channel/channel_310.png
@@ -15403,11 +16243,6 @@ URL: http://sinalprivado.info:80/live/632035/GqGcFV4ntu/21008.ts
 Logo: https://i.imghippo.com/files/WU1252hQk.jpg
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
-Name: Champions TV 1
-URL: https://sweet-night-1d1d.worst.workers.dev/?id=17938&type=dash
-Logo: https://thumbor.prod.vidiocdn.com/zUeO5Z0qWsLChLPVtUmiW7wjXP4=/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/image/6685/champions-tv-1-3beebf.jpg
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
 Name: Champions TV 3
 URL: https://sweet-night-1d1d.worst.workers.dev/?id=6786&type=dash
 Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyf2N_wkrTS5jjukrnos87k58yyzuD7mZTqA&s
@@ -15581,11 +16416,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: IMPACT! Wrestling
 URL: https://d2p372oxiwmcn1.cloudfront.net/hls/main.m3u8
 Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyEN-N4hi5a_WiqhakJX_qT7xxXFcFIEyNuQ&s
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: MUTV
-URL: https://bcovlive-a.akamaihd.net/r2d2c4ca5bf57456fb1d16255c1a535c8/eu-west-1/6058004203001/playlist.m3u8
-Logo: https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5ZkRTDhhaBUzSbzZ2xU4v9_pKRyJnKxAbsQ&s
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: True Premier 2
@@ -17566,11 +18396,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: Dubai Racing 3
 URL: https://dmithrvll.cdn.mangomolo.com/dubaimubasher/smil:dubaimubasher.smil/playlist.m3u8
 Logo: https://th.bing.com/th/id/R.94061278628a654e847a7adeb899771d?rik=hWB2hA%2fKPP1IIw&riu=http%3a%2f%2fadmango.cdn.mangomolo.com%2fanalytics%2fuploads%2f71%2f5bfea86c98.png&ehk=UeMSkBMPWZGs6eNCXGf29qYjq7AlUiMnO%2bsRvi4bNbs%3d&risl=&pid=ImgRaw&r=0
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: Red Bull TV
-URL: https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_6660.m3u8
-Logo: https://i.postimg.cc/gjgJFgzp/RedBull.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: Fight Sports
@@ -25891,11 +26716,6 @@ Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/
 Name: PIALA DUNIA (DD SPORT)
 URL: https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
 Logo: https://raisely-images.imgix.net/uploads/ca-5-be-4-b-0-33-d-7-47-e-8-8-af-8-35-f-7-c-419-cbec-png-099577.png?fm=jpg
-Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
---------------------------------------------------
-Name: TVRI NASIONAL
-URL: https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
-Logo: https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh_sQ4y-nD4B41UGIbDXzm4LqoBBDPfTlHAYQNyVtflg30JcIt5bbJw1aYfGbMb0NJNniQjqCCxI-IKIQpKMN2sqlbqpKKQ4uU0ERYj14vymrwigpm6dxErUsrKI9Tv1zu_FU2bKNLmFv5KRlbezgDshOgYfEdrhqoJ33PIsp1AiMxl5XDy5CFvgQWUlK6c/s1562/WORLD%20CUP%202026.png
 Source: https://raw.githubusercontent.com/KiTVNoSignaL/PlayList/refs/heads/main/NoSignaL
 --------------------------------------------------
 Name: TVRI SPORT
