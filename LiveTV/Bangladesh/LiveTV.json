@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26 20:06:43",
+  "date": "2026-12-27 01:21:06",
   "channels": {
     "Welcome to PlayZ TV | New App": [
       {
@@ -419,7 +419,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/channel_52.png",
         "group": "Bangla",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://str24.l9574.com/503.stream/tracks-v1a1/index.m3u8?%40ShamimHossainOfficial="
+        "url": "http://str24.l9574.com/503.stream/tracks-v1a1/mono.m3u8"
       },
       {
         "name": "Channel 9 HD",
@@ -461,7 +461,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/colors_bangla_hd.png",
         "group": "Bangla",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://catchup.yuppcdn.net/amazonv2/36/preview/colorsbanglahd/master/chunklist.m3u8"
+        "url": "https://iptvcable.netlify.app/Altogether-007/Kolkata/ColorsBanglaHD.m3u8"
       },
       {
         "name": "DD Bangla",
@@ -555,6 +555,20 @@
         "url": "https://dish.porosh.com.bd/hls/jalshabangla.m3u8"
       },
       {
+        "name": "JTV Bangla",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jtv_bangla.png",
+        "group": "Bangla",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://103.67.97.45:81/0.ts"
+      },
+      {
+        "name": "JTV Classic",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/jtv_classic.png",
+        "group": "Bangla",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://103.67.97.46/0.ts"
+      },
+      {
         "name": "Khushboo Bangla",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/khushboo_bangla.png",
         "group": "Bangla",
@@ -580,7 +594,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/me_tv.png",
         "group": "Bangla",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://103.175.242.10:8080/metv/index.m3u8"
+        "url": "https://iptvbd.live/metv1080/1080.m3u8"
       },
       {
         "name": "Mohona TV",
@@ -1233,7 +1247,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bein_sports_xtra.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d9ssxzmclhfo4.cloudfront.net/bein_sports720p.m3u8"
+        "url": "https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8"
       },
       {
         "name": "SKY SPORTS GT",
@@ -1432,13 +1446,6 @@
         "url": "http://team-tv.co:81/milan/index.m3u8"
       },
       {
-        "name": "FIFA+",
-        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fb_fifa_plus.png",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8"
-      },
-      {
         "name": "WIN SPORTS",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/win_sports.png",
         "group": "Sports",
@@ -1451,6 +1458,13 @@
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "http://185.121.1.163:8083/FootballHD/index.m3u8"
+      },
+      {
+        "name": "INFO SPORTS 1",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sport.png",
+        "group": "Sports",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://99.27.51.147:8080/Infosport/index.m3u8"
       },
       {
         "name": "MUTV",
@@ -1527,7 +1541,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mmatvcom.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://stream8.cinerama.uz/1226/tracks-v1a1/mono.m3u8"
+        "url": "https://streams2.sofast.tv/vglive-sk-462904/playlist.m3u8"
       },
       {
         "name": "Persiana Fight",
@@ -1719,6 +1733,13 @@
         "url": "https://e8d2c508ef1e469db82ceacd3c2685bc.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1068-Poker-Night-in-America-FREELIVESPORTS/mt/freelivesports/1068/hls/master/playlist.m3u8"
       },
       {
+        "name": "Sports Fishing",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_sports_fishing.png",
+        "group": "Sports",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://amg00585-amg00585c12-sportstribal-emea-5521.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-sportsfishing-sportstribalemea/playlist.m3u8"
+      },
+      {
         "name": "Sports Fishing TV",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fishing_sports_fishing_tv.png",
         "group": "Sports",
@@ -1779,7 +1800,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/a_spor.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8"
+        "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_480p.m3u8"
       },
       {
         "name": "Abaza TV",
@@ -1787,6 +1808,13 @@
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "https://public.apsny.camera/tv_abaza_tv_to_site/index.m3u8"
+      },
+      {
+        "name": "ACE TV",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mixer_ace_tv.png",
+        "group": "Sports",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://amg00585-amg00585c10-sportstribal-emea-5519.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg00585-sportstribaltvfast-acetv-sportstribalemea/playlist.m3u8"
       },
       {
         "name": "Al Iraqia Sport",
@@ -1856,7 +1884,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/bicolorplus_premium.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8"
+        "url": "https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium3_abr/playlist.m3u8"
       },
       {
         "name": "CBN TV",
@@ -1919,7 +1947,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_2.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://191.97.14.162:8000/play/a016/index.m3u8"
+        "url": "http://45.188.229.33:8000/play/a1ay/index.m3u8"
       },
       {
         "name": "ESPN 3",
@@ -1933,21 +1961,21 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_4.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://181.78.49.113:9999/play/a07e/index.m3u8"
+        "url": "http://45.228.234.30:16000/play/a03i/index.m3u8"
       },
       {
         "name": "ESPN 5",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_5.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://181.78.49.113:9999/play/a07f/index.m3u8"
+        "url": "http://45.228.234.30:16000/play/a02o/index.m3u8"
       },
       {
         "name": "ESPN 6 HD",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_6_hd.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://s2.bufaloweb.com/bufalo8/index.m3u8"
+        "url": "http://45.228.234.30:16000/play/a00r/index.m3u8"
       },
       {
         "name": "espn 7",
@@ -1968,7 +1996,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_co.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://181.78.8.199:8000/play/a0b1/index.m3u8"
+        "url": "http://181.205.130.194:4000/play/a08n"
       },
       {
         "name": "ESPN Premium (Argentina) HD",
@@ -1982,7 +2010,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/espn_premium_chi.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://181.205.130.194:4000/play/a0fk"
+        "url": "http://186.33.40.97:8789/play/22"
       },
       {
         "name": "ESPN S2",
@@ -2116,13 +2144,6 @@
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "https://stream01.welocal.stream/stream/fhd-frankenplus_119/ngrp:stream_all/playlist.m3u8"
-      },
-      {
-        "name": "FUEL TV",
-        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fuel_tv.png",
-        "group": "Sports",
-        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://amg01074-fueltv-fueltvemeaen-sportstribal-n7krp.amagi.tv/ts-eu-w1-n2/playlist/amg01074-fueltv-fueltvemeaen-sportstribal/playlist.m3u8"
       },
       {
         "name": "FUTV",
@@ -2346,7 +2367,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/red_bull_tv.png",
         "group": "Sports",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://dms.redbull.tv/v5/destination/rbtv/linear-borb/personal_computer/http/id/en/playlist.m3u8"
+        "url": "https://3ea22335.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWdiX1JlZEJ1bGxUVl9ITFM/playlist.m3u8"
       },
       {
         "name": "RightNow TV",
@@ -2671,20 +2692,6 @@
         "group": "[LIVE] BDIX ♛",
         "source": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u",
         "url": "https://mprod-cdn.toffeelive.com/live/match-3/index.m3u8"
-      },
-      {
-        "name": "w_300,q_85/OyEz-ZgBEef-9-uVnhcx/posters/c3aef301-34bf-4e24-8e42-66ba4852b8cf.png\",[BD] EPL Channel 4",
-        "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/OyEz-ZgBEef-9-uVnhcx/posters/c3aef301-34bf-4e24-8e42-66ba4852b8cf.png",
-        "group": "[LIVE] BDIX ♛",
-        "source": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u",
-        "url": "https://mprod-cdn.toffeelive.com/live/match-4/index.m3u8"
-      },
-      {
-        "name": "w_300,q_85/6CHi_5gBEef-9-uV-Bx_/posters/490dfa71-1bba-4480-9252-3d33871a5993.png\",[BD] EPL Channel 5",
-        "logo": "https://assets-prod.services.toffeelive.com/f_png,w_300,q_85/6CHi_5gBEef-9-uV-Bx_/posters/490dfa71-1bba-4480-9252-3d33871a5993.png",
-        "group": "[LIVE] BDIX ♛",
-        "source": "https://raw.githubusercontent.com/abusaeeidx/Mrgify-BDIX-IPTV/main/playlist.m3u",
-        "url": "https://mprod-cdn.toffeelive.com/live/match-5/index.m3u8"
       },
       {
         "name": "w_300,q_85/py5j-JQBv9knK3AHxDTY/posters/ea3358b9-2bec-4615-a889-daa2e396c74c.webp\",[BD] Sony Ten Sports 1 HD",
@@ -3388,7 +3395,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/los_simpson.png",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://srv3.zcast.com.br/sim6al10/sim6al10/playlist.m3u8"
+        "url": "http://srv3.zcast.com.br/sim1al5/sim1al5/playlist.m3u8"
       },
       {
         "name": "Peppa Pig (Pluto TV)",
@@ -3517,6 +3524,13 @@
         "url": "http://rgkkw.live/live/1Aoen7elp5/IgMJ60tmAa/19741.ts"
       },
       {
+        "name": "Disney Channel East",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/disney_channel_east.png",
+        "group": "Kids",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://45.228.234.30:16000/play/a01u/index.m3u8"
+      },
+      {
         "name": "Nickelodeon",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/nickelodeon.png",
         "group": "Kids",
@@ -3619,7 +3633,14 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_classics.png",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8?ads.channel=6591&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=KIDS&ads.channel_name=CartoonTVClassics&ads.language=ENG&ads.user=0"
+        "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d5543c06-5122-49a7-9662-32187f48aa2c/manifest.m3u8"
+      },
+      {
+        "name": "Cartoon Network Latin",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoon_network.png",
+        "group": "Kids",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://45.228.234.30:16000/play/a006/index.m3u8"
       },
       {
         "name": "CARTOON-TV",
@@ -3657,6 +3678,13 @@
         "url": "https://d3bxvshzgfq6in.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8a0c583l9gryw/feed/samsung/streams/SUPERTOONS_EN/master.m3u8?token=737aa2c3f17862a448f403cd2ac2b5ef1a0c413e1cf080a13a19cea99119221f&ads.device_did=%7BPSID%7D&ads.device_dnt=%7BTARGETOPT%7D&ads.app_domain=%7BAPP_DOMAIN%7D&ads.app_name=%7BAPP_NAME%7D&ads.consent=%7BTC_STRING%7D&ads.ssai_vendor=SSSLIVE&ads.service_id=GBBD5100001HL"
       },
       {
+        "name": "Afarin Baxcha",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_afarin_baxcha.png",
+        "group": "Kids",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://5dcabf026b188.streamlock.net/afarinTV/livestream/playlist.m3u8"
+      },
+      {
         "name": "All Babies Channel",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/all_babies_channel.jpg",
         "group": "Kids",
@@ -3668,7 +3696,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/baby_shark_tv.png",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8"
+        "url": "https://c0c65b821b3542c3a4dca92702f59944.mediatailor.us-east-1.amazonaws.com/v1/master/04fd913bb278d8775298c26fdca9d9841f37601f/RakutenTV-eu_BabySharkTV/playlist.m3u8"
       },
       {
         "name": "Baby Time",
@@ -3710,7 +3738,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_duck_tv.png",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d6lk10bkdgfae.cloudfront.net/playlist.m3u8"
+        "url": "https://dash3.antik.sk/live/duck_tv/index.m3u8"
       },
       {
         "name": "ducktv plus",
@@ -3769,11 +3797,18 @@
         "url": "http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca6748a37b88b269472dad9livestitch/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=978&deviceId=5ca6748a37b88b269472dad9&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&profilesFromStream=true"
       },
       {
+        "name": "Peques TV",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/peques_tv.png",
+        "group": "Kids",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://live-evg7.tv360.bitel.com.pe/bitel/pequestv/playlist.m3u8"
+      },
+      {
         "name": "Plim Plim",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/plim_plim.png",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://200.115.120.1:8000/play/ca091/index.m3u8"
+        "url": "http://45.70.168.162:1503/play/a02a/index.m3u8"
       },
       {
         "name": "Polsat JimJam",
@@ -3858,6 +3893,13 @@
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8"
+      },
+      {
+        "name": "Cartoonito Latin America",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cartoonito.png",
+        "group": "Kids",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://45.228.234.30:16000/play/a00h/index.m3u8"
       },
       {
         "name": "Discovery Kids Latin America",
@@ -4018,7 +4060,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_lego_channel.svg",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://dltiqboxjw21d.cloudfront.net/index.m3u8"
+        "url": "https://dh18i7whff86v.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-pslwq5nud9zg9/index.m3u8"
       },
       {
         "name": "Toonami Aftermath East",
@@ -4088,7 +4130,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_pet_collective.png",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://the-pet-collective-international-es.samsung.wurl.tv/playlist.m3u8"
+        "url": "https://the-pet-collective-international-se.samsung.wurl.tv/playlist.m3u8"
       },
       {
         "name": "The Pet Collective International",
@@ -4375,7 +4417,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tooncast_southamerica.png",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://190.61.42.218:9000/play/a06i/index.m3u8"
+        "url": "http://45.228.234.30:16000/play/a019/index.m3u8"
       },
       {
         "name": "Turbo TV",
@@ -4399,13 +4441,6 @@
         "url": "https://fastly.live.brightcove.com/6369851620112/us-east-1/15364602001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoicGZncmlmLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiMTUzNjQ2MDIwMDEiLCJlaG4iOiJmYXN0bHkubGl2ZS5icmlnaHRjb3ZlLmNvbSIsImlzcyI6ImJsaXZlLXBsYXliYWNrLXNvdXJjZS1hcGkiLCJzdWIiOiJwYXRobWFwdG9rZW4iLCJhdWQiOlsiMTUzNjQ2MDIwMDEiXSwianRpIjoiNjM2OTg1MTYyMDExMiJ9.zRE6fD9JwdbNLUIK5zgvlTAvXCQ3HeeE5p0yH0Pd3-Q/playlist-hls.m3u8"
       },
       {
-        "name": "Visión TV",
-        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/visión_tv.png",
-        "group": "Kids",
-        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://cdn.streamhispanatv.net:3076/live/visiontvlive.m3u8"
-      },
-      {
         "name": "Xtrema Cartoons",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/xtrema_cartoons.png",
         "group": "Kids",
@@ -4417,7 +4452,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/zarok_tv.png",
         "group": "Kids",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://zindikurmanci.zaroktv.com.tr/hls/stream.m3u8"
+        "url": "https://zindikurmanci.zaroktv.com.tr/hls/0/stream.m3u8"
       },
       {
         "name": "Zarok TV Sorani",
@@ -5294,6 +5329,13 @@
         "url": "http://68.183.41.209:8080/live/5d9a537c64b9c/index.m3u8"
       },
       {
+        "name": "Iqraa TV Arabic",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/iqraa_tv.png",
+        "group": "Religious",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8"
+      },
+      {
         "name": "Islam TV",
         "logo": "https://web.aynaott.com/storage/019dd92f-107c-7056-9e79-e5233f6e51d9/uploads/images/2026-07-15/images_bf2a332556cb4c5da9861e7b981aac1d_playmist_islam.jpg",
         "group": "Religious",
@@ -5313,6 +5355,13 @@
         "group": "Religious",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "https://sendlive.online/hls/mmtv.m3u8"
+      },
+      {
+        "name": "Rasoulallah TV",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/rasoulallah_tv.png",
+        "group": "Religious",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://avr.host247.net/live/rasoulallahtv/playlist.m3u8"
       },
       {
         "name": "Safeer TV",
@@ -5477,7 +5526,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/stingray_remember_the_80s.png",
         "group": "Music",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8"
+        "url": "https://d39g1vxj2ef6in.cloudfront.net/v1/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod-rakuten-stitched/68cc5f97-cf6c-4ff7-9125-f56f272dbcb6/1.m3u8"
       },
       {
         "name": "Blues TV",
@@ -5592,13 +5641,6 @@
         "url": "https://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5f1aadf373bed3000794d1d7/master.m3u8?advertisingId=&appName=web&appStoreUrl=&appVersion=DNT&app_name=&architecture=&buildVersion=&deviceDNT=0&deviceId=5f1aadf373bed3000794d1d7&deviceLat=41.1167&deviceLon=1.2500&deviceMake=web&deviceModel=web&deviceType=web&deviceVersion=DNT&includeExtendedEvents=false&marketingRegion=ES&serverSideAds=false&sid=300&terminate=false&userId="
       },
       {
-        "name": "Music Information Channel",
-        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/music_information_channel.png",
-        "group": "Music",
-        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://mic.siar.us/mic/live/mic.m3u8"
-      },
-      {
         "name": "Music Reload",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/frankensteins_army_2013.jpg",
         "group": "Music",
@@ -5632,6 +5674,13 @@
         "group": "Music",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "http://live.stream.cdn.pamirtv.com/ptv/d0dbe915091d400bd8ee7f27f0791303.sdp/index.m3u8"
+      },
+      {
+        "name": "Play TV",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/play_tv.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://connectiktv.ddns.net:5000/playtv/@playtv/playlist.m3u8"
       },
       {
         "name": "Popstar! TV",
@@ -6082,6 +6131,13 @@
         "url": "https://streamtv.onliv3.online:1936/karibtv/karibtv/playlist.m3u8"
       },
       {
+        "name": "Union TV",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/union_tv.png",
+        "group": "Music",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://tigocloud.desdeparaguay.net/800tv/800tv/playlist.m3u8"
+      },
+      {
         "name": "Urban Mix",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/urban_mix.png",
         "group": "Music",
@@ -6114,7 +6170,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_vevo_pop.png",
         "group": "Music",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://amg00056-amg00056c10-rakuten-es-3242.playouts.now.amagi.tv/playlist.m3u8"
+        "url": "https://amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8"
       },
       {
         "name": "Video Tour Channel",
@@ -6317,7 +6373,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_international.png",
         "group": "Music",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://kino-1.catcast.tv/content/37742/index.m3u8"
+        "url": "https://kino-1.catcast.tv/content/37745/index.m3u8"
       },
       {
         "name": "Музыка Кино International",
@@ -6366,7 +6422,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/company_tv.png",
         "group": "Music",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/master.m3u8"
+        "url": "https://5929b138b139d.streamlock.net/CompanyTV/smil:CompanyTV.smil/chunklist.m3u8"
       },
       {
         "name": "Radio Norba TV",
@@ -6961,7 +7017,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/power_trk_akustik.png",
         "group": "Music",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://listen.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8"
+        "url": "https://livetv.powerapp.com.tr/pturkakustik/akustik.smil/playlist.m3u8"
       },
       {
         "name": "Power Türk Taptaze",
@@ -7010,7 +7066,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/number_1_dance.png",
         "group": "Music",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e2aa8acf44_1/playlist.m3u8"
+        "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e2aa89e721.smil/chunklist.m3u8"
       },
       {
         "name": "Number 1 Ask",
@@ -7404,7 +7460,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/star_plus_hd.png",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8"
+        "url": "http://38.96.178.205/STARPLUS/index.m3u8"
       },
       {
         "name": "Colors HD",
@@ -7544,7 +7600,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_himachal_pradesh.png",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8"
+        "url": "https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/afd2e335b0ba40eb9bdf1096118c6ede/index.m3u8?"
       },
       {
         "name": "DD Madhya Pradesh",
@@ -7691,7 +7747,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tlc.png",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8"
+        "url": "http://88.212.7.14/live/tlc_hungary/index.m3u8"
       },
       {
         "name": "Zee TV",
@@ -7901,14 +7957,14 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mov_nh_bollyflix.png",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/d47d1910-8862-4b83-a8a6-00ac11307859/0.m3u8"
+        "url": "https://cc-r5hupcym5oehh.akamaized.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-r5hupcym5oehh/ece6e311-8eb0-4fdf-8378-d337cba07ec2/0.m3u8"
       },
       {
         "name": "PITAARA MOVIES",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mov_pitaara_movies.webp",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8"
+        "url": "https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8?"
       },
       {
         "name": "Pocket Films",
@@ -8272,7 +8328,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnbc_tv18.png",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8"
+        "url": "https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/master.m3u8"
       },
       {
         "name": "DD News",
@@ -8391,7 +8447,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cnn_international.png",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8"
+        "url": "https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/index.m3u8"
       },
       {
         "name": "CVR English",
@@ -8471,6 +8527,13 @@
         "url": "https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8"
       },
       {
+        "name": "India Daily Live",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/india_daily_live.png",
+        "group": "India",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://indiadaily.ottlive.co.in/indiadailylive/index.m3u8"
+      },
+      {
         "name": "India News",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_india_news.png",
         "group": "India",
@@ -8520,6 +8583,13 @@
         "url": "https://streams.tangotv.in/MHONE/ORIGIN/index.m3u8"
       },
       {
+        "name": "MKN News",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mkn_news.png",
+        "group": "India",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://5dd3981940faa.streamlock.net/mknnews/mknnews/playlist.m3u8"
+      },
+      {
         "name": "MNS News",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mns_news.png",
         "group": "India",
@@ -8552,7 +8622,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ndtv_mp.png",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://vg-ndtvlive.akamaized.net/ptnr-yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/vglive-sk-860950/main.m3u8"
+        "url": "https://ndtvregional.akamaized.net/hls/live/2102726-b/ndtvmpcg/master_1.m3u8"
       },
       {
         "name": "NDTV Profit",
@@ -8664,7 +8734,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/swaraj_express_smbc.png",
         "group": "India",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8"
+        "url": "https://d1msejlow1t3l4.cloudfront.net/fta/swarajexpresssmbc/playlist.m3u8?ads.channel=6435&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=NEWS&ads.channel_name=SwarajExpressSMBC&ads.language=HIN&ads.user=0"
       },
       {
         "name": "Times Of India",
@@ -9030,7 +9100,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/in_ak_bangla_24x7.png",
         "group": "Bangla News",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://banglajagotv.livebox.co.in:80/banglajagohls/24x7.m3u8"
+        "url": "http://banglajagotv.livebox.co.in/banglajagohls/24x7.m3u8"
       },
       {
         "name": "KTV Bangla",
@@ -9158,14 +9228,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/global_news.png",
         "group": "International News",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://live.corusdigitaldev.com/groupd/live/49a91e7f-1023-430f-8d66-561055f3d0f7/live.isml/master.m3u8"
-      },
-      {
-        "name": "HLN",
-        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hln.png",
-        "group": "International News",
-        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://23.237.104.106:8080/USA_HLN/index.m3u8"
+        "url": "https://live.corusdigitaldev.com/groupb/live/3062d0e3-ed4c-4f47-8482-95648250f4b8/live.isml/.m3u8"
       },
       {
         "name": "ABC News in 90 Seconds",
@@ -9431,7 +9494,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/newsmax_tv.png",
         "group": "International News",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8"
+        "url": "http://nmxlive.akamaized.net/hls/live/529965/Live_1/index.m3u8"
       },
       {
         "name": "OAN",
@@ -9608,7 +9671,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dunya_news.png",
         "group": "Pakistan",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://imob.dunyanews.tv/live/_definst_/dunyalive_1/FluxusTV.m3u8"
+        "url": "http://imob.dunyanews.tv/live/_definst_/dunyalive_1/FluxusTV.m3u8?%40amarnettv.live="
       },
       {
         "name": "GNN",
@@ -9695,6 +9758,13 @@
         "group": "Movies",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8"
+      },
+      {
+        "name": "Cinemax East",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cinemax_east.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://45.228.234.30:16000/play/a027/index.m3u8"
       },
       {
         "name": "Cinemax MoreMax",
@@ -9806,7 +9876,7 @@
         "logo": "https://www.parsatv.com/index_files/channels/dovechannel.png",
         "group": "Movies",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://linear-896.frequency.stream/dist/xumo/896/hls/master/playlist.m3u8"
+        "url": "https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8"
       },
       {
         "name": "EPIX TV",
@@ -9883,7 +9953,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/best_thriller_tv.png",
         "group": "Movies",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ce168a85-c8d4-41d6-a597-cc8fd7baddd9/manifest.m3u8"
+        "url": "https://streams2.sofast.tv/ptnr-yupptv/title-BEST_THRILLER_YUPPTV/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/ce168a85-c8d4-41d6-a597-cc8fd7baddd9/manifest.m3u8"
       },
       {
         "name": "Movies Action",
@@ -9905,13 +9975,6 @@
         "group": "Movies",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "https://streams.sofast.tv/ptnr-yupptv/title-BANG-BANG-TV-ENG_yupptv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/6a98fce2-bf4c-4bfb-91f4-c43851bb3801/manifest.m3u8"
-      },
-      {
-        "name": "American Horrors",
-        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/american_horrors.png",
-        "group": "Movies",
-        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://107.167.7.162:8081/playlist/amhor/playlist.m3u8"
       },
       {
         "name": "Cinevault Murder and Mayhem",
@@ -9988,7 +10051,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png",
         "group": "Movies",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/chunklist.m3u8"
+        "url": "https://2-fss-2.streamhoster.com/pl_138/201660-1270634-1/playlist.m3u8"
       },
       {
         "name": "Cinevault 80s",
@@ -10026,6 +10089,13 @@
         "url": "https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5056383-20ac-488f-b299-6577f66881ff/manifest.m3u8?ads.channel=6594&ads.content_custom_1_param=FAST&ads.user=2&ads.content_custom_3_param=YuppFastIndia&ads.network_name=yuppfast&ads.app_store_url=&ads.app_bundle=&ads.content_livestream=1&ads.content_genre=MOVIES&ads.channel_name=DriveInMovieChannel&ads.language=ENG&ads.user=0"
       },
       {
+        "name": "GREAT! Romance",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://amg01753-narrativeentert-greatchristmas-samsunguk-8atls.amagi.tv/ts-eu-w1-n2/playlist/amg01753-narrativeentert-greatchristmas-samsunguk/playlist.m3u8"
+      },
+      {
         "name": "MyTime Movie Network",
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mytime_movie_network.png",
         "group": "Movies",
@@ -10045,6 +10115,13 @@
         "group": "Movies",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8"
+      },
+      {
+        "name": "Movie Dome Family",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/movies.png",
+        "group": "Movies",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00771-kochfilmsgerman-moviedomefamily-tcl/playlist.m3u8"
       },
       {
         "name": "Sparkle Movies",
@@ -10121,7 +10198,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/yta_tv.png",
         "group": "Movies",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://yta.unitedteleports.tv/hls/YTA-SCTE35.m3u8"
+        "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16767"
       },
       {
         "name": "WWON TV",
@@ -10233,7 +10310,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ajyal_tv.jpg",
         "group": "Movies",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "http://htvmada.mada.ps:8888/ajyal/index.m3u8"
+        "url": "http://htvajyal.mada.ps:8888/ajyal/index.m3u8"
       },
       {
         "name": "Vivacom Arena",
@@ -10397,13 +10474,6 @@
         "group": "Educational",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8"
-      },
-      {
-        "name": "Popular Science",
-        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/popular_science.png",
-        "group": "Educational",
-        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://amg13231-actve-amg13231c5-sportstribal-emea-1269.playouts.now.amagi.tv/playlist/amg13231-actvefast-powder-sportstribalemea/playlist.m3u8"
       },
       {
         "name": "REAL WILD",
@@ -10627,7 +10697,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/law_and_crime.png",
         "group": "Educational",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://a-cdn.klowdtv.com/live3/law_720p/chunks.m3u8"
+        "url": "https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8"
       },
       {
         "name": "True Crime UK",
@@ -10676,7 +10746,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/choppertown.png",
         "group": "Educational",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://7d8dc76d676946ec8d372d4ed7b22333.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-11-CHOPPERTOWN-SPORTSTRIBAL/mt/sportstribaltv/11/hls/master/playlist.m3u8"
+        "url": "https://linear-11.frequency.stream/dist/glewedtv/11/hls/master/playlist.m3u8"
       },
       {
         "name": "Delta Evros",
@@ -10895,7 +10965,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/court_tv.png",
         "group": "International",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d2fm99ft1zcnjm.cloudfront.net/playlist/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8"
+        "url": "https://amg01438-ewscrippscompan-courttv-tablo-nbcc7.amagi.tv/playlist/amg01438-ewscrippscompan-courttv-tablo/playlist.m3u8"
       },
       {
         "name": "Court TV",
@@ -10972,7 +11042,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/en_brat_tv.png",
         "group": "International",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d14l10e3k15i6k.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-8qhn23nsa9o2l/Brat_TV.m3u8"
+        "url": "https://brat-samsung-us.amagi.tv/playlist.m3u8"
       },
       {
         "name": "Canal 33 Madrid",
@@ -11115,6 +11185,13 @@
         "url": "https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8"
       },
       {
+        "name": "Kawanua TV",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/kawanua_tv.png",
+        "group": "International",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8"
+      },
+      {
         "name": "Key TV Florida",
         "logo": "https://www.parsatv.com/index_files/channels/keytvflorida.png",
         "group": "International",
@@ -11196,7 +11273,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/outdoor_america.png",
         "group": "International",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d1e354daam8g5r.cloudfront.net/playlist.m3u8"
+        "url": "https://linear-600.frequency.stream/dist/xumo/600/hls/master/playlist.m3u8"
       },
       {
         "name": "Outdoor Channel",
@@ -11231,7 +11308,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/powernation_tv.png",
         "group": "International",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991291"
+        "url": "http://cfd-v4-service-channel-stitcher-use1-1.prd.pluto.tv/stitch/hls/channel/63b48016d9dd51000828fa37livestitch/master.m3u8?appName=web&appVersion=unknown&clientTime=0&deviceDNT=0&deviceId=6c2b6275-30d3-11ef-9cf5-e9ddff8ff496&deviceMake=Chrome&deviceModel=web&deviceType=web&deviceVersion=unknown&includeExtendedEvents=false&serverSideAds=false&sid=534f5abf-183b-4b07-88d8-ba60af3de510&profilesFromStream=true"
       },
       {
         "name": "Pursuit Channel",
@@ -11357,7 +11434,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/unidentified.jpg",
         "group": "International",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://d3ify425qsio2d.cloudfront.net/playlist.m3u8"
+        "url": "https://d3ify425qsio2d.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/Unidentified-prod/playlist.m3u8"
       },
       {
         "name": "WaterBear",
@@ -11392,7 +11469,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/wonder.jpg",
         "group": "International",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://lds-wonder-plex.amagi.tv/playlist.m3u8"
+        "url": "https://lds-wonder-samsungau.amagi.tv/playlist.m3u8"
       },
       {
         "name": "World War TV",
@@ -11423,13 +11500,6 @@
         "group": "Travel",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "https://ay-obiram.emonsa4.workers.dev/travel-channel.m3u8"
-      },
-      {
-        "name": "Travelxp",
-        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/travelxp.png",
-        "group": "Travel",
-        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://travelxp-travelxp-1-au.samsung.wurl.tv/playlist.m3u8"
       },
       {
         "name": "Travel XP Europe",
@@ -11520,7 +11590,7 @@
         "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/fun_roads_tv.png",
         "group": "Travel",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
-        "url": "https://a-cdn.klowdtv.com/live3/funroads_720p/playlist.m3u8"
+        "url": "https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=978"
       },
       {
         "name": "Nautical Channel",
@@ -11563,6 +11633,13 @@
         "group": "Travel",
         "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
         "url": "https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8"
+      },
+      {
+        "name": "Great British Menu",
+        "logo": "https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/great_british_menu.png",
+        "group": "Travel",
+        "source": "https://raw.githubusercontent.com/time2shine/Rokon-IPTV/main/playlist.m3u",
+        "url": "https://all3media-great-british-menu-1-gb.rakuten.wurl.tv/playlist.m3u8"
       },
       {
         "name": "Come Dine With Me",
