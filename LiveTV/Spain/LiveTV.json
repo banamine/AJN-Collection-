@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27 10:55:30",
+  "date": "2026-12-27 20:44:51",
   "channels": {
     "General": [
       {
@@ -22766,13 +22766,6 @@
         "group": "News",
         "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
         "url": "http://amaru.dyndns.org:8870/1.m3u8"
-      },
-      {
-        "name": "RT en Espanol (1080p)",
-        "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/960px-Russia-today-logo.svg.png",
-        "group": "News",
-        "source": "https://iptv-org.github.io/iptv/countries/es.m3u",
-        "url": "http://168.196.127.137:6001/play/a0a9/index.m3u8"
       }
     ],
     "Lifestyle;Relax": [
