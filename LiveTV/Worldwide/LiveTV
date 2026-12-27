@@ -180,6 +180,12 @@
     "img": "https://i.imgur.com/qiVfsfB.png"
   },
   {
+    "name": "CBTV Play",
+    "type": "Variedades",
+    "url": "https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8",
+    "img": "https://i.postimg.cc/htgntm8L/cbtv-play.jpg"
+  },
+  {
     "name": "Clouding TV",
     "type": "Variedades",
     "url": "https://video04.logicahost.com.br/cloudingtv/cloudingtv/playlist.m3u8",
@@ -324,6 +330,12 @@
     "img": "https://i.postimg.cc/76cC5fk1/lucas-tv-logo.jpg"
   },
   {
+    "name": "NBX TV",
+    "type": "Variedades",
+    "url": "https://stmv7.voxtvhd.com.br/nbxtv/nbxtv/playlist.m3u8",
+    "img": "https://i.postimg.cc/YSLSDYj8/nbx-tv.jpg"
+  },
+  {
     "name": "Nova Era TV",
     "type": "Variedades",
     "url": "http://wz3.dnip.com.br:1935/novaeratv/novaeratv.sdp/live.m3u8",
@@ -456,6 +468,12 @@
     "img": "https://i.imgur.com/ZJgD38F.png"
   },
   {
+    "name": "Rede Vivax TV",
+    "type": "Variedades",
+    "url": "https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8",
+    "img": "https://i.postimg.cc/MGcsm3ng/vivax-tv.png"
+  },
+  {
     "name": "RedeTV! Parana",
     "type": "Variedades",
     "url": "https://tv01.zas.media:1936/redetvparana/redetvparana/playlist.m3u8",
@@ -478,12 +496,6 @@
     "type": "Variedades",
     "url": "https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8",
     "img": "https://i.postimg.cc/SNPGQ7jC/rs-tv.png"
-  },
-  {
-    "name": "SBT Interior",
-    "type": "Variedades",
-    "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
-    "img": "https://i.imgur.com/IkZfa4j.png"
   },
   {
     "name": "SBT Nacional",
@@ -580,6 +592,12 @@
     "type": "Variedades",
     "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
     "img": "https://i.imgur.com/noqGfuy.png"
+  },
+  {
+    "name": "TV Brasil Sinop",
+    "type": "Variedades",
+    "url": "https://stmv7.voxtvhd.com.br/tvbrasilsinop/tvbrasilsinop/playlist.m3u8",
+    "img": "https://i.postimg.cc/VvJSKWZ2/1002663005-logo-2.jpg"
   },
   {
     "name": "TV BRICS Portuguese",

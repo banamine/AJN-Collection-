@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27 20:32:57",
+  "date": "2026-12-28 01:50:23",
   "channels": {
     "TV Aberta": [
       {
@@ -215,6 +215,13 @@
         "url": "https://5b33b873179a2.streamlock.net:1443/catve2/catve2/playlist.m3u8"
       },
       {
+        "name": "CBTV Play",
+        "logo": "https://i.postimg.cc/htgntm8L/cbtv-play.jpg",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://stmv2.samcast.com.br/carla7379/carla7379/playlist.m3u8"
+      },
+      {
         "name": "Clouding TV",
         "logo": "https://i.postimg.cc/x1wPhzpF/clouding_tv_2.jpg",
         "group": "Variedades",
@@ -383,6 +390,13 @@
         "url": "https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8"
       },
       {
+        "name": "NBX TV",
+        "logo": "https://i.postimg.cc/YSLSDYj8/nbx-tv.jpg",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://stmv7.voxtvhd.com.br/nbxtv/nbxtv/playlist.m3u8"
+      },
+      {
         "name": "Nova Era TV",
         "logo": "https://i.imgur.com/IK3F9Uq.png",
         "group": "Variedades",
@@ -537,6 +551,13 @@
         "url": "http://170.83.16.50/REDE_TV/index.m3u8"
       },
       {
+        "name": "Rede Vivax TV",
+        "logo": "https://i.postimg.cc/MGcsm3ng/vivax-tv.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://stmv2.samcast.com.br/marcus8647/marcus8647/playlist.m3u8"
+      },
+      {
         "name": "RedeTV! Parana",
         "logo": "https://i.imgur.com/D8R0Af4.png",
         "group": "Variedades",
@@ -563,13 +584,6 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8"
-      },
-      {
-        "name": "SBT Interior",
-        "logo": "https://i.imgur.com/IkZfa4j.png",
-        "group": "Variedades",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8"
       },
       {
         "name": "SBT Nacional",
@@ -682,6 +696,13 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8"
+      },
+      {
+        "name": "TV Brasil Sinop",
+        "logo": "https://i.postimg.cc/VvJSKWZ2/1002663005-logo-2.jpg",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://stmv7.voxtvhd.com.br/tvbrasilsinop/tvbrasilsinop/playlist.m3u8"
       },
       {
         "name": "TV BRICS Portuguese",
