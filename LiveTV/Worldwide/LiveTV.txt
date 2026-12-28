@@ -246,11 +246,6 @@ URL: http://170.83.16.50/SONY_MOVIES/index.m3u8
 Logo: https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Sony_Movies_Logo.svg/500px-Sony_Movies_Logo.svg.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
-Name: Telecine Action
-URL: http://46.151.196.223:14326
-Logo: https://i.imgur.com/BHYWG0h.png
-Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
---------------------------------------------------
 Name: Telecine Cult
 URL: http://45.185.15.154:9080/stream/64/index.m3u8
 Logo: https://i.imgur.com/6GuHXnr.png
@@ -1190,6 +1185,11 @@ URL: http://186.219.52.187/seculo21/index.m3u8
 Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
+Name: Rede Super TV
+URL: https://tv02.zas.media:1936/redesuper/redesuper/chunklist_w232136848.m3u8
+Logo: https://i.postimg.cc/KzBqPDvc/rede-supertv.jpg
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
 Name: Rede Vida
 URL: http://46.151.196.223:14244
 Logo: https://i.imgur.com/mP1qfp2.png
@@ -1736,6 +1736,11 @@ URL: https://video04.logicahost.com.br/tvaracati/tvaracati/chunklist_w1923731983
 Logo: https://i.postimg.cc/90ZKy7ky/tv_aracati.jpg
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
+Name: TV Arapuan
+URL: https://5b7f3c45ab7c2.streamlock.net/arapuan/ngrp:arapuan_all/playlist.m3u8
+Logo: https://i.imgur.com/3395A2h.png
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
 Name: TV Astral
 URL: https://isaocorp.cloudecast.com/astraltv/index.m3u8
 Logo: https://i.postimg.cc/6q74Y2BB/astral-tv.jpg
@@ -1754,6 +1759,11 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Brasil Angola
 URL: https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8
 Logo: https://i.postimg.cc/BvSXPFDQ/tvbraasil-angola.jpg
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
+Name: TV Brasil Oeste
+URL: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
+Logo: https://i.imgur.com/noqGfuy.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: TV Brasil Sinop
@@ -1864,6 +1874,11 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Globo Sao Paulo
 URL: https://cdn-6.nxplay.com.br/GLOBO_SP_TK/index.m3u8
 Logo: https://i.imgur.com/OoSUg78.png
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
+Name: TV Guara
+URL: https://video02.logicahost.com.br/tvguara23/tvguara23/playlist.m3u8
+Logo: https://i.imgur.com/8PErNBT.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: TV Guarapari
