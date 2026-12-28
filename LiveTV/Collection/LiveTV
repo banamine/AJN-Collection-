@@ -822,12 +822,6 @@
     "img": "https://picserve.netplus.ch/channels/bbc4cbeebies.png"
   },
   {
-    "name": "itv1 HD",
-    "type": "generalist",
-    "url": "http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8",
-    "img": "https://picserve.netplus.ch/channels/itv.png"
-  },
-  {
     "name": "itv2 HD",
     "type": "generalist",
     "url": "https://viamotionhsi.netplus.ch/live/eds/itv2/browser-HLS8/itv2.m3u8",
@@ -1612,6 +1606,12 @@
     "type": "movie",
     "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8",
     "img": "https://admin.senderinfo.de/images/bMfVs6.png"
+  },
+  {
+    "name": "CINÉ+ classic",
+    "type": "movie",
+    "url": "https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027",
+    "img": "https://admin.senderinfo.de/images/ydPg5a.png"
   },
   {
     "name": "FILM4",

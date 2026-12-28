@@ -502,11 +502,6 @@ URL: https://viamotionhsi.netplus.ch/live/eds/bbc4cbeebies/browser-HLS8/bbc4cbee
 Logo: https://picserve.netplus.ch/channels/bbc4cbeebies.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
-Name: itv1 HD
-URL: http://edge01.cdn.omxx.net/live/en/uk/unit/itv_1_hd/index.m3u8
-Logo: https://picserve.netplus.ch/channels/itv.png
-Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
---------------------------------------------------
 Name: itv2 HD
 URL: https://viamotionhsi.netplus.ch/live/eds/itv2/browser-HLS8/itv2.m3u8
 Logo: https://picserve.netplus.ch/channels/itv2.png
@@ -1178,6 +1173,11 @@ Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/m
 Name: Comedy Central
 URL: https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central_en/live.livx/playlist.m3u8
 Logo: https://admin.senderinfo.de/images/bMfVs6.png
+Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
+--------------------------------------------------
+Name: CINÉ+ classic
+URL: https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
+Logo: https://admin.senderinfo.de/images/ydPg5a.png
 Source: https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u
 --------------------------------------------------
 Name: FILM4
