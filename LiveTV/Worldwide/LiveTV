@@ -498,6 +498,12 @@
     "img": "https://i.postimg.cc/SNPGQ7jC/rs-tv.png"
   },
   {
+    "name": "SBT Interior",
+    "type": "Variedades",
+    "url": "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
+    "img": "https://i.imgur.com/IkZfa4j.png"
+  },
+  {
     "name": "SBT Nacional",
     "type": "Variedades",
     "url": "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
@@ -586,12 +592,6 @@
     "type": "Variedades",
     "url": "https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8",
     "img": "https://i.postimg.cc/BvSXPFDQ/tvbraasil-angola.jpg"
-  },
-  {
-    "name": "TV Brasil Oeste",
-    "type": "Variedades",
-    "url": "https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8",
-    "img": "https://i.imgur.com/noqGfuy.png"
   },
   {
     "name": "TV Brasil Sinop",
@@ -1072,12 +1072,6 @@
     "type": "Infantil",
     "url": "https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o",
     "img": "https://i.postimg.cc/WbMWR38h/fox-kids-network.jpg"
-  },
-  {
-    "name": "Hallo Anime",
-    "type": "Infantil",
-    "url": "https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ",
-    "img": "https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png"
   },
   {
     "name": "Ministério Infantil TV",

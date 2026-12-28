@@ -315,11 +315,6 @@ URL: https://stmv2.srvif.com/emlsilva/emlsilva/playlist.m3u8?hls_ctx=h517o66o
 Logo: https://i.postimg.cc/WbMWR38h/fox-kids-network.jpg
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
-Name: Hallo Anime
-URL: https://eitvplay.appmembers.com.br/event120/index.m3u8?token=jzFQQe9OVYP1ycd5Cqe0Av7tzx6QRtgJ
-Logo: https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png
-Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
---------------------------------------------------
 Name: Ministério Infantil TV
 URL: https://stmv4.voxtvhd.com.br/1990/1990/playlist.m3u8
 Logo: https://i.postimg.cc/GtrgvgjN/ministerio_infantil.jpg
@@ -1681,6 +1676,11 @@ URL: https://video07.logicahost.com.br/rstv1/rstv1/playlist.m3u8
 Logo: https://i.postimg.cc/SNPGQ7jC/rs-tv.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
+Name: SBT Interior
+URL: https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8
+Logo: https://i.imgur.com/IkZfa4j.png
+Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
+--------------------------------------------------
 Name: SBT Nacional
 URL: https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8
 Logo: https://i.imgur.com/tc1ALuu.png
@@ -1754,11 +1754,6 @@ Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/
 Name: TV Brasil Angola
 URL: https://video10.logicahost.com.br/tvbrasilangola/tvbrasilangola/playlist.m3u8
 Logo: https://i.postimg.cc/BvSXPFDQ/tvbraasil-angola.jpg
-Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
---------------------------------------------------
-Name: TV Brasil Oeste
-URL: https://5ad482a77183d.streamlock.net/operacaotbomt.com/operacaotbomt.com/playlist.m3u8
-Logo: https://i.imgur.com/noqGfuy.png
 Source: https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u
 --------------------------------------------------
 Name: TV Brasil Sinop
