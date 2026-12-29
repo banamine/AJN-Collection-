@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 23:47:00",
+  "date": "2026-12-29 10:39:25",
   "channels": {
     "news": [
       {
@@ -1601,13 +1601,6 @@
         "group": "regional",
         "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
         "url": "https://vosgestv.live-kd.com/live/vosgestv/vosgestv/playlist.m3u8"
-      },
-      {
-        "name": "MATELE HD",
-        "logo": "https://matele.tv/wp-content/uploads/2022/04/LOGO-MATELE-2021-HD-200DPI-FOND-277x156.png",
-        "group": "regional",
-        "source": "https://raw.githubusercontent.com/iptv-ch/iptv-ch.github.io/refs/heads/master/webtv.m3u",
-        "url": "https://5dd226f8f01e8.streamlock.net/via-matele-live/matelelive_1080/chunklist.m3u8"
       },
       {
         "name": "Reggio TV HD",
