@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 23:51:22",
+  "date": "2026-12-29 10:54:25",
   "channels": {
     "Entertainment": [
       {
@@ -2688,6 +2688,13 @@
         "group": "Religious",
         "source": "https://iptv-org.github.io/iptv/countries/it.m3u",
         "url": "https://media2021.rtvweb.com/giovannipaolotv/web/playlist.m3u8"
+      },
+      {
+        "name": "Imam Hussein TV3 English (1080p)",
+        "logo": "https://i.imgur.com/emQRHQZ.png",
+        "group": "Religious",
+        "source": "https://iptv-org.github.io/iptv/countries/it.m3u",
+        "url": "http://en.imamhossaintv.com/live/ih3.m3u8"
       },
       {
         "name": "Maria Vision Italia (1080p)",
