@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29 00:04:55",
+  "date": "2026-12-29 11:23:56",
   "channels": {
     "TV Aberta": [
       {
@@ -115,6 +115,13 @@
         "group": "Variedades",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "https://video01.brascast.com/bdctv/bdctv/playlist.m3u8"
+      },
+      {
+        "name": "Boas Novas",
+        "logo": "https://i.imgur.com/ZqhizdP.png",
+        "group": "Variedades",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-9375/LVW9375_6i0wPBCHYc/playlist.m3u8"
       },
       {
         "name": "BRKS TV",
@@ -1006,13 +1013,6 @@
         "url": "https://stmv8.samcast.com.br/raimundoanselmolimamororo1908/raimundoanselmolimamororo1908/playlist.m3u8"
       },
       {
-        "name": "TV Sonata",
-        "logo": "https://i.postimg.cc/bNK96RZH/tvsonata.png",
-        "group": "Variedades",
-        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
-        "url": "https://video04.logicahost.com.br/isonata/isonata/chunklist_w910221052.m3u8"
-      },
-      {
         "name": "TV São Gabriel",
         "logo": "https://i.postimg.cc/s2wN6x62/tv-sao-gabriel.jpg",
         "group": "Variedades",
@@ -1218,6 +1218,13 @@
         "url": "http://170.83.16.50/SONY_MOVIES/index.m3u8"
       },
       {
+        "name": "Telecine Action",
+        "logo": "https://i.imgur.com/BHYWG0h.png",
+        "group": "Filmes",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "http://46.151.196.223:14326"
+      },
+      {
         "name": "Telecine Cult",
         "logo": "https://i.imgur.com/6GuHXnr.png",
         "group": "Filmes",
@@ -1371,6 +1378,13 @@
         "group": "Notícias",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "http://170.83.16.50/BAND_NEWS/index.m3u8"
+      },
+      {
+        "name": "BM&C News",
+        "logo": "https://i.imgur.com/pOUY2Uz.png",
+        "group": "Notícias",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8"
       },
       {
         "name": "Canal 38",
@@ -1627,6 +1641,13 @@
         "group": "Entretenimento",
         "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
         "url": "http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8"
+      },
+      {
+        "name": "TV Zoom",
+        "logo": "https://i.imgur.com/jCGrjf5.png",
+        "group": "Entretenimento",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8"
       },
       {
         "name": "TV+Pet",
@@ -2089,6 +2110,15 @@
         "url": "https://live.wayone.cloud/waytv/waytv1/playlist.m3u8"
       }
     ],
+    "Clássico": [
+      {
+        "name": "TV Sonata",
+        "logo": "https://tvsonata.com.br/storage/690/config/YIpr9GvubiZ14KntfgXqTob4kMpue1cFo2R5h91h.png",
+        "group": "Clássico",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://play.tvsonata.com.br/LiveApp/streams/tvsonata.m3u8"
+      }
+    ],
     "Legislativo": [
       {
         "name": "TV Camara",
@@ -2126,6 +2156,15 @@
         "group": "Outdoor",
         "source": "https://raw.githubusercontent.com/altn2025/iptv/refs/heads/main/international.m3u",
         "url": "https://bamus-lovenature-lg.amagi.tv/playlist.m3u8"
+      }
+    ],
+    "Shop": [
+      {
+        "name": "1001 Noites",
+        "logo": "https://i.imgur.com/dWA9y2J.png",
+        "group": "Shop",
+        "source": "https://raw.githubusercontent.com/gambiarras/legal-iptv/refs/heads/main/playlist.m3u",
+        "url": "https://cpbr.appflux.com.br:2000/hls/1001noites/1001noites.m3u8"
       }
     ],
     "Viagem": [
